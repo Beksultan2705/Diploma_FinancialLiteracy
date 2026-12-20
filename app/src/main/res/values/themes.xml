@@ -3,6 +3,10 @@
     <style name="Base.Theme.SmartVirtualJars" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <item name="android:statusBarColor">#0B0E14</item>
+        <item name="android:navigationBarColor">#0B0E14</item>
+
     </style>
 
     <style name="Theme.SmartVirtualJars" parent="Base.Theme.SmartVirtualJars" />
