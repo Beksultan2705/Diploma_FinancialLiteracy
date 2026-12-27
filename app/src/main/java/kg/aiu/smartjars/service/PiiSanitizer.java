@@ -7,7 +7,10 @@ import java.util.regex.Pattern;
 public class PiiSanitizer {
 
     private static final Pattern BALANCE_PATTERN = Pattern.compile(
-            "(?i)(?:available\\s+balance|current\\s+balance|avail\\.?\\s*bal\\.?|balance|ostatok|остаток|ост\\.|balans|баланс|dostupno|доступно)[:\\s-]*[0-9][0-9\\s.,]*\\s*(?:kgs|сом(?:а|ов|\\.)?|som|usd|rub|kzt|eur|myr|rm|₽|\\$|\\u20C0|[cс](?![a-zа-яё]))?",
+            "(?i)(?:available\\s+balance|current\\s+balance|avail\\.?\\s*bal\\.?|balance|ostatok|остаток|ост\\.|balans|баланс|dostupno|доступно)[:\\s-]*" +
+                    "(?:(?:(?:kgs|сом(?:а|ов|\\.)?|som|usd|rub|kzt|eur|myr|rm)(?![a-zа-яё])|\\$|€|₽|\\u20C0)\\s*)?" +
+                    "[0-9](?:[\\d\\s.,]*[\\d])?" +
+                    "(?:\\s*(?:(?:kgs|сом(?:а|ов|\\.)?|som|usd|rub|kzt|eur|myr|rm|[cс])(?![a-zа-яё])|\\$|€|₽|\\u20C0))?",
             Pattern.UNICODE_CASE
     );
 
@@ -20,9 +23,8 @@ public class PiiSanitizer {
             Pattern.UNICODE_CASE
     );
 
-    // Флаг (?iu:...) действует только на префикс, сохраняя проверку заглавной буквы в ФИО
     private static final Pattern P2P_NAME_PATTERN = Pattern.compile(
-            "(?:(?iu:(?<![\\p{L}])(dlya|для|ot|от|poluchatel|получатель|to|from)[:\\s]+))?([A-ZА-ЯЁҢӨҮ][a-zа-яёңөү]{1,}(?:\\s+[A-ZА-ЯЁҢӨҮ]\\.)+)"
+            "(?:(?iu:(?<![\\p{L}])(dlya|для|ot|от|poluchatel|получатель|to|from)[:\\s]+))?([A-ZА-ЯЁҢӨҮ][A-Za-zА-Яа-яЁёҢңӨөҮү]{1,}(?:\\s*[A-ZА-ЯЁҢӨҮ]\\.)+)"
     );
 
     private static final Pattern PHONE_PATTERN = Pattern.compile(
@@ -30,17 +32,26 @@ public class PiiSanitizer {
     );
 
     private static final Pattern CURRENCY_PATTERN = Pattern.compile(
-            "(?i)\\d[\\d\\s]*(?:[.,]\\d{1,2})?\\s*(kgs|сом|usd|rub|kzt|eur|myr|rm|\\u20C0|[cс](?![a-zа-яё]))",
+            "(?i)(?:(?:(?<![a-zа-яё])(?:kgs|сом|som|usd|rub|kzt|eur|myr|rm)|[\\u20C0$€₽])\\s*\\d[\\d\\s]*(?:[.,]\\d{1,2})?)" +
+                    "|(?:\\d[\\d\\s]*(?:[.,]\\d{1,2})?\\s*(?:(?:kgs|сом|som|usd|rub|kzt|eur|myr|rm|[cс])(?![a-zа-яё])|[\\u20C0$€₽]))",
             Pattern.UNICODE_CASE
     );
 
     private static final Pattern TX_KEYWORDS_PATTERN = Pattern.compile(
-            "(?i)(pokupka|покупка|spisanie|списание|perevod|перевод|oplata|оплата|purchase|payment|debit|transfer|qr|💸)",
+            "(?i)(pokupka|покупка|spisanie|списание|perevod|перевод|oplata|оплата|purchase|payment|debit|transfer|qr|elqr|💸)",
             Pattern.UNICODE_CASE
     );
 
+    private static final Pattern NON_EXPENSE_PATTERN = Pattern.compile(
+            "(?iu)(?<![\\p{L}])(?:kod|код|parol|пароль|otp|top[-\\s]?up|cash[-\\s]?in|" +
+                    "пополнен\\p{L}*|зачислен\\p{L}*|входящ\\p{L}*|поступлен\\p{L}*|получен[аоы]?|" +
+                    "возврат\\p{L}*|кешбэк\\p{L}*|кэшбэк\\p{L}*|keshbek|cashback|" +
+                    "popolnen\\p{L}*|zachislen\\p{L}*|vhodyash\\p{L}*|postuplen\\p{L}*|vozvrat\\p{L}*|" +
+                    "incoming|received|refund)(?![\\p{L}])"
+    );
+
     private static String normalize(String text) {
-        return text == null ? "" : text.replaceAll("[\\p{Cf}\\u0332]", "");
+        return text == null ? "" : text.replace('\u00A0', ' ').replaceAll("[\\p{Cf}\\u0332]", "");
     }
 
     public static String sanitize(String rawText) {
@@ -53,7 +64,6 @@ public class PiiSanitizer {
         cleaned = FULL_CARD_PATTERN.matcher(cleaned).replaceAll("[CARD]");
         cleaned = SHORT_CARD_PATTERN.matcher(cleaned).replaceAll("[CARD]");
 
-        // StringBuffer вместо replaceAll(lambda) и StringBuilder для совместимости с API 26+
         Matcher nameMatcher = P2P_NAME_PATTERN.matcher(cleaned);
         StringBuffer sb = new StringBuffer();
         while (nameMatcher.find()) {
@@ -64,6 +74,7 @@ public class PiiSanitizer {
         nameMatcher.appendTail(sb);
         cleaned = sb.toString();
 
+        cleaned = cleaned.replaceAll("\\[PERSON\\]\\s*[A-ZА-ЯЁҢӨҮ]\\.", "[PERSON]");
         cleaned = PHONE_PATTERN.matcher(cleaned).replaceAll("[PHONE]");
 
         cleaned = cleaned.replaceAll("\\s{2,}", " ")
@@ -78,11 +89,7 @@ public class PiiSanitizer {
         if (clean.isEmpty()) return false;
         String lower = clean.toLowerCase(Locale.ROOT);
 
-        if (lower.contains("kod") || lower.contains("код")
-                || lower.contains("parol") || lower.contains("пароль")
-                || lower.contains("otp")
-                || lower.contains("top-up") || lower.contains("cash-in")
-                || lower.contains("пополнен") || lower.contains("зачислен")) {
+        if (clean.contains("🤑") || NON_EXPENSE_PATTERN.matcher(clean).find()) {
             return false;
         }
 

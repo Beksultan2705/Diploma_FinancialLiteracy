@@ -25,12 +25,28 @@ import java.util.regex.Pattern;
 public class BankNotificationListener extends NotificationListenerService {
 
     private static final String TAG = "SmartJarsListener";
+    private static final Object DEDUP_LOCK = new Object();
+    private static final long DEDUP_WINDOW_MS = 5_000L;
+
     public static final String ACTION_TRANSACTION_CAPTURED = "kg.aiu.smartjars.TRANSACTION_CAPTURED";
     public static final String EXTRA_PAYLOAD = "extra_payload";
 
+    private static final String NUMBER_REGEX =
+            "(?<!\\d)(?:\\d{1,3}(?:[\\s\\u00A0,]\\d{3})+(?:[.,]\\d{1,2})?|\\d+(?:[.,]\\d+)?)";
+
+    // Поддерживает валюту ДО числа (RM 18.50, $12) и ПОСЛЕ (450 KGS, 17 с, 1,500.00 KGS, 450 som)
     private static final Pattern AMOUNT_PATTERN = Pattern.compile(
-            "(\\d[\\d\\s]*(?:[.,]\\d+)?)\\s*(?:KGS|сом|\\u20C0|[cс](?![a-zа-яё]))",
+            "(?:(?:(?<![a-zа-яё])(?:RM|MYR|USD|EUR|KZT|RUB|KGS|som|сом(?:а|ов)?)|[\\u20C0$€₽])\\s*(" + NUMBER_REGEX + "))" +
+                    "|(?:(" + NUMBER_REGEX + ")\\s*(?:(?:RM|MYR|USD|EUR|KZT|RUB|KGS|som|сом(?:а|ов)?|[cс])(?![a-zа-яё])|[\\u20C0$€₽]))",
             Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE
+    );
+
+    private static final Pattern INCOMING_OR_INTERNAL_PATTERN = Pattern.compile(
+            "(?iu)(?<![\\p{L}])(?:top[-\\s]?up|cash[-\\s]?in|" +
+                    "пополнен\\p{L}*|зачислен\\p{L}*|входящ\\p{L}*|поступлен\\p{L}*|получен[аоы]?|" +
+                    "возврат\\p{L}*|кешбэк\\p{L}*|кэшбэк\\p{L}*|keshbek|cashback|" +
+                    "popolnen\\p{L}*|zachislen\\p{L}*|vhodyash\\p{L}*|postuplen\\p{L}*|vozvrat\\p{L}*|" +
+                    "incoming|received|refund)(?![\\p{L}])"
     );
 
     private static final Pattern O_BANG_PATTERN = Pattern.compile(
@@ -68,6 +84,19 @@ public class BankNotificationListener extends NotificationListenerService {
                 || lower.contains("optima")
                 || lower.contains("demir")
                 || lower.contains("bakai");
+    }
+
+    private boolean isIncomingTransfer(String text) {
+        if (text == null) return false;
+        if (text.contains("🤑") || INCOMING_OR_INTERNAL_PATTERN.matcher(text).find()) {
+            return true;
+        }
+        String lower = text.toLowerCase(Locale.ROOT);
+        return lower.contains("копилк")
+                && (lower.contains("снят")
+                || lower.contains("вывод")
+                || lower.contains("перевод с")
+                || lower.contains("перевод из"));
     }
 
     @Override
@@ -108,6 +137,7 @@ public class BankNotificationListener extends NotificationListenerService {
         }
 
         String rawText = sb.toString()
+                .replace('\u00A0', ' ')
                 .replaceAll("[\\p{Cf}\\u0332]", "")
                 .trim();
 
@@ -116,6 +146,9 @@ public class BankNotificationListener extends NotificationListenerService {
 
         if (!isSupportedBank(packageName)) return;
         if (rawText.isEmpty() || !PiiSanitizer.isFinancialTransaction(rawText)) return;
+
+        // Игнорируем входящие переводы (🤑, пополнение, ELQR-поступления) и снятия с Копилки
+        if (isIncomingTransfer(rawText)) return;
 
         // Маскируем PII ДО извлечения суммы, чтобы никогда не захватить баланс
         String sanitizedText = PiiSanitizer.sanitize(rawText);
@@ -129,20 +162,33 @@ public class BankNotificationListener extends NotificationListenerService {
         String time = new SimpleDateFormat("dd.MM HH:mm", Locale.getDefault()).format(new Date(sbn.getPostTime()));
 
         try {
-            String txId = String.valueOf(sbn.getPostTime());
+            long postTimeMs = sbn.getPostTime();
+            String sbnKey = sbn.getKey() != null ? sbn.getKey() : "";
+            String dedupSig = bankName + "|" + sanitizedText;
+            String txId = postTimeMs + "_" + System.nanoTime();
+
             TransactionItem item = new TransactionItem(bankName, category, amount, sanitizedText, time);
             JSONObject itemJson = item.toJson();
             itemJson.put("tx_id", txId);
-            itemJson.put("timestamp_ms", sbn.getPostTime());
+            itemJson.put("timestamp_ms", postTimeMs);
+            itemJson.put("sbn_key", sbnKey);
+            itemJson.put("dedup_sig", dedupSig);
 
-            SharedPreferences prefs = getSharedPreferences("smart_jars_prefs", MODE_PRIVATE);
-            JSONArray history = new JSONArray(prefs.getString("transactions_json", "[]"));
-            JSONArray updated = new JSONArray();
-            updated.put(itemJson);
-            for (int i = 0; i < history.length(); i++) {
-                updated.put(history.get(i));
+            synchronized (DEDUP_LOCK) {
+                SharedPreferences prefs = getSharedPreferences("smart_jars_prefs", MODE_PRIVATE);
+                JSONArray history = new JSONArray(prefs.getString("transactions_json", "[]"));
+
+                if (isDuplicate(history, amount, dedupSig, sbnKey, postTimeMs)) {
+                    return;
+                }
+
+                JSONArray updated = new JSONArray();
+                updated.put(itemJson);
+                for (int i = 0; i < history.length(); i++) {
+                    updated.put(history.get(i));
+                }
+                prefs.edit().putString("transactions_json", updated.toString()).apply();
             }
-            prefs.edit().putString("transactions_json", updated.toString()).apply();
 
             // Спрашиваем в шторке только когда правило ещё не выучено и операция не распознана (Transfers & QR)
             boolean needsPrompt = learnedCategory == null
@@ -166,15 +212,75 @@ public class BankNotificationListener extends NotificationListenerService {
         }
     }
 
+    private boolean isDuplicate(JSONArray history, double amount, String dedupSig,
+                                String sbnKey, long postTimeMs) {
+        for (int i = 0; i < history.length(); i++) {
+            JSONObject prev = history.optJSONObject(i);
+            if (prev == null) continue;
+
+            long prevTs = prev.optLong("timestamp_ms", 0);
+            if (prevTs > 0 && postTimeMs - prevTs >= DEDUP_WINDOW_MS) {
+                break;
+            }
+            if (Math.abs(postTimeMs - prevTs) >= DEDUP_WINDOW_MS) {
+                continue;
+            }
+
+            double prevAmt = prev.optDouble("amount", -1);
+            if (Math.abs(prevAmt - amount) >= 0.01) {
+                continue;
+            }
+
+            String prevKey = prev.optString("sbn_key", "");
+            String prevSig = prev.optString("dedup_sig", "");
+            if (prevKey.isEmpty() && prevSig.isEmpty()) {
+                return true; // Фолбэк для старых записей без метаданных дедупликации
+            }
+            boolean sameSbnKey = !sbnKey.isEmpty() && sbnKey.equals(prevKey);
+            boolean sameSig = dedupSig.equals(prevSig);
+            if (sameSbnKey || sameSig) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     private double extractAmount(String sanitizedText) {
         Matcher m = AMOUNT_PATTERN.matcher(sanitizedText);
-        if (m.find() && m.group(1) != null) {
-            try {
-                String cleanNum = m.group(1).replaceAll("\\s+", "").replace(',', '.');
-                return Double.parseDouble(cleanNum);
-            } catch (NumberFormatException ignored) {}
+        if (m.find()) {
+            String numStr = (m.group(1) != null) ? m.group(1) : m.group(2);
+            if (numStr != null) {
+                try {
+                    return parseAmountNumber(numStr);
+                } catch (NumberFormatException ignored) {}
+            }
         }
         return 0.0;
+    }
+
+    private double parseAmountNumber(String numStr) {
+        String clean = numStr.replace('\u00A0', ' ').replaceAll("\\s+", "");
+        int lastComma = clean.lastIndexOf(',');
+        int lastDot = clean.lastIndexOf('.');
+
+        if (lastComma >= 0 && lastDot >= 0) {
+            if (lastComma > lastDot) {
+                // Европейский формат: 1.500,50
+                clean = clean.replace(".", "").replace(',', '.');
+            } else {
+                // Англоязычный формат: 1,500.50
+                clean = clean.replace(",", "");
+            }
+        } else if (lastComma >= 0) {
+            if (clean.matches("\\d{1,3}(?:,\\d{3})+")) {
+                clean = clean.replace(",", "");
+            } else {
+                clean = clean.replace(',', '.');
+            }
+        } else if (lastDot >= 0 && clean.indexOf('.') != lastDot) {
+            clean = clean.replace(".", "");
+        }
+        return Double.parseDouble(clean);
     }
 
     private String classifyQuickCategory(String text) {
