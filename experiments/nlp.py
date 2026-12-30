@@ -5,7 +5,7 @@ from joblib import Parallel, delayed
 from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score
-from sklearn.model_selection import GroupKFold, StratifiedKFold
+from sklearn.model_selection import GroupKFold, StratifiedGroupKFold, StratifiedKFold
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import make_pipeline, make_union
 import appcode, corpus
@@ -31,6 +31,7 @@ class Data:
         self.accepted = np.array([n[0] for n in notes])
         self.clean = np.array([n[1] for n in notes])
         self.s1 = np.array([n[2] for n in notes])
+        self.amount = np.array([n[3] for n in notes])
 
     def predict(self, stage, train, test):
         if stage == "S1":
@@ -39,7 +40,8 @@ class Data:
         return model(stage).fit(x[train], self.y[train]).predict(x[test])
 
     def folds(self, scheme, seed):
-        k = (StratifiedKFold if scheme == "stratified" else GroupKFold)(5, shuffle=True, random_state=seed)
+        kinds = dict(stratified=StratifiedKFold, group=GroupKFold, balanced_group=StratifiedGroupKFold)
+        k = kinds[scheme](5, shuffle=True, random_state=seed)
         return list(k.split(self.raw, self.y, self.merchant))
 
 
@@ -114,7 +116,7 @@ def latency(d):
 
 
 def main():
-    appcode.OUT.mkdir(exist_ok=True)
+    appcode.OUT.mkdir(parents=True, exist_ok=True)
     d = Data(42, "corpus")
     with open(appcode.OUT / "corpus.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
@@ -127,14 +129,17 @@ def main():
         for k in ("stratified", "group"):
             v = np.concatenate([x[3] for x in runs if x[0] == s and x[1] == k])
             table[s][k] = dict(mean=v.mean(), sd=v.std(ddof=1))
+        table[s]["group_pooled"] = float(np.mean([macro(d.y, x[4]) for x in runs if x[0] == s and x[1] == "group"]))
         preds[s] = [x[4] for x in runs if x[0] == s and x[1] == "group"]
         table[s]["gap"] = table[s]["stratified"]["mean"] - table[s]["group"]["mean"]
+    balanced = par(delayed(run)(d, s, "balanced_group", r) for s in ("S1", "S5") for r in range(REPEATS))
     double = np.array(par(delayed(run_double)(d, r) for r in range(REPEATS)))
     pooled = np.array([macro(d.y, p) for p in preds["S5"]])
     others = [Data(s, f"seed{s}") for s in range(1, 6)]
     sens = par(delayed(run)(o, "S5", k, 0) for o in others for k in ("stratified", "group"))
     covered = {c: sum(len(set(d.s1[d.merchant == m]) - {"Other"}) > 0 for m in corpus.MERCHANTS[c]) for c in corpus.CLASSES}
-    res = dict(n=len(d.y), accepted=int(d.accepted.sum()), table=table, bootstrap=bootstrap(d, preds),
+    res = dict(n=len(d.y), accepted=int(d.accepted.sum()), amount_lost=int((d.amount == 0).sum()),
+               balanced_group_pooled={s: float(np.mean([macro(d.y, x[4]) for x in balanced if x[0] == s])) for s in ("S1", "S5")}, table=table, bootstrap=bootstrap(d, preds),
                s1_covered_merchants=covered,
                per_class_f1={s: dict(zip(corpus.CLASSES, np.mean([100 * f1_score(d.y, p, average=None, labels=corpus.CLASSES) for p in preds[s]], 0))) for s in ("S1", "S5")},
                unseen_merchant_pooled=dict(mean=pooled.mean(), sd=pooled.std(ddof=1)),

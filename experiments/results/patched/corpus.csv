@@ -1,0 +1,1153 @@
+merchant,class,template,raw,sanitized,accepted_by_filter,s1_label
+Globus,Food,0,"Оплата 311.76 KGS, Globus #18. Карта *8935. Остаток: 5307.64 KGS","Оплата 311.76 KGS, Globus #18. Карта [CARD]. [BALANCE]",True,Food
+Globus,Food,1,"Pokupka 393.23 KGS, Globus. Karta *0106. Ostatok: 45552.56 KGS","Pokupka 393.23 KGS, Globus. Karta [CARD]. [BALANCE]",True,Food
+Globus,Food,2,Списание 1131 KGS Globus Bishkek. Доступно: 7577.09 KGS,Списание 1131 KGS Globus Bishkek. [BALANCE],True,Food
+Globus,Food,3,Оплата по QR 352 KGS. Globus Bishkek. 07.11.2026 12:44,Оплата по QR 352 KGS. Globus Bishkek. 07.11.2026 12:44,True,Food
+Globus,Food,4,Purc̲hase : 803 KGS Globus Card : 4169****0916 Available balance: 13819.98 KGS,Purchase : 803 KGS Globus Card : [CARD] [BALANCE],True,Food
+Globus,Food,5,‎Оплата 451.95 KGS‎ Globus,Оплата 451.95 KGS Globus,True,Food
+Globus,Food,6,Payment 261 KGS to Globus Bishkek #8 from account 1180000369953851,Payment 261 KGS to Globus Bishkek #8 from account [CARD],True,Food
+Globus,Food,7,"Spisanie: 347.49 KGS, Globus. Dostupno: 57233.57 KGS","Spisanie: 347.49 KGS, Globus. [BALANCE]",True,Food
+Globus,Food,8,Карта 4169 **** **** 8689 Оплата 1188 KGS Globus 20.06.2026 15:01,[CARD] **** [CARD] Оплата 1188 KGS Globus 20.06.2026 15:01,True,Food
+Globus,Food,9,Debit 523 KGS at Globus #32. Avail. bal: 9991.10 KGS,Debit 523 KGS at Globus #32. [BALANCE],True,Food
+Globus,Food,10,"DemirBank: оплата 404.19 сом, Globus, карта *3681, баланс 3935.15 сом","DemirBank: оплата 404.19 сом, Globus, карта [CARD], [BALANCE]",True,Food
+Globus,Food,11,Oplata 207 KGS Globus Bishkek #22 24.10.2026. Balans: 32400.11 KGS,Oplata 207 KGS Globus Bishkek #22 24.10.2026. [BALANCE],True,Food
+Globus,Food,12,"Сатып алуу, оплата 179.82 сом, Globus. Баланс 3730.70 сом","Сатып алуу, оплата 179.82 сом, Globus. [BALANCE]",True,Food
+Globus,Food,13,Bakai24. Покупка 262 KGS в Globus. Остаток 39163.48 KGS,Bakai24. Покупка 262 KGS в Globus. [BALANCE],True,Food
+Globus,Food,14,Purchase 165 KGS Globus Bishkek. Ref 865990. Card *4345,Purchase 165 KGS Globus Bishkek. Ref 865990. Card [CARD],True,Food
+Globus,Food,15,Оплата услуг 644 сом: Globus Bishkek. Тел. +996 555 75 20 33,Оплата услуг 644 сом: Globus Bishkek. Тел. [PHONE],True,Food
+Globus,Food,16,Оплата 310 KGS принята. Globus. Плательщик: Айгуль К.,Оплата 310 KGS принята. Globus. Плательщик: [PERSON],True,Food
+Globus,Food,17,QR payment 325 KGS Globus 08:29 Balance: 19039.01 KGS,QR payment 325 KGS Globus 08:29 [BALANCE],True,Food
+Народный,Food,0,"Оплата 388 KGS, Народный Bishkek. Карта *4956. Остаток: 36739.50 KGS","Оплата 388 KGS, Народный Bishkek. Карта [CARD]. [BALANCE]",True,Food
+Народный,Food,1,"Pokupka 767.53 KGS, Народный Bishkek. Karta *3450. Ostatok: 43084.97 KGS","Pokupka 767.53 KGS, Народный Bishkek. Karta [CARD]. [BALANCE]",True,Food
+Народный,Food,2,Списание 657 KGS Народный. Доступно: 42369.48 KGS,Списание 657 KGS Народный. [BALANCE],True,Food
+Народный,Food,3,Оплата по QR 248 KGS. Народный Bishkek #20. 28.07.2026 17:47,Оплата по QR 248 KGS. Народный Bishkek #20. 28.07.2026 17:47,True,Food
+Народный,Food,4,Purc̲hase : 90.62 KGS Народный Card : 4169****0634 Available balance: 51529.74 KGS,Purchase : 90.62 KGS Народный Card : [CARD] [BALANCE],True,Food
+Народный,Food,5,‎Оплата 190.34 KGS‎ Народный Bishkek,Оплата 190.34 KGS Народный Bishkek,True,Food
+Народный,Food,6,Payment 402 KGS to Народный from account 1180000769108025,Payment 402 KGS to Народный from account [CARD],True,Food
+Народный,Food,7,"Spisanie: 975.87 KGS, Народный. Dostupno: 40671.34 KGS","Spisanie: 975.87 KGS, Народный. [BALANCE]",True,Food
+Народный,Food,8,Карта 4169 **** **** 8375 Оплата 302 KGS Народный 26.12.2026 10:42,[CARD] **** [CARD] Оплата 302 KGS Народный 26.12.2026 10:42,True,Food
+Народный,Food,9,Debit 273 KGS at Народный Bishkek. Avail. bal: 1563.08 KGS,Debit 273 KGS at Народный Bishkek. [BALANCE],True,Food
+Народный,Food,10,"DemirBank: оплата 411 сом, Народный, карта *1746, баланс 46727.38 сом","DemirBank: оплата 411 сом, Народный, карта [CARD], [BALANCE]",True,Food
+Народный,Food,11,Oplata 549.48 KGS Народный Bishkek 24.09.2026. Balans: 36797.87 KGS,Oplata 549.48 KGS Народный Bishkek 24.09.2026. [BALANCE],True,Food
+Народный,Food,12,"Сатып алуу, оплата 1132.09 сом, Народный. Баланс 4741.25 сом","Сатып алуу, оплата 1132.09 сом, Народный. [BALANCE]",True,Food
+Народный,Food,13,Bakai24. Покупка 159 KGS в Народный. Остаток 3829.72 KGS,Bakai24. Покупка 159 KGS в Народный. [BALANCE],True,Food
+Народный,Food,14,Purchase 1645 KGS Народный Bishkek. Ref 609232. Card *8947,Purchase 1645 KGS Народный Bishkek. Ref 609232. Card [CARD],True,Food
+Народный,Food,15,Оплата услуг 2298 сом: Народный. Тел. +996 700 37 68 51,Оплата услуг 2298 сом: Народный. Тел. [PHONE],True,Food
+Народный,Food,16,Оплата 4989.09 KGS принята. Народный. Плательщик: Айгуль К.,Оплата 4989.09 KGS принята. Народный. Плательщик: [PERSON],True,Food
+Народный,Food,17,QR payment 228.88 KGS Народный Bishkek #10 10:38 Balance: 27955.54 KGS,QR payment 228.88 KGS Народный Bishkek #10 10:38 [BALANCE],True,Food
+Frunze,Food,0,"Оплата 1758.84 KGS, Frunze. Карта *3249. Остаток: 4652.19 KGS","Оплата 1758.84 KGS, Frunze. Карта [CARD]. [BALANCE]",True,Food
+Frunze,Food,1,"Pokupka 414 KGS, Frunze. Karta *5590. Ostatok: 857.86 KGS","Pokupka 414 KGS, Frunze. Karta [CARD]. [BALANCE]",True,Food
+Frunze,Food,2,Списание 4567 KGS Frunze. Доступно: 26190.91 KGS,Списание 4567 KGS Frunze. [BALANCE],True,Food
+Frunze,Food,3,Оплата по QR 299.01 KGS. Frunze. 26.05.2026 13:17,Оплата по QR 299.01 KGS. Frunze. 26.05.2026 13:17,True,Food
+Frunze,Food,4,Purc̲hase : 459 KGS Frunze Bishkek Card : 4169****8041 Available balance: 26945.66 KGS,Purchase : 459 KGS Frunze Bishkek Card : [CARD] [BALANCE],True,Food
+Frunze,Food,5,‎Оплата 313.34 KGS‎ Frunze,Оплата 313.34 KGS Frunze,True,Food
+Frunze,Food,6,Payment 519.60 KGS to Frunze Bishkek from account 1180000860229059,Payment 519.60 KGS to Frunze Bishkek from account [CARD],True,Food
+Frunze,Food,7,"Spisanie: 1165.71 KGS, Frunze Bishkek. Dostupno: 34486.45 KGS","Spisanie: 1165.71 KGS, Frunze Bishkek. [BALANCE]",True,Food
+Frunze,Food,8,Карта 4169 **** **** 4978 Оплата 692 KGS Frunze 08.02.2026 16:48,[CARD] **** [CARD] Оплата 692 KGS Frunze 08.02.2026 16:48,True,Food
+Frunze,Food,9,Debit 223 KGS at Frunze. Avail. bal: 56860.65 KGS,Debit 223 KGS at Frunze. [BALANCE],True,Food
+Frunze,Food,10,"DemirBank: оплата 855.41 сом, Frunze Bishkek, карта *4720, баланс 42446.65 сом","DemirBank: оплата 855.41 сом, Frunze Bishkek, карта [CARD], [BALANCE]",True,Food
+Frunze,Food,11,Oplata 235.57 KGS Frunze Bishkek 10.10.2026. Balans: 10038.78 KGS,Oplata 235.57 KGS Frunze Bishkek 10.10.2026. [BALANCE],True,Food
+Frunze,Food,12,"Сатып алуу, оплата 493.46 сом, Frunze. Баланс 53376.43 сом","Сатып алуу, оплата 493.46 сом, Frunze. [BALANCE]",True,Food
+Frunze,Food,13,Bakai24. Покупка 1041 KGS в Frunze. Остаток 10971.20 KGS,Bakai24. Покупка 1041 KGS в Frunze. [BALANCE],True,Food
+Frunze,Food,14,Purchase 208.96 KGS Frunze. Ref 364659. Card *6561,Purchase 208.96 KGS Frunze. Ref 364659. Card [CARD],True,Food
+Frunze,Food,15,Оплата услуг 417.85 сом: Frunze. Тел. +996 700 66 99 72,Оплата услуг 417.85 сом: Frunze. Тел. [PHONE],True,Food
+Frunze,Food,16,Оплата 2422.05 KGS принята. Frunze Bishkek. Плательщик: NURLAN B.,Оплата 2422.05 KGS принята. Frunze Bishkek. Плательщик: [PERSON],True,Food
+Frunze,Food,17,QR payment 382.93 KGS Frunze Bishkek 22:38 Balance: 33120.78 KGS,QR payment 382.93 KGS Frunze Bishkek 22:38 [BALANCE],True,Food
+SPAR,Food,0,"Оплата 982.51 KGS, SPAR. Карта *9616. Остаток: 34837.41 KGS","Оплата 982.51 KGS, SPAR. Карта [CARD]. [BALANCE]",True,Food
+SPAR,Food,1,"Pokupka 257 KGS, SPAR. Karta *6730. Ostatok: 2714.47 KGS","Pokupka 257 KGS, SPAR. Karta [CARD]. [BALANCE]",True,Food
+SPAR,Food,2,Списание 370 KGS SPAR #38. Доступно: 31604.47 KGS,Списание 370 KGS SPAR #38. [BALANCE],True,Food
+SPAR,Food,3,Оплата по QR 188 KGS. SPAR. 11.11.2026 19:56,Оплата по QR 188 KGS. SPAR. 11.11.2026 19:56,True,Food
+SPAR,Food,4,Purc̲hase : 441 KGS SPAR Card : 4169****1646 Available balance: 26676.35 KGS,Purchase : 441 KGS SPAR Card : [CARD] [BALANCE],True,Food
+SPAR,Food,5,‎Оплата 804.81 KGS‎ SPAR Bishkek,Оплата 804.81 KGS SPAR Bishkek,True,Food
+SPAR,Food,6,Payment 1558.95 KGS to SPAR from account 1180000786055206,Payment 1558.95 KGS to SPAR from account [CARD],True,Food
+SPAR,Food,7,"Spisanie: 184.62 KGS, SPAR. Dostupno: 59562.25 KGS","Spisanie: 184.62 KGS, SPAR. [BALANCE]",True,Food
+SPAR,Food,8,Карта 4169 **** **** 3115 Оплата 60.11 KGS SPAR 22.12.2026 20:42,[CARD] **** [CARD] Оплата 60.11 KGS SPAR 22.12.2026 20:42,True,Food
+SPAR,Food,9,Debit 158.48 KGS at SPAR Bishkek. Avail. bal: 19670.48 KGS,Debit 158.48 KGS at SPAR Bishkek. [BALANCE],True,Food
+SPAR,Food,10,"DemirBank: оплата 427 сом, SPAR Bishkek, карта *5549, баланс 48273.53 сом","DemirBank: оплата 427 сом, SPAR Bishkek, карта [CARD], [BALANCE]",True,Food
+SPAR,Food,11,Oplata 325.40 KGS SPAR Bishkek 27.11.2026. Balans: 35115.15 KGS,Oplata 325.40 KGS SPAR Bishkek 27.11.2026. [BALANCE],True,Food
+SPAR,Food,12,"Сатып алуу, оплата 1219.03 сом, SPAR. Баланс 2816.27 сом","Сатып алуу, оплата 1219.03 сом, SPAR. [BALANCE]",True,Food
+SPAR,Food,13,Bakai24. Покупка 1613 KGS в SPAR. Остаток 53136.29 KGS,Bakai24. Покупка 1613 KGS в SPAR. [BALANCE],True,Food
+SPAR,Food,14,Purchase 925 KGS SPAR. Ref 576805. Card *5876,Purchase 925 KGS SPAR. Ref 576805. Card [CARD],True,Food
+SPAR,Food,15,Оплата услуг 861 сом: SPAR #51. Тел. +996 777 10 45 28,Оплата услуг 861 сом: SPAR #51. Тел. [PHONE],True,Food
+SPAR,Food,16,Оплата 204 KGS принята. SPAR. Плательщик: Өмүр Т.,Оплата 204 KGS принята. SPAR. Плательщик: [PERSON],True,Food
+SPAR,Food,17,QR payment 146 KGS SPAR 16:19 Balance: 43661.86 KGS,QR payment 146 KGS SPAR 16:19 [BALANCE],True,Food
+Бублик,Food,0,"Оплата 94.41 KGS, Бублик. Карта *4505. Остаток: 37496.62 KGS","Оплата 94.41 KGS, Бублик. Карта [CARD]. [BALANCE]",True,Other
+Бублик,Food,1,"Pokupka 88 KGS, Бублик. Karta *9033. Ostatok: 43278.31 KGS","Pokupka 88 KGS, Бублик. Karta [CARD]. [BALANCE]",True,Other
+Бублик,Food,2,Списание 740.57 KGS Бублик Bishkek. Доступно: 4121.29 KGS,Списание 740.57 KGS Бублик Bishkek. [BALANCE],True,Other
+Бублик,Food,3,Оплата по QR 365.17 KGS. Бублик. 24.01.2026 12:38,Оплата по QR 365.17 KGS. Бублик. 24.01.2026 12:38,True,Other
+Бублик,Food,4,Purc̲hase : 209 KGS Бублик Card : 4169****7030 Available balance: 50724.79 KGS,Purchase : 209 KGS Бублик Card : [CARD] [BALANCE],True,Other
+Бублик,Food,5,‎Оплата 372.04 KGS‎ Бублик Bishkek,Оплата 372.04 KGS Бублик Bishkek,True,Other
+Бублик,Food,6,Payment 1760.81 KGS to Бублик Bishkek from account 1180000621475287,Payment 1760.81 KGS to Бублик Bishkek from account [CARD],True,Other
+Бублик,Food,7,"Spisanie: 174.01 KGS, Бублик Bishkek. Dostupno: 2820.50 KGS","Spisanie: 174.01 KGS, Бублик Bishkek. [BALANCE]",True,Other
+Бублик,Food,8,Карта 4169 **** **** 3770 Оплата 436 KGS Бублик Bishkek 27.11.2026 20:22,[CARD] **** [CARD] Оплата 436 KGS Бублик Bishkek 27.11.2026 20:22,True,Other
+Бублик,Food,9,Debit 649 KGS at Бублик. Avail. bal: 17441.96 KGS,Debit 649 KGS at Бублик. [BALANCE],True,Other
+Бублик,Food,10,"DemirBank: оплата 657.37 сом, Бублик, карта *5083, баланс 44773.71 сом","DemirBank: оплата 657.37 сом, Бублик, карта [CARD], [BALANCE]",True,Other
+Бублик,Food,11,Oplata 3426 KGS Бублик 09.04.2026. Balans: 6257.99 KGS,Oplata 3426 KGS Бублик 09.04.2026. [BALANCE],True,Other
+Бублик,Food,12,"Сатып алуу, оплата 724 сом, Бублик. Баланс 51868.39 сом","Сатып алуу, оплата 724 сом, Бублик. [BALANCE]",True,Other
+Бублик,Food,13,Bakai24. Покупка 288.85 KGS в Бублик Bishkek. Остаток 4696.19 KGS,Bakai24. Покупка 288.85 KGS в Бублик Bishkek. [BALANCE],True,Other
+Бублик,Food,14,Purchase 146 KGS Бублик. Ref 777513. Card *1013,Purchase 146 KGS Бублик. Ref 777513. Card [CARD],True,Other
+Бублик,Food,15,Оплата услуг 38.07 сом: Бублик. Тел. +996 555 81 96 59,Оплата услуг 38.07 сом: Бублик. Тел. [PHONE],True,Other
+Бублик,Food,16,Оплата 211 KGS принята. Бублик Bishkek. Плательщик: NURLAN B.,Оплата 211 KGS принята. Бублик Bishkek. Плательщик: [PERSON],True,Other
+Бублик,Food,17,QR payment 499.37 KGS Бублик 11:14 Balance: 20569.77 KGS,QR payment 499.37 KGS Бублик 11:14 [BALANCE],True,Other
+Sierra Coffee,Food,0,"Оплата 168 KGS, Sierra Coffee. Карта *2147. Остаток: 35875.06 KGS","Оплата 168 KGS, Sierra Coffee. Карта [CARD]. [BALANCE]",True,Food
+Sierra Coffee,Food,1,"Pokupka 2988.22 KGS, Sierra Coffee. Karta *3918. Ostatok: 18637.13 KGS","Pokupka 2988.22 KGS, Sierra Coffee. Karta [CARD]. [BALANCE]",True,Food
+Sierra Coffee,Food,2,Списание 424.17 KGS Sierra Coffee. Доступно: 8390.07 KGS,Списание 424.17 KGS Sierra Coffee. [BALANCE],True,Food
+Sierra Coffee,Food,3,Оплата по QR 81.32 KGS. Sierra Coffee. 01.07.2026 08:25,Оплата по QR 81.32 KGS. Sierra Coffee. 01.07.2026 08:25,True,Food
+Sierra Coffee,Food,4,Purc̲hase : 2200 KGS Sierra Coffee Bishkek Card : 4169****2254 Available balance: 2394.36 KGS,Purchase : 2200 KGS Sierra Coffee Bishkek Card : [CARD] [BALANCE],True,Food
+Sierra Coffee,Food,5,‎Оплата 1551 KGS‎ Sierra Coffee #14,Оплата 1551 KGS Sierra Coffee #14,True,Food
+Sierra Coffee,Food,6,Payment 493 KGS to Sierra Coffee Bishkek from account 1180000760146764,Payment 493 KGS to Sierra Coffee Bishkek from account [CARD],True,Food
+Sierra Coffee,Food,7,"Spisanie: 678 KGS, Sierra Coffee. Dostupno: 23488.18 KGS","Spisanie: 678 KGS, Sierra Coffee. [BALANCE]",True,Food
+Sierra Coffee,Food,8,Карта 4169 **** **** 2185 Оплата 115 KGS Sierra Coffee Bishkek 18.06.2026 21:41,[CARD] **** [CARD] Оплата 115 KGS Sierra Coffee Bishkek 18.06.2026 21:41,True,Food
+Sierra Coffee,Food,9,Debit 1081.72 KGS at Sierra Coffee Bishkek #46. Avail. bal: 47487.44 KGS,Debit 1081.72 KGS at Sierra Coffee Bishkek #46. [BALANCE],True,Food
+Sierra Coffee,Food,10,"DemirBank: оплата 366.35 сом, Sierra Coffee Bishkek, карта *6553, баланс 44624.13 сом","DemirBank: оплата 366.35 сом, Sierra Coffee Bishkek, карта [CARD], [BALANCE]",True,Food
+Sierra Coffee,Food,11,Oplata 345.56 KGS Sierra Coffee 20.12.2026. Balans: 18459.10 KGS,Oplata 345.56 KGS Sierra Coffee 20.12.2026. [BALANCE],True,Food
+Sierra Coffee,Food,12,"Сатып алуу, оплата 80.64 сом, Sierra Coffee. Баланс 57172.08 сом","Сатып алуу, оплата 80.64 сом, Sierra Coffee. [BALANCE]",True,Food
+Sierra Coffee,Food,13,Bakai24. Покупка 435.76 KGS в Sierra Coffee. Остаток 34477.91 KGS,Bakai24. Покупка 435.76 KGS в Sierra Coffee. [BALANCE],True,Food
+Sierra Coffee,Food,14,Purchase 736 KGS Sierra Coffee. Ref 566732. Card *8047,Purchase 736 KGS Sierra Coffee. Ref 566732. Card [CARD],True,Food
+Sierra Coffee,Food,15,Оплата услуг 310.33 сом: Sierra Coffee. Тел. +996 555 73 13 56,Оплата услуг 310.33 сом: Sierra Coffee. Тел. [PHONE],True,Food
+Sierra Coffee,Food,16,Оплата 282.74 KGS принята. Sierra Coffee. Плательщик: Bermet S.,Оплата 282.74 KGS принята. Sierra Coffee. Плательщик: [PERSON],True,Food
+Sierra Coffee,Food,17,QR payment 1638.13 KGS Sierra Coffee 21:07 Balance: 26013.84 KGS,QR payment 1638.13 KGS Sierra Coffee 21:07 [BALANCE],True,Food
+Navat,Food,0,"Оплата 513.25 KGS, Navat Bishkek. Карта *3216. Остаток: 38139.92 KGS","Оплата 513.25 KGS, Navat Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Navat,Food,1,"Pokupka 128 KGS, Navat. Karta *5531. Ostatok: 50567.55 KGS","Pokupka 128 KGS, Navat. Karta [CARD]. [BALANCE]",True,Other
+Navat,Food,2,Списание 595 KGS Navat Bishkek. Доступно: 17451.33 KGS,Списание 595 KGS Navat Bishkek. [BALANCE],True,Other
+Navat,Food,3,Оплата по QR 478 KGS. Navat Bishkek. 11.12.2026 21:22,Оплата по QR 478 KGS. Navat Bishkek. 11.12.2026 21:22,True,Other
+Navat,Food,4,Purc̲hase : 320.24 KGS Navat Bishkek #29 Card : 4169****6293 Available balance: 51863.41 KGS,Purchase : 320.24 KGS Navat Bishkek #29 Card : [CARD] [BALANCE],True,Other
+Navat,Food,5,‎Оплата 491.39 KGS‎ Navat,Оплата 491.39 KGS Navat,True,Other
+Navat,Food,6,Payment 1264 KGS to Navat from account 1180000712335251,Payment 1264 KGS to Navat from account [CARD],True,Other
+Navat,Food,7,"Spisanie: 766 KGS, Navat. Dostupno: 7806.94 KGS","Spisanie: 766 KGS, Navat. [BALANCE]",True,Other
+Navat,Food,8,Карта 4169 **** **** 7487 Оплата 212.67 KGS Navat #3 17.03.2026 13:59,[CARD] **** [CARD] Оплата 212.67 KGS Navat #3 17.03.2026 13:59,True,Other
+Navat,Food,9,Debit 584.90 KGS at Navat. Avail. bal: 22164.63 KGS,Debit 584.90 KGS at Navat. [BALANCE],True,Other
+Navat,Food,10,"DemirBank: оплата 3469 сом, Navat, карта *0841, баланс 35053.04 сом","DemirBank: оплата 3469 сом, Navat, карта [CARD], [BALANCE]",True,Other
+Navat,Food,11,Oplata 209.74 KGS Navat 14.09.2026. Balans: 41460.97 KGS,Oplata 209.74 KGS Navat 14.09.2026. [BALANCE],True,Other
+Navat,Food,12,"Сатып алуу, оплата 468 сом, Navat. Баланс 54736.24 сом","Сатып алуу, оплата 468 сом, Navat. [BALANCE]",True,Other
+Navat,Food,13,Bakai24. Покупка 303 KGS в Navat. Остаток 46293.34 KGS,Bakai24. Покупка 303 KGS в Navat. [BALANCE],True,Other
+Navat,Food,14,Purchase 956.08 KGS Navat Bishkek. Ref 324381. Card *1294,Purchase 956.08 KGS Navat Bishkek. Ref 324381. Card [CARD],True,Other
+Navat,Food,15,Оплата услуг 589 сом: Navat Bishkek #48. Тел. +996 700 22 97 27,Оплата услуг 589 сом: Navat Bishkek #48. Тел. [PHONE],True,Other
+Navat,Food,16,Оплата 108 KGS принята. Navat. Плательщик: Bermet S.,Оплата 108 KGS принята. Navat. Плательщик: [PERSON],True,Other
+Navat,Food,17,QR payment 226 KGS Navat 10:59 Balance: 59830.59 KGS,QR payment 226 KGS Navat 10:59 [BALANCE],True,Other
+Фаиза,Food,0,"Оплата 563 KGS, Фаиза Bishkek. Карта *8261. Остаток: 28134.44 KGS","Оплата 563 KGS, Фаиза Bishkek. Карта [CARD]. [BALANCE]",True,Food
+Фаиза,Food,1,"Pokupka 688 KGS, Фаиза. Karta *6643. Ostatok: 49636.69 KGS","Pokupka 688 KGS, Фаиза. Karta [CARD]. [BALANCE]",True,Food
+Фаиза,Food,2,Списание 440.45 KGS Фаиза Bishkek. Доступно: 43400.66 KGS,Списание 440.45 KGS Фаиза Bishkek. [BALANCE],True,Food
+Фаиза,Food,3,Оплата по QR 1892 KGS. Фаиза Bishkek. 08.04.2026 10:30,Оплата по QR 1892 KGS. Фаиза Bishkek. 08.04.2026 10:30,True,Food
+Фаиза,Food,4,Purc̲hase : 585.49 KGS Фаиза Card : 4169****4054 Available balance: 40852.48 KGS,Purchase : 585.49 KGS Фаиза Card : [CARD] [BALANCE],True,Food
+Фаиза,Food,5,‎Оплата 182.64 KGS‎ Фаиза,Оплата 182.64 KGS Фаиза,True,Food
+Фаиза,Food,6,Payment 139 KGS to Фаиза from account 1180000720956992,Payment 139 KGS to Фаиза from account [CARD],True,Food
+Фаиза,Food,7,"Spisanie: 146 KGS, Фаиза #58. Dostupno: 22530.21 KGS","Spisanie: 146 KGS, Фаиза #58. [BALANCE]",True,Food
+Фаиза,Food,8,Карта 4169 **** **** 3648 Оплата 169 KGS Фаиза 25.01.2026 12:29,[CARD] **** [CARD] Оплата 169 KGS Фаиза 25.01.2026 12:29,True,Food
+Фаиза,Food,9,Debit 729 KGS at Фаиза Bishkek. Avail. bal: 36933.90 KGS,Debit 729 KGS at Фаиза Bishkek. [BALANCE],True,Food
+Фаиза,Food,10,"DemirBank: оплата 141 сом, Фаиза, карта *0924, баланс 8494.12 сом","DemirBank: оплата 141 сом, Фаиза, карта [CARD], [BALANCE]",True,Food
+Фаиза,Food,11,Oplata 410 KGS Фаиза Bishkek 06.11.2026. Balans: 52794.86 KGS,Oplata 410 KGS Фаиза Bishkek 06.11.2026. [BALANCE],True,Food
+Фаиза,Food,12,"Сатып алуу, оплата 423.33 сом, Фаиза. Баланс 28463.78 сом","Сатып алуу, оплата 423.33 сом, Фаиза. [BALANCE]",True,Food
+Фаиза,Food,13,Bakai24. Покупка 280.11 KGS в Фаиза #16. Остаток 50843.29 KGS,Bakai24. Покупка 280.11 KGS в Фаиза #16. [BALANCE],True,Food
+Фаиза,Food,14,Purchase 2134 KGS Фаиза Bishkek #52. Ref 299254. Card *7854,Purchase 2134 KGS Фаиза Bishkek #52. Ref 299254. Card [CARD],True,Food
+Фаиза,Food,15,Оплата услуг 2061 сом: Фаиза. Тел. +996 700 69 22 70,Оплата услуг 2061 сом: Фаиза. Тел. [PHONE],True,Food
+Фаиза,Food,16,Оплата 363.67 KGS принята. Фаиза. Плательщик: Өмүр Т.,Оплата 363.67 KGS принята. Фаиза. Плательщик: [PERSON],True,Food
+Фаиза,Food,17,QR payment 1964.59 KGS Фаиза 15:29 Balance: 57993.85 KGS,QR payment 1964.59 KGS Фаиза 15:29 [BALANCE],True,Food
+Dodo Pizza,Food,0,"Оплата 620.00 KGS, Dodo Pizza Bishkek. Карта *0794. Остаток: 45883.90 KGS","Оплата 620.00 KGS, Dodo Pizza Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Dodo Pizza,Food,1,"Pokupka 964.29 KGS, Dodo Pizza #41. Karta *7993. Ostatok: 1042.33 KGS","Pokupka 964.29 KGS, Dodo Pizza #41. Karta [CARD]. [BALANCE]",True,Other
+Dodo Pizza,Food,2,Списание 83.26 KGS Dodo Pizza. Доступно: 31510.69 KGS,Списание 83.26 KGS Dodo Pizza. [BALANCE],True,Other
+Dodo Pizza,Food,3,Оплата по QR 133.01 KGS. Dodo Pizza. 28.11.2026 20:02,Оплата по QR 133.01 KGS. Dodo Pizza. 28.11.2026 20:02,True,Other
+Dodo Pizza,Food,4,Purc̲hase : 689 KGS Dodo Pizza Card : 4169****1562 Available balance: 53697.99 KGS,Purchase : 689 KGS Dodo Pizza Card : [CARD] [BALANCE],True,Other
+Dodo Pizza,Food,5,‎Оплата 546 KGS‎ Dodo Pizza,Оплата 546 KGS Dodo Pizza,True,Other
+Dodo Pizza,Food,6,Payment 94.26 KGS to Dodo Pizza Bishkek from account 1180000900427880,Payment 94.26 KGS to Dodo Pizza Bishkek from account [CARD],True,Other
+Dodo Pizza,Food,7,"Spisanie: 1579 KGS, Dodo Pizza. Dostupno: 38083.96 KGS","Spisanie: 1579 KGS, Dodo Pizza. [BALANCE]",True,Other
+Dodo Pizza,Food,8,Карта 4169 **** **** 4390 Оплата 324.00 KGS Dodo Pizza #40 23.11.2026 10:47,[CARD] **** [CARD] Оплата 324.00 KGS Dodo Pizza #40 23.11.2026 10:47,True,Other
+Dodo Pizza,Food,9,Debit 388 KGS at Dodo Pizza. Avail. bal: 1673.09 KGS,Debit 388 KGS at Dodo Pizza. [BALANCE],True,Other
+Dodo Pizza,Food,10,"DemirBank: оплата 215 сом, Dodo Pizza #58, карта *2777, баланс 8416.52 сом","DemirBank: оплата 215 сом, Dodo Pizza #58, карта [CARD], [BALANCE]",True,Other
+Dodo Pizza,Food,11,Oplata 484.49 KGS Dodo Pizza 13.06.2026. Balans: 18349.01 KGS,Oplata 484.49 KGS Dodo Pizza 13.06.2026. [BALANCE],True,Other
+Dodo Pizza,Food,12,"Сатып алуу, оплата 831.29 сом, Dodo Pizza #21. Баланс 57878.02 сом","Сатып алуу, оплата 831.29 сом, Dodo Pizza #21. [BALANCE]",True,Other
+Dodo Pizza,Food,13,Bakai24. Покупка 126 KGS в Dodo Pizza. Остаток 10877.64 KGS,Bakai24. Покупка 126 KGS в Dodo Pizza. [BALANCE],True,Other
+Dodo Pizza,Food,14,Purchase 373 KGS Dodo Pizza. Ref 177558. Card *3965,Purchase 373 KGS Dodo Pizza. Ref 177558. Card [CARD],True,Other
+Dodo Pizza,Food,15,Оплата услуг 1314.35 сом: Dodo Pizza. Тел. +996 555 94 95 55,Оплата услуг 1314.35 сом: Dodo Pizza. Тел. [PHONE],True,Other
+Dodo Pizza,Food,16,Оплата 778 KGS принята. Dodo Pizza #42. Плательщик: Айгуль К.,Оплата 778 KGS принята. Dodo Pizza #42. Плательщик: [PERSON],True,Other
+Dodo Pizza,Food,17,QR payment 1370 KGS Dodo Pizza 12:26 Balance: 59862.39 KGS,QR payment 1370 KGS Dodo Pizza 12:26 [BALANCE],True,Other
+Chicken Star,Food,0,"Оплата 468.57 KGS, Chicken Star. Карта *7412. Остаток: 19202.68 KGS","Оплата 468.57 KGS, Chicken Star. Карта [CARD]. [BALANCE]",True,Other
+Chicken Star,Food,1,"Pokupka 520.67 KGS, Chicken Star. Karta *6985. Ostatok: 57511.91 KGS","Pokupka 520.67 KGS, Chicken Star. Karta [CARD]. [BALANCE]",True,Other
+Chicken Star,Food,2,Списание 622 KGS Chicken Star. Доступно: 16772.86 KGS,Списание 622 KGS Chicken Star. [BALANCE],True,Other
+Chicken Star,Food,3,Оплата по QR 306.01 KGS. Chicken Star Bishkek. 19.02.2026 13:22,Оплата по QR 306.01 KGS. Chicken Star Bishkek. 19.02.2026 13:22,True,Other
+Chicken Star,Food,4,Purc̲hase : 311.97 KGS Chicken Star Bishkek #8 Card : 4169****2316 Available balance: 30698.41 KGS,Purchase : 311.97 KGS Chicken Star Bishkek #8 Card : [CARD] [BALANCE],True,Other
+Chicken Star,Food,5,‎Оплата 268.93 KGS‎ Chicken Star,Оплата 268.93 KGS Chicken Star,True,Other
+Chicken Star,Food,6,Payment 803 KGS to Chicken Star from account 1180000336791759,Payment 803 KGS to Chicken Star from account [CARD],True,Other
+Chicken Star,Food,7,"Spisanie: 2440 KGS, Chicken Star Bishkek. Dostupno: 34405.57 KGS","Spisanie: 2440 KGS, Chicken Star Bishkek. [BALANCE]",True,Other
+Chicken Star,Food,8,Карта 4169 **** **** 7368 Оплата 857 KGS Chicken Star Bishkek 28.02.2026 15:55,[CARD] **** [CARD] Оплата 857 KGS Chicken Star Bishkek 28.02.2026 15:55,True,Other
+Chicken Star,Food,9,Debit 370 KGS at Chicken Star. Avail. bal: 48345.89 KGS,Debit 370 KGS at Chicken Star. [BALANCE],True,Other
+Chicken Star,Food,10,"DemirBank: оплата 130 сом, Chicken Star Bishkek, карта *6434, баланс 29418.58 сом","DemirBank: оплата 130 сом, Chicken Star Bishkek, карта [CARD], [BALANCE]",True,Other
+Chicken Star,Food,11,Oplata 1434 KGS Chicken Star 28.12.2026. Balans: 34959.14 KGS,Oplata 1434 KGS Chicken Star 28.12.2026. [BALANCE],True,Other
+Chicken Star,Food,12,"Сатып алуу, оплата 1329.58 сом, Chicken Star. Баланс 20331.53 сом","Сатып алуу, оплата 1329.58 сом, Chicken Star. [BALANCE]",True,Other
+Chicken Star,Food,13,Bakai24. Покупка 187 KGS в Chicken Star. Остаток 12218.86 KGS,Bakai24. Покупка 187 KGS в Chicken Star. [BALANCE],True,Other
+Chicken Star,Food,14,Purchase 628 KGS Chicken Star Bishkek. Ref 599968. Card *3836,Purchase 628 KGS Chicken Star Bishkek. Ref 599968. Card [CARD],True,Other
+Chicken Star,Food,15,Оплата услуг 375 сом: Chicken Star #45. Тел. +996 555 50 57 48,Оплата услуг 375 сом: Chicken Star #45. Тел. [PHONE],True,Other
+Chicken Star,Food,16,Оплата 2474 KGS принята. Chicken Star. Плательщик: Өмүр Т.,Оплата 2474 KGS принята. Chicken Star. Плательщик: [PERSON],True,Other
+Chicken Star,Food,17,QR payment 262 KGS Chicken Star 11:17 Balance: 57798.60 KGS,QR payment 262 KGS Chicken Star 11:17 [BALANCE],True,Other
+Куликовский,Food,0,"Оплата 3407 KGS, Куликовский. Карта *4942. Остаток: 12406.20 KGS","Оплата 3407 KGS, Куликовский. Карта [CARD]. [BALANCE]",True,Food
+Куликовский,Food,1,"Pokupka 671 KGS, Куликовский Bishkek. Karta *5916. Ostatok: 56042.07 KGS","Pokupka 671 KGS, Куликовский Bishkek. Karta [CARD]. [BALANCE]",True,Food
+Куликовский,Food,2,Списание 507 KGS Куликовский. Доступно: 25472.16 KGS,Списание 507 KGS Куликовский. [BALANCE],True,Food
+Куликовский,Food,3,Оплата по QR 1374.63 KGS. Куликовский. 14.12.2026 21:15,Оплата по QR 1374.63 KGS. Куликовский. 14.12.2026 21:15,True,Food
+Куликовский,Food,4,Purc̲hase : 2077.47 KGS Куликовский Card : 4169****2248 Available balance: 42119.83 KGS,Purchase : 2077.47 KGS Куликовский Card : [CARD] [BALANCE],True,Food
+Куликовский,Food,5,‎Оплата 741 KGS‎ Куликовский,Оплата 741 KGS Куликовский,True,Food
+Куликовский,Food,6,Payment 580.17 KGS to Куликовский from account 1180000895406424,Payment 580.17 KGS to Куликовский from account [CARD],True,Food
+Куликовский,Food,7,"Spisanie: 1694 KGS, Куликовский. Dostupno: 13548.47 KGS","Spisanie: 1694 KGS, Куликовский. [BALANCE]",True,Food
+Куликовский,Food,8,Карта 4169 **** **** 5362 Оплата 458 KGS Куликовский #15 15.01.2026 13:12,[CARD] **** [CARD] Оплата 458 KGS Куликовский #15 15.01.2026 13:12,True,Food
+Куликовский,Food,9,Debit 832 KGS at Куликовский. Avail. bal: 9118.93 KGS,Debit 832 KGS at Куликовский. [BALANCE],True,Food
+Куликовский,Food,10,"DemirBank: оплата 340 сом, Куликовский, карта *6878, баланс 29572.53 сом","DemirBank: оплата 340 сом, Куликовский, карта [CARD], [BALANCE]",True,Food
+Куликовский,Food,11,Oplata 635 KGS Куликовский 19.01.2026. Balans: 4582.35 KGS,Oplata 635 KGS Куликовский 19.01.2026. [BALANCE],True,Food
+Куликовский,Food,12,"Сатып алуу, оплата 449 сом, Куликовский. Баланс 46818.23 сом","Сатып алуу, оплата 449 сом, Куликовский. [BALANCE]",True,Food
+Куликовский,Food,13,Bakai24. Покупка 430 KGS в Куликовский. Остаток 9541.16 KGS,Bakai24. Покупка 430 KGS в Куликовский. [BALANCE],True,Food
+Куликовский,Food,14,Purchase 416.36 KGS Куликовский. Ref 361989. Card *2848,Purchase 416.36 KGS Куликовский. Ref 361989. Card [CARD],True,Food
+Куликовский,Food,15,Оплата услуг 1093 сом: Куликовский Bishkek. Тел. +996 700 26 21 52,Оплата услуг 1093 сом: Куликовский Bishkek. Тел. [PHONE],True,Food
+Куликовский,Food,16,Оплата 148 KGS принята. Куликовский Bishkek. Плательщик: Айгуль К.,Оплата 148 KGS принята. Куликовский Bishkek. Плательщик: [PERSON],True,Food
+Куликовский,Food,17,QR payment 282.36 KGS Куликовский Bishkek 14:08 Balance: 28793.95 KGS,QR payment 282.36 KGS Куликовский Bishkek 14:08 [BALANCE],True,Food
+Glovo,Food,0,"Оплата 972 KGS, Glovo. Карта *7940. Остаток: 20707.64 KGS","Оплата 972 KGS, Glovo. Карта [CARD]. [BALANCE]",True,Other
+Glovo,Food,1,"Pokupka 599 KGS, Glovo. Karta *2615. Ostatok: 6098.05 KGS","Pokupka 599 KGS, Glovo. Karta [CARD]. [BALANCE]",True,Other
+Glovo,Food,2,Списание 941 KGS Glovo. Доступно: 54847.40 KGS,Списание 941 KGS Glovo. [BALANCE],True,Other
+Glovo,Food,3,Оплата по QR 216.07 KGS. Glovo. 11.10.2026 11:51,Оплата по QR 216.07 KGS. Glovo. 11.10.2026 11:51,True,Other
+Glovo,Food,4,Purc̲hase : 525.28 KGS Glovo Bishkek Card : 4169****6481 Available balance: 35202.40 KGS,Purchase : 525.28 KGS Glovo Bishkek Card : [CARD] [BALANCE],True,Other
+Glovo,Food,5,‎Оплата 872 KGS‎ Glovo Bishkek,Оплата 872 KGS Glovo Bishkek,True,Other
+Glovo,Food,6,Payment 183 KGS to Glovo Bishkek from account 1180000280267742,Payment 183 KGS to Glovo Bishkek from account [CARD],True,Other
+Glovo,Food,7,"Spisanie: 780 KGS, Glovo Bishkek. Dostupno: 2984.03 KGS","Spisanie: 780 KGS, Glovo Bishkek. [BALANCE]",True,Other
+Glovo,Food,8,Карта 4169 **** **** 7393 Оплата 811.19 KGS Glovo 28.01.2026 12:01,[CARD] **** [CARD] Оплата 811.19 KGS Glovo 28.01.2026 12:01,True,Other
+Glovo,Food,9,Debit 1503 KGS at Glovo Bishkek #58. Avail. bal: 42299.83 KGS,Debit 1503 KGS at Glovo Bishkek #58. [BALANCE],True,Other
+Glovo,Food,10,"DemirBank: оплата 2057 сом, Glovo, карта *4872, баланс 14329.14 сом","DemirBank: оплата 2057 сом, Glovo, карта [CARD], [BALANCE]",True,Other
+Glovo,Food,11,Oplata 597.85 KGS Glovo Bishkek 03.08.2026. Balans: 38327.62 KGS,Oplata 597.85 KGS Glovo Bishkek 03.08.2026. [BALANCE],True,Other
+Glovo,Food,12,"Сатып алуу, оплата 342.47 сом, Glovo Bishkek. Баланс 15877.71 сом","Сатып алуу, оплата 342.47 сом, Glovo Bishkek. [BALANCE]",True,Other
+Glovo,Food,13,Bakai24. Покупка 829 KGS в Glovo. Остаток 57941.10 KGS,Bakai24. Покупка 829 KGS в Glovo. [BALANCE],True,Other
+Glovo,Food,14,Purchase 105.15 KGS Glovo. Ref 556542. Card *3471,Purchase 105.15 KGS Glovo. Ref 556542. Card [CARD],True,Other
+Glovo,Food,15,Оплата услуг 829 сом: Glovo. Тел. +996 777 89 85 76,Оплата услуг 829 сом: Glovo. Тел. [PHONE],True,Other
+Glovo,Food,16,Оплата 865 KGS принята. Glovo Bishkek #37. Плательщик: Bermet S.,Оплата 865 KGS принята. Glovo Bishkek #37. Плательщик: [PERSON],True,Other
+Glovo,Food,17,QR payment 333 KGS Glovo #18 11:03 Balance: 2423.07 KGS,QR payment 333 KGS Glovo #18 11:03 [BALANCE],True,Other
+KFC,Food,0,"Оплата 2850 KGS, KFC. Карта *3734. Остаток: 8149.69 KGS","Оплата 2850 KGS, KFC. Карта [CARD]. [BALANCE]",True,Other
+KFC,Food,1,"Pokupka 3398 KGS, KFC Bishkek. Karta *6126. Ostatok: 49278.94 KGS","Pokupka 3398 KGS, KFC Bishkek. Karta [CARD]. [BALANCE]",True,Other
+KFC,Food,2,Списание 376.47 KGS KFC Bishkek. Доступно: 30357.07 KGS,Списание 376.47 KGS KFC Bishkek. [BALANCE],True,Other
+KFC,Food,3,Оплата по QR 1694.91 KGS. KFC. 28.10.2026 20:13,Оплата по QR 1694.91 KGS. KFC. 28.10.2026 20:13,True,Other
+KFC,Food,4,Purc̲hase : 470.55 KGS KFC #50 Card : 4169****0138 Available balance: 13503.82 KGS,Purchase : 470.55 KGS KFC #50 Card : [CARD] [BALANCE],True,Other
+KFC,Food,5,‎Оплата 537 KGS‎ KFC Bishkek,Оплата 537 KGS KFC Bishkek,True,Other
+KFC,Food,6,Payment 2361.92 KGS to KFC Bishkek from account 1180000964823687,Payment 2361.92 KGS to KFC Bishkek from account [CARD],True,Other
+KFC,Food,7,"Spisanie: 401.20 KGS, KFC Bishkek #32. Dostupno: 48979.28 KGS","Spisanie: 401.20 KGS, KFC Bishkek #32. [BALANCE]",True,Other
+KFC,Food,8,Карта 4169 **** **** 7713 Оплата 854.81 KGS KFC 09.12.2026 20:35,[CARD] **** [CARD] Оплата 854.81 KGS KFC 09.12.2026 20:35,True,Other
+KFC,Food,9,Debit 120.83 KGS at KFC. Avail. bal: 35175.68 KGS,Debit 120.83 KGS at KFC. [BALANCE],True,Other
+KFC,Food,10,"DemirBank: оплата 379.79 сом, KFC, карта *2470, баланс 8328.18 сом","DemirBank: оплата 379.79 сом, KFC, карта [CARD], [BALANCE]",True,Other
+KFC,Food,11,Oplata 113.95 KGS KFC 25.02.2026. Balans: 29425.67 KGS,Oplata 113.95 KGS KFC 25.02.2026. [BALANCE],True,Other
+KFC,Food,12,"Сатып алуу, оплата 517.39 сом, KFC Bishkek. Баланс 13653.32 сом","Сатып алуу, оплата 517.39 сом, KFC Bishkek. [BALANCE]",True,Other
+KFC,Food,13,Bakai24. Покупка 1177.92 KGS в KFC Bishkek. Остаток 20629.70 KGS,Bakai24. Покупка 1177.92 KGS в KFC Bishkek. [BALANCE],True,Other
+KFC,Food,14,Purchase 111.04 KGS KFC. Ref 150947. Card *0612,Purchase 111.04 KGS KFC. Ref 150947. Card [CARD],True,Other
+KFC,Food,15,Оплата услуг 401 сом: KFC #8. Тел. +996 700 94 22 94,Оплата услуг 401 сом: KFC #8. Тел. [PHONE],True,Other
+KFC,Food,16,Оплата 230.76 KGS принята. KFC Bishkek. Плательщик: NURLAN B.,Оплата 230.76 KGS принята. KFC Bishkek. Плательщик: [PERSON],True,Other
+KFC,Food,17,QR payment 669.62 KGS KFC 22:16 Balance: 4595.39 KGS,QR payment 669.62 KGS KFC 22:16 [BALANCE],True,Other
+Imperia Pizza,Food,0,"Оплата 181 KGS, Imperia Pizza Bishkek. Карта *5123. Остаток: 25617.11 KGS","Оплата 181 KGS, Imperia Pizza Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Imperia Pizza,Food,1,"Pokupka 2315.93 KGS, Imperia Pizza. Karta *5615. Ostatok: 11053.88 KGS","Pokupka 2315.93 KGS, Imperia Pizza. Karta [CARD]. [BALANCE]",True,Other
+Imperia Pizza,Food,2,Списание 201 KGS Imperia Pizza Bishkek. Доступно: 40735.75 KGS,Списание 201 KGS Imperia Pizza Bishkek. [BALANCE],True,Other
+Imperia Pizza,Food,3,Оплата по QR 190.69 KGS. Imperia Pizza Bishkek. 19.12.2026 17:14,Оплата по QR 190.69 KGS. Imperia Pizza Bishkek. 19.12.2026 17:14,True,Other
+Imperia Pizza,Food,4,Purc̲hase : 273 KGS Imperia Pizza Bishkek Card : 4169****6305 Available balance: 9004.40 KGS,Purchase : 273 KGS Imperia Pizza Bishkek Card : [CARD] [BALANCE],True,Other
+Imperia Pizza,Food,5,‎Оплата 325.74 KGS‎ Imperia Pizza #32,Оплата 325.74 KGS Imperia Pizza #32,True,Other
+Imperia Pizza,Food,6,Payment 153 KGS to Imperia Pizza from account 1180000986812783,Payment 153 KGS to Imperia Pizza from account [CARD],True,Other
+Imperia Pizza,Food,7,"Spisanie: 445 KGS, Imperia Pizza. Dostupno: 50674.61 KGS","Spisanie: 445 KGS, Imperia Pizza. [BALANCE]",True,Other
+Imperia Pizza,Food,8,Карта 4169 **** **** 4783 Оплата 150 KGS Imperia Pizza Bishkek 12.12.2026 09:02,[CARD] **** [CARD] Оплата 150 KGS Imperia Pizza Bishkek 12.12.2026 09:02,True,Other
+Imperia Pizza,Food,9,Debit 364 KGS at Imperia Pizza Bishkek #55. Avail. bal: 6555.17 KGS,Debit 364 KGS at Imperia Pizza Bishkek #55. [BALANCE],True,Other
+Imperia Pizza,Food,10,"DemirBank: оплата 1114.67 сом, Imperia Pizza, карта *9586, баланс 29027.62 сом","DemirBank: оплата 1114.67 сом, Imperia Pizza, карта [CARD], [BALANCE]",True,Other
+Imperia Pizza,Food,11,Oplata 1357 KGS Imperia Pizza 11.05.2026. Balans: 16488.39 KGS,Oplata 1357 KGS Imperia Pizza 11.05.2026. [BALANCE],True,Other
+Imperia Pizza,Food,12,"Сатып алуу, оплата 166 сом, Imperia Pizza. Баланс 12133.26 сом","Сатып алуу, оплата 166 сом, Imperia Pizza. [BALANCE]",True,Other
+Imperia Pizza,Food,13,Bakai24. Покупка 197.02 KGS в Imperia Pizza. Остаток 56566.15 KGS,Bakai24. Покупка 197.02 KGS в Imperia Pizza. [BALANCE],True,Other
+Imperia Pizza,Food,14,Purchase 77.11 KGS Imperia Pizza #4. Ref 313910. Card *4695,Purchase 77.11 KGS Imperia Pizza #4. Ref 313910. Card [CARD],True,Other
+Imperia Pizza,Food,15,Оплата услуг 558 сом: Imperia Pizza. Тел. +996 700 59 63 97,Оплата услуг 558 сом: Imperia Pizza. Тел. [PHONE],True,Other
+Imperia Pizza,Food,16,Оплата 180 KGS принята. Imperia Pizza #48. Плательщик: NURLAN B.,Оплата 180 KGS принята. Imperia Pizza #48. Плательщик: [PERSON],True,Other
+Imperia Pizza,Food,17,QR payment 102.57 KGS Imperia Pizza 08:27 Balance: 44131.26 KGS,QR payment 102.57 KGS Imperia Pizza 08:27 [BALANCE],True,Other
+Adriano,Food,0,"Оплата 2545 KGS, Adriano Bishkek. Карта *4934. Остаток: 29484.00 KGS","Оплата 2545 KGS, Adriano Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Adriano,Food,1,"Pokupka 372.27 KGS, Adriano Bishkek. Karta *3624. Ostatok: 53015.46 KGS","Pokupka 372.27 KGS, Adriano Bishkek. Karta [CARD]. [BALANCE]",True,Other
+Adriano,Food,2,Списание 205 KGS Adriano Bishkek. Доступно: 57537.92 KGS,Списание 205 KGS Adriano Bishkek. [BALANCE],True,Other
+Adriano,Food,3,Оплата по QR 185.10 KGS. Adriano. 21.04.2026 13:32,Оплата по QR 185.10 KGS. Adriano. 21.04.2026 13:32,True,Other
+Adriano,Food,4,Purc̲hase : 433 KGS Adriano Bishkek Card : 4169****7130 Available balance: 38829.01 KGS,Purchase : 433 KGS Adriano Bishkek Card : [CARD] [BALANCE],True,Other
+Adriano,Food,5,‎Оплата 608.50 KGS‎ Adriano Bishkek,Оплата 608.50 KGS Adriano Bishkek,True,Other
+Adriano,Food,6,Payment 1279 KGS to Adriano from account 1180000836456606,Payment 1279 KGS to Adriano from account [CARD],True,Other
+Adriano,Food,7,"Spisanie: 452.10 KGS, Adriano. Dostupno: 47826.55 KGS","Spisanie: 452.10 KGS, Adriano. [BALANCE]",True,Other
+Adriano,Food,8,Карта 4169 **** **** 5633 Оплата 1453.72 KGS Adriano #3 21.09.2026 10:10,[CARD] **** [CARD] Оплата 1453.72 KGS Adriano #3 21.09.2026 10:10,True,Other
+Adriano,Food,9,Debit 628 KGS at Adriano. Avail. bal: 5982.32 KGS,Debit 628 KGS at Adriano. [BALANCE],True,Other
+Adriano,Food,10,"DemirBank: оплата 296 сом, Adriano, карта *5008, баланс 41638.14 сом","DemirBank: оплата 296 сом, Adriano, карта [CARD], [BALANCE]",True,Other
+Adriano,Food,11,Oplata 665.56 KGS Adriano 15.08.2026. Balans: 52685.36 KGS,Oplata 665.56 KGS Adriano 15.08.2026. [BALANCE],True,Other
+Adriano,Food,12,"Сатып алуу, оплата 85 сом, Adriano Bishkek. Баланс 53537.10 сом","Сатып алуу, оплата 85 сом, Adriano Bishkek. [BALANCE]",True,Other
+Adriano,Food,13,Bakai24. Покупка 962.94 KGS в Adriano. Остаток 44020.29 KGS,Bakai24. Покупка 962.94 KGS в Adriano. [BALANCE],True,Other
+Adriano,Food,14,Purchase 782.09 KGS Adriano Bishkek. Ref 476224. Card *9279,Purchase 782.09 KGS Adriano Bishkek. Ref 476224. Card [CARD],True,Other
+Adriano,Food,15,Оплата услуг 846 сом: Adriano Bishkek. Тел. +996 777 76 91 45,Оплата услуг 846 сом: Adriano Bishkek. Тел. [PHONE],True,Other
+Adriano,Food,16,Оплата 115.12 KGS принята. Adriano Bishkek. Плательщик: Асан А.,Оплата 115.12 KGS принята. Adriano Bishkek. Плательщик: [PERSON],True,Other
+Adriano,Food,17,QR payment 208.77 KGS Adriano #11 19:52 Balance: 11295.65 KGS,QR payment 208.77 KGS Adriano #11 19:52 [BALANCE],True,Other
+Шоро,Food,0,"Оплата 733.19 KGS, Шоро. Карта *3992. Остаток: 2684.35 KGS","Оплата 733.19 KGS, Шоро. Карта [CARD]. [BALANCE]",True,Other
+Шоро,Food,1,"Pokupka 545 KGS, Шоро Bishkek. Karta *4644. Ostatok: 56840.51 KGS","Pokupka 545 KGS, Шоро Bishkek. Karta [CARD]. [BALANCE]",True,Other
+Шоро,Food,2,Списание 689 KGS Шоро. Доступно: 55348.88 KGS,Списание 689 KGS Шоро. [BALANCE],True,Other
+Шоро,Food,3,Оплата по QR 425.98 KGS. Шоро. 20.01.2026 22:50,Оплата по QR 425.98 KGS. Шоро. 20.01.2026 22:50,True,Other
+Шоро,Food,4,Purc̲hase : 800.26 KGS Шоро Card : 4169****0711 Available balance: 41888.80 KGS,Purchase : 800.26 KGS Шоро Card : [CARD] [BALANCE],True,Other
+Шоро,Food,5,‎Оплата 100 KGS‎ Шоро Bishkek #31,Оплата 100 KGS Шоро Bishkek #31,True,Other
+Шоро,Food,6,Payment 420.93 KGS to Шоро Bishkek from account 1180000492607356,Payment 420.93 KGS to Шоро Bishkek from account [CARD],True,Other
+Шоро,Food,7,"Spisanie: 159.96 KGS, Шоро. Dostupno: 34701.30 KGS","Spisanie: 159.96 KGS, Шоро. [BALANCE]",True,Other
+Шоро,Food,8,Карта 4169 **** **** 0852 Оплата 391 KGS Шоро #33 21.01.2026 20:05,[CARD] **** [CARD] Оплата 391 KGS Шоро #33 21.01.2026 20:05,True,Other
+Шоро,Food,9,Debit 908 KGS at Шоро Bishkek. Avail. bal: 36876.54 KGS,Debit 908 KGS at Шоро Bishkek. [BALANCE],True,Other
+Шоро,Food,10,"DemirBank: оплата 950.69 сом, Шоро Bishkek, карта *9822, баланс 30681.82 сом","DemirBank: оплата 950.69 сом, Шоро Bishkek, карта [CARD], [BALANCE]",True,Other
+Шоро,Food,11,Oplata 307.96 KGS Шоро Bishkek 24.12.2026. Balans: 31112.79 KGS,Oplata 307.96 KGS Шоро Bishkek 24.12.2026. [BALANCE],True,Other
+Шоро,Food,12,"Сатып алуу, оплата 605 сом, Шоро. Баланс 378.62 сом","Сатып алуу, оплата 605 сом, Шоро. [BALANCE]",True,Other
+Шоро,Food,13,Bakai24. Покупка 1537 KGS в Шоро. Остаток 33833.80 KGS,Bakai24. Покупка 1537 KGS в Шоро. [BALANCE],True,Other
+Шоро,Food,14,Purchase 873 KGS Шоро Bishkek #41. Ref 972600. Card *5172,Purchase 873 KGS Шоро Bishkek #41. Ref 972600. Card [CARD],True,Other
+Шоро,Food,15,Оплата услуг 466 сом: Шоро. Тел. +996 777 35 40 40,Оплата услуг 466 сом: Шоро. Тел. [PHONE],True,Other
+Шоро,Food,16,Оплата 178.88 KGS принята. Шоро Bishkek. Плательщик: Bermet S.,Оплата 178.88 KGS принята. Шоро Bishkek. Плательщик: [PERSON],True,Other
+Шоро,Food,17,QR payment 1963.57 KGS Шоро 14:14 Balance: 59065.24 KGS,QR payment 1963.57 KGS Шоро 14:14 [BALANCE],True,Other
+Yandex Go,Transport,0,"Оплата 292.02 KGS, Yandex Go #23. Карта *1972. Остаток: 41924.85 KGS","Оплата 292.02 KGS, Yandex Go #23. Карта [CARD]. [BALANCE]",True,Transport
+Yandex Go,Transport,1,"Pokupka 255.89 KGS, Yandex Go. Karta *5621. Ostatok: 22018.86 KGS","Pokupka 255.89 KGS, Yandex Go. Karta [CARD]. [BALANCE]",True,Transport
+Yandex Go,Transport,2,Списание 2312 KGS Yandex Go Bishkek #37. Доступно: 33364.87 KGS,Списание 2312 KGS Yandex Go Bishkek #37. [BALANCE],True,Transport
+Yandex Go,Transport,3,Оплата по QR 1506 KGS. Yandex Go. 18.10.2026 08:25,Оплата по QR 1506 KGS. Yandex Go. 18.10.2026 08:25,True,Transport
+Yandex Go,Transport,4,Purc̲hase : 331 KGS Yandex Go #48 Card : 4169****4222 Available balance: 20714.00 KGS,Purchase : 331 KGS Yandex Go #48 Card : [CARD] [BALANCE],True,Transport
+Yandex Go,Transport,5,‎Оплата 302 KGS‎ Yandex Go,Оплата 302 KGS Yandex Go,True,Transport
+Yandex Go,Transport,6,Payment 347 KGS to Yandex Go from account 1180000938564480,Payment 347 KGS to Yandex Go from account [CARD],True,Transport
+Yandex Go,Transport,7,"Spisanie: 231.27 KGS, Yandex Go Bishkek. Dostupno: 12713.23 KGS","Spisanie: 231.27 KGS, Yandex Go Bishkek. [BALANCE]",True,Transport
+Yandex Go,Transport,8,Карта 4169 **** **** 7260 Оплата 396 KGS Yandex Go Bishkek 05.09.2026 21:10,[CARD] **** [CARD] Оплата 396 KGS Yandex Go Bishkek 05.09.2026 21:10,True,Transport
+Yandex Go,Transport,9,Debit 262 KGS at Yandex Go. Avail. bal: 10704.49 KGS,Debit 262 KGS at Yandex Go. [BALANCE],True,Transport
+Yandex Go,Transport,10,"DemirBank: оплата 674.26 сом, Yandex Go, карта *5992, баланс 24791.01 сом","DemirBank: оплата 674.26 сом, Yandex Go, карта [CARD], [BALANCE]",True,Transport
+Yandex Go,Transport,11,Oplata 1843.93 KGS Yandex Go Bishkek 20.04.2026. Balans: 47898.09 KGS,Oplata 1843.93 KGS Yandex Go Bishkek 20.04.2026. [BALANCE],True,Transport
+Yandex Go,Transport,12,"Сатып алуу, оплата 1833.10 сом, Yandex Go Bishkek. Баланс 25392.14 сом","Сатып алуу, оплата 1833.10 сом, Yandex Go Bishkek. [BALANCE]",True,Transport
+Yandex Go,Transport,13,Bakai24. Покупка 196.80 KGS в Yandex Go. Остаток 6710.35 KGS,Bakai24. Покупка 196.80 KGS в Yandex Go. [BALANCE],True,Transport
+Yandex Go,Transport,14,Purchase 287.11 KGS Yandex Go Bishkek. Ref 327738. Card *7183,Purchase 287.11 KGS Yandex Go Bishkek. Ref 327738. Card [CARD],True,Transport
+Yandex Go,Transport,15,Оплата услуг 93 сом: Yandex Go. Тел. +996 700 58 11 25,Оплата услуг 93 сом: Yandex Go. Тел. [PHONE],True,Transport
+Yandex Go,Transport,16,Оплата 352.25 KGS принята. Yandex Go Bishkek. Плательщик: NURLAN B.,Оплата 352.25 KGS принята. Yandex Go Bishkek. Плательщик: [PERSON],True,Transport
+Yandex Go,Transport,17,QR payment 537.65 KGS Yandex Go 11:07 Balance: 12003.55 KGS,QR payment 537.65 KGS Yandex Go 11:07 [BALANCE],True,Transport
+Тулпар,Transport,0,"Оплата 739 KGS, Тулпар. Карта *2539. Остаток: 22346.78 KGS","Оплата 739 KGS, Тулпар. Карта [CARD]. [BALANCE]",True,Transport
+Тулпар,Transport,1,"Pokupka 524.73 KGS, Тулпар. Karta *5189. Ostatok: 58902.38 KGS","Pokupka 524.73 KGS, Тулпар. Karta [CARD]. [BALANCE]",True,Transport
+Тулпар,Transport,2,Списание 601.42 KGS Тулпар #58. Доступно: 11278.94 KGS,Списание 601.42 KGS Тулпар #58. [BALANCE],True,Transport
+Тулпар,Transport,3,Оплата по QR 276.63 KGS. Тулпар Bishkek. 06.01.2026 17:54,Оплата по QR 276.63 KGS. Тулпар Bishkek. 06.01.2026 17:54,True,Transport
+Тулпар,Transport,4,Purc̲hase : 109 KGS Тулпар Card : 4169****2525 Available balance: 36821.05 KGS,Purchase : 109 KGS Тулпар Card : [CARD] [BALANCE],True,Transport
+Тулпар,Transport,5,‎Оплата 481 KGS‎ Тулпар Bishkek #7,Оплата 481 KGS Тулпар Bishkek #7,True,Transport
+Тулпар,Transport,6,Payment 436.86 KGS to Тулпар from account 1180000952818991,Payment 436.86 KGS to Тулпар from account [CARD],True,Transport
+Тулпар,Transport,7,"Spisanie: 215 KGS, Тулпар. Dostupno: 43537.80 KGS","Spisanie: 215 KGS, Тулпар. [BALANCE]",True,Transport
+Тулпар,Transport,8,Карта 4169 **** **** 7515 Оплата 91.34 KGS Тулпар 14.02.2026 10:50,[CARD] **** [CARD] Оплата 91.34 KGS Тулпар 14.02.2026 10:50,True,Transport
+Тулпар,Transport,9,Debit 1220 KGS at Тулпар. Avail. bal: 36543.96 KGS,Debit 1220 KGS at Тулпар. [BALANCE],True,Transport
+Тулпар,Transport,10,"DemirBank: оплата 318.21 сом, Тулпар #3, карта *5159, баланс 1399.91 сом","DemirBank: оплата 318.21 сом, Тулпар #3, карта [CARD], [BALANCE]",True,Transport
+Тулпар,Transport,11,Oplata 204 KGS Тулпар Bishkek 10.02.2026. Balans: 15449.01 KGS,Oplata 204 KGS Тулпар Bishkek 10.02.2026. [BALANCE],True,Transport
+Тулпар,Transport,12,"Сатып алуу, оплата 2794.15 сом, Тулпар. Баланс 2338.56 сом","Сатып алуу, оплата 2794.15 сом, Тулпар. [BALANCE]",True,Transport
+Тулпар,Transport,13,Bakai24. Покупка 891.70 KGS в Тулпар. Остаток 3342.26 KGS,Bakai24. Покупка 891.70 KGS в Тулпар. [BALANCE],True,Transport
+Тулпар,Transport,14,Purchase 366 KGS Тулпар Bishkek. Ref 238610. Card *8269,Purchase 366 KGS Тулпар Bishkek. Ref 238610. Card [CARD],True,Transport
+Тулпар,Transport,15,Оплата услуг 137 сом: Тулпар Bishkek. Тел. +996 777 35 81 88,Оплата услуг 137 сом: Тулпар Bishkek. Тел. [PHONE],True,Transport
+Тулпар,Transport,16,Оплата 262 KGS принята. Тулпар. Плательщик: Асан А.,Оплата 262 KGS принята. Тулпар. Плательщик: [PERSON],True,Transport
+Тулпар,Transport,17,QR payment 135 KGS Тулпар 11:43 Balance: 26483.76 KGS,QR payment 135 KGS Тулпар 11:43 [BALANCE],True,Transport
+Namba Taxi,Transport,0,"Оплата 165.45 KGS, Namba Taxi. Карта *3424. Остаток: 44426.78 KGS","Оплата 165.45 KGS, Namba Taxi. Карта [CARD]. [BALANCE]",True,Transport
+Namba Taxi,Transport,1,"Pokupka 1853.52 KGS, Namba Taxi #38. Karta *0984. Ostatok: 17112.41 KGS","Pokupka 1853.52 KGS, Namba Taxi #38. Karta [CARD]. [BALANCE]",True,Transport
+Namba Taxi,Transport,2,Списание 3045.32 KGS Namba Taxi Bishkek. Доступно: 13947.00 KGS,Списание 3045.32 KGS Namba Taxi Bishkek. [BALANCE],True,Transport
+Namba Taxi,Transport,3,Оплата по QR 215.12 KGS. Namba Taxi. 01.06.2026 18:22,Оплата по QR 215.12 KGS. Namba Taxi. 01.06.2026 18:22,True,Transport
+Namba Taxi,Transport,4,Purc̲hase : 331 KGS Namba Taxi Card : 4169****2248 Available balance: 5358.92 KGS,Purchase : 331 KGS Namba Taxi Card : [CARD] [BALANCE],True,Transport
+Namba Taxi,Transport,5,‎Оплата 662.05 KGS‎ Namba Taxi,Оплата 662.05 KGS Namba Taxi,True,Transport
+Namba Taxi,Transport,6,Payment 590.75 KGS to Namba Taxi from account 1180000541578219,Payment 590.75 KGS to Namba Taxi from account [CARD],True,Transport
+Namba Taxi,Transport,7,"Spisanie: 1400.12 KGS, Namba Taxi Bishkek. Dostupno: 36780.49 KGS","Spisanie: 1400.12 KGS, Namba Taxi Bishkek. [BALANCE]",True,Transport
+Namba Taxi,Transport,8,Карта 4169 **** **** 7763 Оплата 653.93 KGS Namba Taxi 07.04.2026 08:26,[CARD] **** [CARD] Оплата 653.93 KGS Namba Taxi 07.04.2026 08:26,True,Transport
+Namba Taxi,Transport,9,Debit 1724 KGS at Namba Taxi #60. Avail. bal: 52019.82 KGS,Debit 1724 KGS at Namba Taxi #60. [BALANCE],True,Transport
+Namba Taxi,Transport,10,"DemirBank: оплата 576 сом, Namba Taxi, карта *0630, баланс 31286.88 сом","DemirBank: оплата 576 сом, Namba Taxi, карта [CARD], [BALANCE]",True,Transport
+Namba Taxi,Transport,11,Oplata 220 KGS Namba Taxi 14.05.2026. Balans: 27734.70 KGS,Oplata 220 KGS Namba Taxi 14.05.2026. [BALANCE],True,Transport
+Namba Taxi,Transport,12,"Сатып алуу, оплата 150 сом, Namba Taxi Bishkek. Баланс 8204.87 сом","Сатып алуу, оплата 150 сом, Namba Taxi Bishkek. [BALANCE]",True,Transport
+Namba Taxi,Transport,13,Bakai24. Покупка 729 KGS в Namba Taxi. Остаток 6938.48 KGS,Bakai24. Покупка 729 KGS в Namba Taxi. [BALANCE],True,Transport
+Namba Taxi,Transport,14,Purchase 2133 KGS Namba Taxi #11. Ref 539963. Card *2459,Purchase 2133 KGS Namba Taxi #11. Ref 539963. Card [CARD],True,Transport
+Namba Taxi,Transport,15,Оплата услуг 490 сом: Namba Taxi Bishkek. Тел. +996 700 66 20 86,Оплата услуг 490 сом: Namba Taxi Bishkek. Тел. [PHONE],True,Transport
+Namba Taxi,Transport,16,Оплата 196 KGS принята. Namba Taxi Bishkek. Плательщик: ИВАНОВ И.,Оплата 196 KGS принята. Namba Taxi Bishkek. Плательщик: [PERSON],True,Transport
+Namba Taxi,Transport,17,QR payment 422 KGS Namba Taxi #7 15:47 Balance: 34379.73 KGS,QR payment 422 KGS Namba Taxi #7 15:47 [BALANCE],True,Transport
+Газпромнефть АЗС,Transport,0,"Оплата 138.46 KGS, Газпромнефть АЗС. Карта *4496. Остаток: 19819.59 KGS","Оплата 138.46 KGS, Газпромнефть АЗС. Карта [CARD]. [BALANCE]",True,Transport
+Газпромнефть АЗС,Transport,1,"Pokupka 631 KGS, Газпромнефть АЗС. Karta *5797. Ostatok: 55633.61 KGS","Pokupka 631 KGS, Газпромнефть АЗС. Karta [CARD]. [BALANCE]",True,Transport
+Газпромнефть АЗС,Transport,2,Списание 614 KGS Газпромнефть АЗС. Доступно: 24901.06 KGS,Списание 614 KGS Газпромнефть АЗС. [BALANCE],True,Transport
+Газпромнефть АЗС,Transport,3,Оплата по QR 500.33 KGS. Газпромнефть АЗС Bishkek #20. 24.10.2026 17:01,Оплата по QR 500.33 KGS. Газпромнефть АЗС Bishkek #20. 24.10.2026 17:01,True,Transport
+Газпромнефть АЗС,Transport,4,Purc̲hase : 761 KGS Газпромнефть АЗС Card : 4169****8797 Available balance: 53766.12 KGS,Purchase : 761 KGS Газпромнефть АЗС Card : [CARD] [BALANCE],True,Transport
+Газпромнефть АЗС,Transport,5,‎Оплата 2057 KGS‎ Газпромнефть АЗС #37,Оплата 2057 KGS Газпромнефть АЗС #37,True,Transport
+Газпромнефть АЗС,Transport,6,Payment 782.37 KGS to Газпромнефть АЗС from account 1180000424945099,Payment 782.37 KGS to Газпромнефть АЗС from account [CARD],True,Transport
+Газпромнефть АЗС,Transport,7,"Spisanie: 1552.14 KGS, Газпромнефть АЗС. Dostupno: 54306.85 KGS","Spisanie: 1552.14 KGS, Газпромнефть АЗС. [BALANCE]",True,Transport
+Газпромнефть АЗС,Transport,8,Карта 4169 **** **** 7526 Оплата 675 KGS Газпромнефть АЗС 28.09.2026 09:00,[CARD] **** [CARD] Оплата 675 KGS Газпромнефть АЗС 28.09.2026 09:00,True,Transport
+Газпромнефть АЗС,Transport,9,Debit 705 KGS at Газпромнефть АЗС #50. Avail. bal: 38367.17 KGS,Debit 705 KGS at Газпромнефть АЗС #50. [BALANCE],True,Transport
+Газпромнефть АЗС,Transport,10,"DemirBank: оплата 546 сом, Газпромнефть АЗС Bishkek, карта *9000, баланс 19177.25 сом","DemirBank: оплата 546 сом, Газпромнефть АЗС Bishkek, карта [CARD], [BALANCE]",True,Transport
+Газпромнефть АЗС,Transport,11,Oplata 428.70 KGS Газпромнефть АЗС #2 13.03.2026. Balans: 5258.56 KGS,Oplata 428.70 KGS Газпромнефть АЗС #2 13.03.2026. [BALANCE],True,Transport
+Газпромнефть АЗС,Transport,12,"Сатып алуу, оплата 1338 сом, Газпромнефть АЗС. Баланс 34110.58 сом","Сатып алуу, оплата 1338 сом, Газпромнефть АЗС. [BALANCE]",True,Transport
+Газпромнефть АЗС,Transport,13,Bakai24. Покупка 3912.99 KGS в Газпромнефть АЗС #58. Остаток 47347.84 KGS,Bakai24. Покупка 3912.99 KGS в Газпромнефть АЗС #58. [BALANCE],True,Transport
+Газпромнефть АЗС,Transport,14,Purchase 622.86 KGS Газпромнефть АЗС Bishkek. Ref 583367. Card *1752,Purchase 622.86 KGS Газпромнефть АЗС Bishkek. Ref 583367. Card [CARD],True,Transport
+Газпромнефть АЗС,Transport,15,Оплата услуг 478.60 сом: Газпромнефть АЗС Bishkek. Тел. +996 555 32 94 95,Оплата услуг 478.60 сом: Газпромнефть АЗС Bishkek. Тел. [PHONE],True,Transport
+Газпромнефть АЗС,Transport,16,Оплата 887 KGS принята. Газпромнефть АЗС. Плательщик: Өмүр Т.,Оплата 887 KGS принята. Газпромнефть АЗС. Плательщик: [PERSON],True,Transport
+Газпромнефть АЗС,Transport,17,QR payment 207.39 KGS Газпромнефть АЗС 20:09 Balance: 54205.03 KGS,QR payment 207.39 KGS Газпромнефть АЗС 20:09 [BALANCE],True,Transport
+Rosneft,Transport,0,"Оплата 743 KGS, Rosneft. Карта *4989. Остаток: 55118.25 KGS","Оплата 743 KGS, Rosneft. Карта [CARD]. [BALANCE]",True,Other
+Rosneft,Transport,1,"Pokupka 534 KGS, Rosneft #58. Karta *5885. Ostatok: 6670.93 KGS","Pokupka 534 KGS, Rosneft #58. Karta [CARD]. [BALANCE]",True,Other
+Rosneft,Transport,2,Списание 794.52 KGS Rosneft. Доступно: 50615.33 KGS,Списание 794.52 KGS Rosneft. [BALANCE],True,Other
+Rosneft,Transport,3,Оплата по QR 257 KGS. Rosneft Bishkek. 23.10.2026 22:27,Оплата по QR 257 KGS. Rosneft Bishkek. 23.10.2026 22:27,True,Other
+Rosneft,Transport,4,Purc̲hase : 438.33 KGS Rosneft Card : 4169****3878 Available balance: 42756.59 KGS,Purchase : 438.33 KGS Rosneft Card : [CARD] [BALANCE],True,Other
+Rosneft,Transport,5,‎Оплата 1044 KGS‎ Rosneft,Оплата 1044 KGS Rosneft,True,Other
+Rosneft,Transport,6,Payment 678 KGS to Rosneft from account 1180000603834447,Payment 678 KGS to Rosneft from account [CARD],True,Other
+Rosneft,Transport,7,"Spisanie: 612 KGS, Rosneft Bishkek #60. Dostupno: 3778.92 KGS","Spisanie: 612 KGS, Rosneft Bishkek #60. [BALANCE]",True,Other
+Rosneft,Transport,8,Карта 4169 **** **** 4603 Оплата 1044.61 KGS Rosneft Bishkek 09.01.2026 19:07,[CARD] **** [CARD] Оплата 1044.61 KGS Rosneft Bishkek 09.01.2026 19:07,True,Other
+Rosneft,Transport,9,Debit 900 KGS at Rosneft. Avail. bal: 20636.59 KGS,Debit 900 KGS at Rosneft. [BALANCE],True,Other
+Rosneft,Transport,10,"DemirBank: оплата 91.78 сом, Rosneft, карта *4331, баланс 45353.49 сом","DemirBank: оплата 91.78 сом, Rosneft, карта [CARD], [BALANCE]",True,Other
+Rosneft,Transport,11,Oplata 225.76 KGS Rosneft 15.07.2026. Balans: 55640.63 KGS,Oplata 225.76 KGS Rosneft 15.07.2026. [BALANCE],True,Other
+Rosneft,Transport,12,"Сатып алуу, оплата 348.05 сом, Rosneft. Баланс 23530.11 сом","Сатып алуу, оплата 348.05 сом, Rosneft. [BALANCE]",True,Other
+Rosneft,Transport,13,Bakai24. Покупка 617 KGS в Rosneft. Остаток 24733.80 KGS,Bakai24. Покупка 617 KGS в Rosneft. [BALANCE],True,Other
+Rosneft,Transport,14,Purchase 2143 KGS Rosneft Bishkek #39. Ref 494220. Card *1995,Purchase 2143 KGS Rosneft Bishkek #39. Ref 494220. Card [CARD],True,Other
+Rosneft,Transport,15,Оплата услуг 222 сом: Rosneft. Тел. +996 555 19 45 17,Оплата услуг 222 сом: Rosneft. Тел. [PHONE],True,Other
+Rosneft,Transport,16,Оплата 67.09 KGS принята. Rosneft. Плательщик: Айгуль К.,Оплата 67.09 KGS принята. Rosneft. Плательщик: [PERSON],True,Other
+Rosneft,Transport,17,QR payment 714.00 KGS Rosneft #29 08:57 Balance: 43679.95 KGS,QR payment 714.00 KGS Rosneft #29 08:57 [BALANCE],True,Other
+Bishkek Petroleum,Transport,0,"Оплата 320.01 KGS, Bishkek Petroleum. Карта *8039. Остаток: 28740.55 KGS","Оплата 320.01 KGS, Bishkek Petroleum. Карта [CARD]. [BALANCE]",True,Other
+Bishkek Petroleum,Transport,1,"Pokupka 2436.49 KGS, Bishkek Petroleum. Karta *4961. Ostatok: 24096.83 KGS","Pokupka 2436.49 KGS, Bishkek Petroleum. Karta [CARD]. [BALANCE]",True,Other
+Bishkek Petroleum,Transport,2,Списание 296.14 KGS Bishkek Petroleum Bishkek. Доступно: 29241.56 KGS,Списание 296.14 KGS Bishkek Petroleum Bishkek. [BALANCE],True,Other
+Bishkek Petroleum,Transport,3,Оплата по QR 768 KGS. Bishkek Petroleum. 01.01.2026 13:03,Оплата по QR 768 KGS. Bishkek Petroleum. 01.01.2026 13:03,True,Other
+Bishkek Petroleum,Transport,4,Purc̲hase : 404 KGS Bishkek Petroleum Card : 4169****2440 Available balance: 44488.98 KGS,Purchase : 404 KGS Bishkek Petroleum Card : [CARD] [BALANCE],True,Other
+Bishkek Petroleum,Transport,5,‎Оплата 100 KGS‎ Bishkek Petroleum Bishkek,Оплата 100 KGS Bishkek Petroleum Bishkek,True,Other
+Bishkek Petroleum,Transport,6,Payment 741 KGS to Bishkek Petroleum from account 1180000736820440,Payment 741 KGS to Bishkek Petroleum from account [CARD],True,Other
+Bishkek Petroleum,Transport,7,"Spisanie: 387.41 KGS, Bishkek Petroleum. Dostupno: 2537.86 KGS","Spisanie: 387.41 KGS, Bishkek Petroleum. [BALANCE]",True,Other
+Bishkek Petroleum,Transport,8,Карта 4169 **** **** 7798 Оплата 604 KGS Bishkek Petroleum Bishkek #42 07.03.2026 18:17,[CARD] **** [CARD] Оплата 604 KGS Bishkek Petroleum Bishkek #42 07.03.2026 18:17,True,Other
+Bishkek Petroleum,Transport,9,Debit 492 KGS at Bishkek Petroleum Bishkek. Avail. bal: 20936.43 KGS,Debit 492 KGS at Bishkek Petroleum Bishkek. [BALANCE],True,Other
+Bishkek Petroleum,Transport,10,"DemirBank: оплата 692.27 сом, Bishkek Petroleum Bishkek, карта *2444, баланс 41146.10 сом","DemirBank: оплата 692.27 сом, Bishkek Petroleum Bishkek, карта [CARD], [BALANCE]",True,Other
+Bishkek Petroleum,Transport,11,Oplata 3464.03 KGS Bishkek Petroleum 06.03.2026. Balans: 55499.19 KGS,Oplata 3464.03 KGS Bishkek Petroleum 06.03.2026. [BALANCE],True,Other
+Bishkek Petroleum,Transport,12,"Сатып алуу, оплата 308.48 сом, Bishkek Petroleum. Баланс 44291.10 сом","Сатып алуу, оплата 308.48 сом, Bishkek Petroleum. [BALANCE]",True,Other
+Bishkek Petroleum,Transport,13,Bakai24. Покупка 439.91 KGS в Bishkek Petroleum Bishkek. Остаток 37958.06 KGS,Bakai24. Покупка 439.91 KGS в Bishkek Petroleum Bishkek. [BALANCE],True,Other
+Bishkek Petroleum,Transport,14,Purchase 228 KGS Bishkek Petroleum. Ref 706204. Card *9889,Purchase 228 KGS Bishkek Petroleum. Ref 706204. Card [CARD],True,Other
+Bishkek Petroleum,Transport,15,Оплата услуг 1173.11 сом: Bishkek Petroleum. Тел. +996 777 29 83 10,Оплата услуг 1173.11 сом: Bishkek Petroleum. Тел. [PHONE],True,Other
+Bishkek Petroleum,Transport,16,Оплата 1019.53 KGS принята. Bishkek Petroleum #31. Плательщик: NURLAN B.,Оплата 1019.53 KGS принята. Bishkek Petroleum #31. Плательщик: [PERSON],True,Other
+Bishkek Petroleum,Transport,17,QR payment 221 KGS Bishkek Petroleum 10:45 Balance: 1054.22 KGS,QR payment 221 KGS Bishkek Petroleum 10:45 [BALANCE],True,Other
+Партнер Нефть,Transport,0,"Оплата 245.83 KGS, Партнер Нефть. Карта *7607. Остаток: 42263.73 KGS","Оплата 245.83 KGS, Партнер Нефть. Карта [CARD]. [BALANCE]",True,Other
+Партнер Нефть,Transport,1,"Pokupka 571 KGS, Партнер Нефть. Karta *5500. Ostatok: 44172.07 KGS","Pokupka 571 KGS, Партнер Нефть. Karta [CARD]. [BALANCE]",True,Other
+Партнер Нефть,Transport,2,Списание 1070 KGS Партнер Нефть Bishkek. Доступно: 8390.51 KGS,Списание 1070 KGS Партнер Нефть Bishkek. [BALANCE],True,Other
+Партнер Нефть,Transport,3,Оплата по QR 1698.71 KGS. Партнер Нефть. 12.08.2026 15:32,Оплата по QR 1698.71 KGS. Партнер Нефть. 12.08.2026 15:32,True,Other
+Партнер Нефть,Transport,4,Purc̲hase : 265 KGS Партнер Нефть Card : 4169****1075 Available balance: 11382.38 KGS,Purchase : 265 KGS Партнер Нефть Card : [CARD] [BALANCE],True,Other
+Партнер Нефть,Transport,5,‎Оплата 1650 KGS‎ Партнер Нефть,Оплата 1650 KGS Партнер Нефть,True,Other
+Партнер Нефть,Transport,6,Payment 720.31 KGS to Партнер Нефть Bishkek #52 from account 1180000688913795,Payment 720.31 KGS to Партнер Нефть Bishkek #52 from account [CARD],True,Other
+Партнер Нефть,Transport,7,"Spisanie: 215 KGS, Партнер Нефть Bishkek. Dostupno: 8985.47 KGS","Spisanie: 215 KGS, Партнер Нефть Bishkek. [BALANCE]",True,Other
+Партнер Нефть,Transport,8,Карта 4169 **** **** 5187 Оплата 244.20 KGS Партнер Нефть 15.05.2026 13:11,[CARD] **** [CARD] Оплата 244.20 KGS Партнер Нефть 15.05.2026 13:11,True,Other
+Партнер Нефть,Transport,9,Debit 570 KGS at Партнер Нефть Bishkek. Avail. bal: 28487.25 KGS,Debit 570 KGS at Партнер Нефть Bishkek. [BALANCE],True,Other
+Партнер Нефть,Transport,10,"DemirBank: оплата 142.62 сом, Партнер Нефть, карта *6580, баланс 37089.57 сом","DemirBank: оплата 142.62 сом, Партнер Нефть, карта [CARD], [BALANCE]",True,Other
+Партнер Нефть,Transport,11,Oplata 549 KGS Партнер Нефть Bishkek 13.04.2026. Balans: 58552.79 KGS,Oplata 549 KGS Партнер Нефть Bishkek 13.04.2026. [BALANCE],True,Other
+Партнер Нефть,Transport,12,"Сатып алуу, оплата 357.47 сом, Партнер Нефть Bishkek. Баланс 18554.31 сом","Сатып алуу, оплата 357.47 сом, Партнер Нефть Bishkek. [BALANCE]",True,Other
+Партнер Нефть,Transport,13,Bakai24. Покупка 158.31 KGS в Партнер Нефть. Остаток 35916.35 KGS,Bakai24. Покупка 158.31 KGS в Партнер Нефть. [BALANCE],True,Other
+Партнер Нефть,Transport,14,Purchase 367 KGS Партнер Нефть. Ref 144284. Card *2243,Purchase 367 KGS Партнер Нефть. Ref 144284. Card [CARD],True,Other
+Партнер Нефть,Transport,15,Оплата услуг 838.40 сом: Партнер Нефть. Тел. +996 777 41 13 25,Оплата услуг 838.40 сом: Партнер Нефть. Тел. [PHONE],True,Other
+Партнер Нефть,Transport,16,Оплата 625.92 KGS принята. Партнер Нефть. Плательщик: ИВАНОВ И.,Оплата 625.92 KGS принята. Партнер Нефть. Плательщик: [PERSON],True,Other
+Партнер Нефть,Transport,17,QR payment 405.01 KGS Партнер Нефть Bishkek #21 22:22 Balance: 16432.95 KGS,QR payment 405.01 KGS Партнер Нефть Bishkek #21 22:22 [BALANCE],True,Other
+Red Petroleum,Transport,0,"Оплата 1364.49 KGS, Red Petroleum Bishkek. Карта *5285. Остаток: 52359.34 KGS","Оплата 1364.49 KGS, Red Petroleum Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Red Petroleum,Transport,1,"Pokupka 336.76 KGS, Red Petroleum. Karta *2671. Ostatok: 6234.83 KGS","Pokupka 336.76 KGS, Red Petroleum. Karta [CARD]. [BALANCE]",True,Other
+Red Petroleum,Transport,2,Списание 1099 KGS Red Petroleum. Доступно: 49148.80 KGS,Списание 1099 KGS Red Petroleum. [BALANCE],True,Other
+Red Petroleum,Transport,3,Оплата по QR 756.14 KGS. Red Petroleum Bishkek. 10.03.2026 11:08,Оплата по QR 756.14 KGS. Red Petroleum Bishkek. 10.03.2026 11:08,True,Other
+Red Petroleum,Transport,4,Purc̲hase : 647 KGS Red Petroleum #7 Card : 4169****0709 Available balance: 4068.22 KGS,Purchase : 647 KGS Red Petroleum #7 Card : [CARD] [BALANCE],True,Other
+Red Petroleum,Transport,5,‎Оплата 1425.82 KGS‎ Red Petroleum #10,Оплата 1425.82 KGS Red Petroleum #10,True,Other
+Red Petroleum,Transport,6,Payment 1882 KGS to Red Petroleum Bishkek from account 1180000849614502,Payment 1882 KGS to Red Petroleum Bishkek from account [CARD],True,Other
+Red Petroleum,Transport,7,"Spisanie: 387.12 KGS, Red Petroleum. Dostupno: 7504.56 KGS","Spisanie: 387.12 KGS, Red Petroleum. [BALANCE]",True,Other
+Red Petroleum,Transport,8,Карта 4169 **** **** 7273 Оплата 384 KGS Red Petroleum #19 14.05.2026 21:27,[CARD] **** [CARD] Оплата 384 KGS Red Petroleum #19 14.05.2026 21:27,True,Other
+Red Petroleum,Transport,9,Debit 766 KGS at Red Petroleum Bishkek. Avail. bal: 7241.15 KGS,Debit 766 KGS at Red Petroleum Bishkek. [BALANCE],True,Other
+Red Petroleum,Transport,10,"DemirBank: оплата 406.41 сом, Red Petroleum Bishkek, карта *8177, баланс 16783.25 сом","DemirBank: оплата 406.41 сом, Red Petroleum Bishkek, карта [CARD], [BALANCE]",True,Other
+Red Petroleum,Transport,11,Oplata 477 KGS Red Petroleum 16.08.2026. Balans: 7419.18 KGS,Oplata 477 KGS Red Petroleum 16.08.2026. [BALANCE],True,Other
+Red Petroleum,Transport,12,"Сатып алуу, оплата 626.36 сом, Red Petroleum Bishkek. Баланс 45634.27 сом","Сатып алуу, оплата 626.36 сом, Red Petroleum Bishkek. [BALANCE]",True,Other
+Red Petroleum,Transport,13,Bakai24. Покупка 1394.04 KGS в Red Petroleum. Остаток 59443.62 KGS,Bakai24. Покупка 1394.04 KGS в Red Petroleum. [BALANCE],True,Other
+Red Petroleum,Transport,14,Purchase 1002.86 KGS Red Petroleum. Ref 792142. Card *5119,Purchase 1002.86 KGS Red Petroleum. Ref 792142. Card [CARD],True,Other
+Red Petroleum,Transport,15,Оплата услуг 501.18 сом: Red Petroleum. Тел. +996 555 26 56 54,Оплата услуг 501.18 сом: Red Petroleum. Тел. [PHONE],True,Other
+Red Petroleum,Transport,16,Оплата 673.14 KGS принята. Red Petroleum. Плательщик: Асан А.,Оплата 673.14 KGS принята. Red Petroleum. Плательщик: [PERSON],True,Other
+Red Petroleum,Transport,17,QR payment 163.95 KGS Red Petroleum #11 08:44 Balance: 34126.16 KGS,QR payment 163.95 KGS Red Petroleum #11 08:44 [BALANCE],True,Other
+inDrive,Transport,0,"Оплата 73.65 KGS, inDrive #32. Карта *8237. Остаток: 48706.28 KGS","Оплата 73.65 KGS, inDrive #32. Карта [CARD]. [BALANCE]",True,Other
+inDrive,Transport,1,"Pokupka 350 KGS, inDrive. Karta *6586. Ostatok: 48295.72 KGS","Pokupka 350 KGS, inDrive. Karta [CARD]. [BALANCE]",True,Other
+inDrive,Transport,2,Списание 55 KGS inDrive. Доступно: 30327.91 KGS,Списание 55 KGS inDrive. [BALANCE],True,Other
+inDrive,Transport,3,Оплата по QR 4850 KGS. inDrive. 27.12.2026 15:17,Оплата по QR 4850 KGS. inDrive. 27.12.2026 15:17,True,Other
+inDrive,Transport,4,Purc̲hase : 260 KGS inDrive Card : 4169****4919 Available balance: 50662.91 KGS,Purchase : 260 KGS inDrive Card : [CARD] [BALANCE],True,Other
+inDrive,Transport,5,‎Оплата 288.59 KGS‎ inDrive Bishkek,Оплата 288.59 KGS inDrive Bishkek,True,Other
+inDrive,Transport,6,Payment 1945.02 KGS to inDrive Bishkek #51 from account 1180000190118660,Payment 1945.02 KGS to inDrive Bishkek #51 from account [CARD],True,Other
+inDrive,Transport,7,"Spisanie: 183 KGS, inDrive. Dostupno: 6804.75 KGS","Spisanie: 183 KGS, inDrive. [BALANCE]",True,Other
+inDrive,Transport,8,Карта 4169 **** **** 3865 Оплата 89 KGS inDrive Bishkek #52 07.03.2026 09:11,[CARD] **** [CARD] Оплата 89 KGS inDrive Bishkek #52 07.03.2026 09:11,True,Other
+inDrive,Transport,9,Debit 1357.76 KGS at inDrive. Avail. bal: 57802.59 KGS,Debit 1357.76 KGS at inDrive. [BALANCE],True,Other
+inDrive,Transport,10,"DemirBank: оплата 886 сом, inDrive, карта *5067, баланс 38373.05 сом","DemirBank: оплата 886 сом, inDrive, карта [CARD], [BALANCE]",True,Other
+inDrive,Transport,11,Oplata 294 KGS inDrive 26.11.2026. Balans: 37918.03 KGS,Oplata 294 KGS inDrive 26.11.2026. [BALANCE],True,Other
+inDrive,Transport,12,"Сатып алуу, оплата 916.69 сом, inDrive. Баланс 43780.97 сом","Сатып алуу, оплата 916.69 сом, inDrive. [BALANCE]",True,Other
+inDrive,Transport,13,Bakai24. Покупка 242.80 KGS в inDrive. Остаток 31030.32 KGS,Bakai24. Покупка 242.80 KGS в inDrive. [BALANCE],True,Other
+inDrive,Transport,14,Purchase 610.08 KGS inDrive Bishkek. Ref 698097. Card *1382,Purchase 610.08 KGS inDrive Bishkek. Ref 698097. Card [CARD],True,Other
+inDrive,Transport,15,Оплата услуг 151.33 сом: inDrive. Тел. +996 700 31 82 25,Оплата услуг 151.33 сом: inDrive. Тел. [PHONE],True,Other
+inDrive,Transport,16,Оплата 1615 KGS принята. inDrive. Плательщик: Өмүр Т.,Оплата 1615 KGS принята. inDrive. Плательщик: [PERSON],True,Other
+inDrive,Transport,17,QR payment 788.65 KGS inDrive 17:28 Balance: 1823.51 KGS,QR payment 788.65 KGS inDrive 17:28 [BALANCE],True,Other
+Jorgo Taxi,Transport,0,"Оплата 1662.06 KGS, Jorgo Taxi Bishkek #21. Карта *6283. Остаток: 42536.34 KGS","Оплата 1662.06 KGS, Jorgo Taxi Bishkek #21. Карта [CARD]. [BALANCE]",True,Transport
+Jorgo Taxi,Transport,1,"Pokupka 900.04 KGS, Jorgo Taxi. Karta *4155. Ostatok: 30322.07 KGS","Pokupka 900.04 KGS, Jorgo Taxi. Karta [CARD]. [BALANCE]",True,Transport
+Jorgo Taxi,Transport,2,Списание 308.95 KGS Jorgo Taxi Bishkek. Доступно: 26032.49 KGS,Списание 308.95 KGS Jorgo Taxi Bishkek. [BALANCE],True,Transport
+Jorgo Taxi,Transport,3,Оплата по QR 290 KGS. Jorgo Taxi. 16.03.2026 16:54,Оплата по QR 290 KGS. Jorgo Taxi. 16.03.2026 16:54,True,Transport
+Jorgo Taxi,Transport,4,Purc̲hase : 185.89 KGS Jorgo Taxi Bishkek #17 Card : 4169****8108 Available balance: 2543.42 KGS,Purchase : 185.89 KGS Jorgo Taxi Bishkek #17 Card : [CARD] [BALANCE],True,Transport
+Jorgo Taxi,Transport,5,‎Оплата 3898 KGS‎ Jorgo Taxi Bishkek,Оплата 3898 KGS Jorgo Taxi Bishkek,True,Transport
+Jorgo Taxi,Transport,6,Payment 1183.90 KGS to Jorgo Taxi from account 1180000187040987,Payment 1183.90 KGS to Jorgo Taxi from account [CARD],True,Transport
+Jorgo Taxi,Transport,7,"Spisanie: 181 KGS, Jorgo Taxi. Dostupno: 7846.28 KGS","Spisanie: 181 KGS, Jorgo Taxi. [BALANCE]",True,Transport
+Jorgo Taxi,Transport,8,Карта 4169 **** **** 0336 Оплата 85.50 KGS Jorgo Taxi Bishkek 06.07.2026 20:25,[CARD] **** [CARD] Оплата 85.50 KGS Jorgo Taxi Bishkek 06.07.2026 20:25,True,Transport
+Jorgo Taxi,Transport,9,Debit 632.29 KGS at Jorgo Taxi. Avail. bal: 30807.93 KGS,Debit 632.29 KGS at Jorgo Taxi. [BALANCE],True,Transport
+Jorgo Taxi,Transport,10,"DemirBank: оплата 412.71 сом, Jorgo Taxi, карта *5599, баланс 58398.98 сом","DemirBank: оплата 412.71 сом, Jorgo Taxi, карта [CARD], [BALANCE]",True,Transport
+Jorgo Taxi,Transport,11,Oplata 740.09 KGS Jorgo Taxi Bishkek 02.09.2026. Balans: 17799.35 KGS,Oplata 740.09 KGS Jorgo Taxi Bishkek 02.09.2026. [BALANCE],True,Transport
+Jorgo Taxi,Transport,12,"Сатып алуу, оплата 1043 сом, Jorgo Taxi. Баланс 1074.49 сом","Сатып алуу, оплата 1043 сом, Jorgo Taxi. [BALANCE]",True,Transport
+Jorgo Taxi,Transport,13,Bakai24. Покупка 400 KGS в Jorgo Taxi Bishkek. Остаток 20545.93 KGS,Bakai24. Покупка 400 KGS в Jorgo Taxi Bishkek. [BALANCE],True,Transport
+Jorgo Taxi,Transport,14,Purchase 445 KGS Jorgo Taxi #8. Ref 824211. Card *9861,Purchase 445 KGS Jorgo Taxi #8. Ref 824211. Card [CARD],True,Transport
+Jorgo Taxi,Transport,15,Оплата услуг 138 сом: Jorgo Taxi Bishkek #13. Тел. +996 700 28 70 64,Оплата услуг 138 сом: Jorgo Taxi Bishkek #13. Тел. [PHONE],True,Transport
+Jorgo Taxi,Transport,16,Оплата 957.76 KGS принята. Jorgo Taxi Bishkek. Плательщик: Асан А.,Оплата 957.76 KGS принята. Jorgo Taxi Bishkek. Плательщик: [PERSON],True,Transport
+Jorgo Taxi,Transport,17,QR payment 1219 KGS Jorgo Taxi 16:37 Balance: 2317.33 KGS,QR payment 1219 KGS Jorgo Taxi 16:37 [BALANCE],True,Transport
+Бишкек Автобус,Transport,0,"Оплата 552 KGS, Бишкек Автобус Bishkek. Карта *7755. Остаток: 7104.75 KGS","Оплата 552 KGS, Бишкек Автобус Bishkek. Карта [CARD]. [BALANCE]",True,Transport
+Бишкек Автобус,Transport,1,"Pokupka 264 KGS, Бишкек Автобус. Karta *7675. Ostatok: 7956.40 KGS","Pokupka 264 KGS, Бишкек Автобус. Karta [CARD]. [BALANCE]",True,Transport
+Бишкек Автобус,Transport,2,Списание 1565.37 KGS Бишкек Автобус. Доступно: 9463.21 KGS,Списание 1565.37 KGS Бишкек Автобус. [BALANCE],True,Transport
+Бишкек Автобус,Transport,3,Оплата по QR 687 KGS. Бишкек Автобус. 03.06.2026 14:07,Оплата по QR 687 KGS. Бишкек Автобус. 03.06.2026 14:07,True,Transport
+Бишкек Автобус,Transport,4,Purc̲hase : 3009 KGS Бишкек Автобус Card : 4169****2476 Available balance: 51219.15 KGS,Purchase : 3009 KGS Бишкек Автобус Card : [CARD] [BALANCE],True,Transport
+Бишкек Автобус,Transport,5,‎Оплата 599.31 KGS‎ Бишкек Автобус,Оплата 599.31 KGS Бишкек Автобус,True,Transport
+Бишкек Автобус,Transport,6,Payment 238 KGS to Бишкек Автобус from account 1180000642264030,Payment 238 KGS to Бишкек Автобус from account [CARD],True,Transport
+Бишкек Автобус,Transport,7,"Spisanie: 1132 KGS, Бишкек Автобус. Dostupno: 48125.94 KGS","Spisanie: 1132 KGS, Бишкек Автобус. [BALANCE]",True,Transport
+Бишкек Автобус,Transport,8,Карта 4169 **** **** 6580 Оплата 507.14 KGS Бишкек Автобус 06.07.2026 08:25,[CARD] **** [CARD] Оплата 507.14 KGS Бишкек Автобус 06.07.2026 08:25,True,Transport
+Бишкек Автобус,Transport,9,Debit 1732 KGS at Бишкек Автобус. Avail. bal: 52425.43 KGS,Debit 1732 KGS at Бишкек Автобус. [BALANCE],True,Transport
+Бишкек Автобус,Transport,10,"DemirBank: оплата 2424 сом, Бишкек Автобус, карта *7244, баланс 41878.51 сом","DemirBank: оплата 2424 сом, Бишкек Автобус, карта [CARD], [BALANCE]",True,Transport
+Бишкек Автобус,Transport,11,Oplata 342 KGS Бишкек Автобус 21.03.2026. Balans: 20508.46 KGS,Oplata 342 KGS Бишкек Автобус 21.03.2026. [BALANCE],True,Transport
+Бишкек Автобус,Transport,12,"Сатып алуу, оплата 4726.81 сом, Бишкек Автобус. Баланс 21332.95 сом","Сатып алуу, оплата 4726.81 сом, Бишкек Автобус. [BALANCE]",True,Transport
+Бишкек Автобус,Transport,13,Bakai24. Покупка 1286 KGS в Бишкек Автобус. Остаток 50685.30 KGS,Bakai24. Покупка 1286 KGS в Бишкек Автобус. [BALANCE],True,Transport
+Бишкек Автобус,Transport,14,Purchase 139.70 KGS Бишкек Автобус. Ref 185927. Card *5919,Purchase 139.70 KGS Бишкек Автобус. Ref 185927. Card [CARD],True,Transport
+Бишкек Автобус,Transport,15,Оплата услуг 544 сом: Бишкек Автобус Bishkek #44. Тел. +996 700 63 30 28,Оплата услуг 544 сом: Бишкек Автобус Bishkek #44. Тел. [PHONE],True,Transport
+Бишкек Автобус,Transport,16,Оплата 72 KGS принята. Бишкек Автобус Bishkek. Плательщик: Асан А.,Оплата 72 KGS принята. Бишкек Автобус Bishkek. Плательщик: [PERSON],True,Transport
+Бишкек Автобус,Transport,17,QR payment 273 KGS Бишкек Автобус Bishkek 22:57 Balance: 47049.17 KGS,QR payment 273 KGS Бишкек Автобус Bishkek 22:57 [BALANCE],True,Transport
+Manas Parking,Transport,0,"Оплата 366 KGS, Manas Parking #3. Карта *5534. Остаток: 46902.83 KGS","Оплата 366 KGS, Manas Parking #3. Карта [CARD]. [BALANCE]",True,Other
+Manas Parking,Transport,1,"Pokupka 128 KGS, Manas Parking #47. Karta *6711. Ostatok: 23295.38 KGS","Pokupka 128 KGS, Manas Parking #47. Karta [CARD]. [BALANCE]",True,Other
+Manas Parking,Transport,2,Списание 2352 KGS Manas Parking. Доступно: 38670.46 KGS,Списание 2352 KGS Manas Parking. [BALANCE],True,Other
+Manas Parking,Transport,3,Оплата по QR 130 KGS. Manas Parking #43. 18.10.2026 13:25,Оплата по QR 130 KGS. Manas Parking #43. 18.10.2026 13:25,True,Other
+Manas Parking,Transport,4,Purc̲hase : 337.12 KGS Manas Parking Card : 4169****1627 Available balance: 32552.58 KGS,Purchase : 337.12 KGS Manas Parking Card : [CARD] [BALANCE],True,Other
+Manas Parking,Transport,5,‎Оплата 88.64 KGS‎ Manas Parking Bishkek,Оплата 88.64 KGS Manas Parking Bishkek,True,Other
+Manas Parking,Transport,6,Payment 563.85 KGS to Manas Parking Bishkek from account 1180000537543120,Payment 563.85 KGS to Manas Parking Bishkek from account [CARD],True,Other
+Manas Parking,Transport,7,"Spisanie: 730.16 KGS, Manas Parking. Dostupno: 26814.34 KGS","Spisanie: 730.16 KGS, Manas Parking. [BALANCE]",True,Other
+Manas Parking,Transport,8,Карта 4169 **** **** 4739 Оплата 539 KGS Manas Parking 06.01.2026 08:59,[CARD] **** [CARD] Оплата 539 KGS Manas Parking 06.01.2026 08:59,True,Other
+Manas Parking,Transport,9,Debit 1024.44 KGS at Manas Parking. Avail. bal: 33828.59 KGS,Debit 1024.44 KGS at Manas Parking. [BALANCE],True,Other
+Manas Parking,Transport,10,"DemirBank: оплата 203.88 сом, Manas Parking, карта *4282, баланс 58780.46 сом","DemirBank: оплата 203.88 сом, Manas Parking, карта [CARD], [BALANCE]",True,Other
+Manas Parking,Transport,11,Oplata 342 KGS Manas Parking Bishkek 23.12.2026. Balans: 33391.86 KGS,Oplata 342 KGS Manas Parking Bishkek 23.12.2026. [BALANCE],True,Other
+Manas Parking,Transport,12,"Сатып алуу, оплата 1105.92 сом, Manas Parking Bishkek. Баланс 49665.26 сом","Сатып алуу, оплата 1105.92 сом, Manas Parking Bishkek. [BALANCE]",True,Other
+Manas Parking,Transport,13,Bakai24. Покупка 388 KGS в Manas Parking. Остаток 48524.03 KGS,Bakai24. Покупка 388 KGS в Manas Parking. [BALANCE],True,Other
+Manas Parking,Transport,14,Purchase 215 KGS Manas Parking. Ref 732262. Card *2793,Purchase 215 KGS Manas Parking. Ref 732262. Card [CARD],True,Other
+Manas Parking,Transport,15,Оплата услуг 567 сом: Manas Parking #60. Тел. +996 700 97 81 68,Оплата услуг 567 сом: Manas Parking #60. Тел. [PHONE],True,Other
+Manas Parking,Transport,16,Оплата 1626 KGS принята. Manas Parking. Плательщик: Өмүр Т.,Оплата 1626 KGS принята. Manas Parking. Плательщик: [PERSON],True,Other
+Manas Parking,Transport,17,QR payment 384 KGS Manas Parking 14:04 Balance: 59416.85 KGS,QR payment 384 KGS Manas Parking 14:04 [BALANCE],True,Other
+Avia Traffic,Transport,0,"Оплата 1584 KGS, Avia Traffic #28. Карта *5477. Остаток: 50446.40 KGS","Оплата 1584 KGS, Avia Traffic #28. Карта [CARD]. [BALANCE]",True,Other
+Avia Traffic,Transport,1,"Pokupka 1464 KGS, Avia Traffic. Karta *1401. Ostatok: 58474.08 KGS","Pokupka 1464 KGS, Avia Traffic. Karta [CARD]. [BALANCE]",True,Other
+Avia Traffic,Transport,2,Списание 331.41 KGS Avia Traffic. Доступно: 47269.74 KGS,Списание 331.41 KGS Avia Traffic. [BALANCE],True,Other
+Avia Traffic,Transport,3,Оплата по QR 109 KGS. Avia Traffic. 20.12.2026 09:37,Оплата по QR 109 KGS. Avia Traffic. 20.12.2026 09:37,True,Other
+Avia Traffic,Transport,4,Purc̲hase : 920.08 KGS Avia Traffic Bishkek Card : 4169****0722 Available balance: 3723.42 KGS,Purchase : 920.08 KGS Avia Traffic Bishkek Card : [CARD] [BALANCE],True,Other
+Avia Traffic,Transport,5,‎Оплата 335.53 KGS‎ Avia Traffic Bishkek,Оплата 335.53 KGS Avia Traffic Bishkek,True,Other
+Avia Traffic,Transport,6,Payment 198 KGS to Avia Traffic from account 1180000761535711,Payment 198 KGS to Avia Traffic from account [CARD],True,Other
+Avia Traffic,Transport,7,"Spisanie: 456 KGS, Avia Traffic. Dostupno: 28045.55 KGS","Spisanie: 456 KGS, Avia Traffic. [BALANCE]",True,Other
+Avia Traffic,Transport,8,Карта 4169 **** **** 9595 Оплата 213.26 KGS Avia Traffic #1 12.01.2026 08:12,[CARD] **** [CARD] Оплата 213.26 KGS Avia Traffic #1 12.01.2026 08:12,True,Other
+Avia Traffic,Transport,9,Debit 278.75 KGS at Avia Traffic. Avail. bal: 1357.53 KGS,Debit 278.75 KGS at Avia Traffic. [BALANCE],True,Other
+Avia Traffic,Transport,10,"DemirBank: оплата 169 сом, Avia Traffic, карта *7106, баланс 52715.43 сом","DemirBank: оплата 169 сом, Avia Traffic, карта [CARD], [BALANCE]",True,Other
+Avia Traffic,Transport,11,Oplata 176 KGS Avia Traffic 21.05.2026. Balans: 14905.58 KGS,Oplata 176 KGS Avia Traffic 21.05.2026. [BALANCE],True,Other
+Avia Traffic,Transport,12,"Сатып алуу, оплата 114 сом, Avia Traffic. Баланс 29965.41 сом","Сатып алуу, оплата 114 сом, Avia Traffic. [BALANCE]",True,Other
+Avia Traffic,Transport,13,Bakai24. Покупка 1774.17 KGS в Avia Traffic. Остаток 27179.60 KGS,Bakai24. Покупка 1774.17 KGS в Avia Traffic. [BALANCE],True,Other
+Avia Traffic,Transport,14,Purchase 255.28 KGS Avia Traffic Bishkek. Ref 553515. Card *0674,Purchase 255.28 KGS Avia Traffic Bishkek. Ref 553515. Card [CARD],True,Other
+Avia Traffic,Transport,15,Оплата услуг 154.63 сом: Avia Traffic. Тел. +996 700 39 22 25,Оплата услуг 154.63 сом: Avia Traffic. Тел. [PHONE],True,Other
+Avia Traffic,Transport,16,Оплата 223.63 KGS принята. Avia Traffic. Плательщик: ИВАНОВ И.,Оплата 223.63 KGS принята. Avia Traffic. Плательщик: [PERSON],True,Other
+Avia Traffic,Transport,17,QR payment 384 KGS Avia Traffic 21:25 Balance: 28373.04 KGS,QR payment 384 KGS Avia Traffic 21:25 [BALANCE],True,Other
+TezJet,Transport,0,"Оплата 379.91 KGS, TezJet. Карта *1406. Остаток: 18853.18 KGS","Оплата 379.91 KGS, TezJet. Карта [CARD]. [BALANCE]",True,Other
+TezJet,Transport,1,"Pokupka 156.82 KGS, TezJet Bishkek. Karta *5810. Ostatok: 20455.35 KGS","Pokupka 156.82 KGS, TezJet Bishkek. Karta [CARD]. [BALANCE]",True,Other
+TezJet,Transport,2,Списание 1399 KGS TezJet Bishkek. Доступно: 54833.76 KGS,Списание 1399 KGS TezJet Bishkek. [BALANCE],True,Other
+TezJet,Transport,3,Оплата по QR 670.92 KGS. TezJet. 27.12.2026 17:31,Оплата по QR 670.92 KGS. TezJet. 27.12.2026 17:31,True,Other
+TezJet,Transport,4,Purc̲hase : 511 KGS TezJet Bishkek Card : 4169****6731 Available balance: 23527.21 KGS,Purchase : 511 KGS TezJet Bishkek Card : [CARD] [BALANCE],True,Other
+TezJet,Transport,5,‎Оплата 667 KGS‎ TezJet,Оплата 667 KGS TezJet,True,Other
+TezJet,Transport,6,Payment 266.86 KGS to TezJet from account 1180000589955505,Payment 266.86 KGS to TezJet from account [CARD],True,Other
+TezJet,Transport,7,"Spisanie: 678.63 KGS, TezJet. Dostupno: 41941.47 KGS","Spisanie: 678.63 KGS, TezJet. [BALANCE]",True,Other
+TezJet,Transport,8,Карта 4169 **** **** 9057 Оплата 764.11 KGS TezJet 12.02.2026 20:06,[CARD] **** [CARD] Оплата 764.11 KGS TezJet 12.02.2026 20:06,True,Other
+TezJet,Transport,9,Debit 919 KGS at TezJet Bishkek #2. Avail. bal: 23860.79 KGS,Debit 919 KGS at TezJet Bishkek #2. [BALANCE],True,Other
+TezJet,Transport,10,"DemirBank: оплата 885.79 сом, TezJet Bishkek, карта *4573, баланс 50509.60 сом","DemirBank: оплата 885.79 сом, TezJet Bishkek, карта [CARD], [BALANCE]",True,Other
+TezJet,Transport,11,Oplata 214.13 KGS TezJet #18 18.04.2026. Balans: 53571.99 KGS,Oplata 214.13 KGS TezJet #18 18.04.2026. [BALANCE],True,Other
+TezJet,Transport,12,"Сатып алуу, оплата 360.57 сом, TezJet #45. Баланс 46050.14 сом","Сатып алуу, оплата 360.57 сом, TezJet #45. [BALANCE]",True,Other
+TezJet,Transport,13,Bakai24. Покупка 1234.08 KGS в TezJet. Остаток 6550.26 KGS,Bakai24. Покупка 1234.08 KGS в TezJet. [BALANCE],True,Other
+TezJet,Transport,14,Purchase 212.11 KGS TezJet Bishkek #21. Ref 781516. Card *6376,Purchase 212.11 KGS TezJet Bishkek #21. Ref 781516. Card [CARD],True,Other
+TezJet,Transport,15,Оплата услуг 461 сом: TezJet. Тел. +996 777 98 27 52,Оплата услуг 461 сом: TezJet. Тел. [PHONE],True,Other
+TezJet,Transport,16,Оплата 74.19 KGS принята. TezJet. Плательщик: Айгуль К.,Оплата 74.19 KGS принята. TezJet. Плательщик: [PERSON],True,Other
+TezJet,Transport,17,QR payment 230.41 KGS TezJet Bishkek 13:31 Balance: 37224.00 KGS,QR payment 230.41 KGS TezJet Bishkek 13:31 [BALANCE],True,Other
+Автовокзал Западный,Transport,0,"Оплата 1913 KGS, Автовокзал Западный Bishkek. Карта *2199. Остаток: 16759.77 KGS","Оплата 1913 KGS, Автовокзал Западный Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Автовокзал Западный,Transport,1,"Pokupka 3210.40 KGS, Автовокзал Западный Bishkek. Karta *3644. Ostatok: 36522.99 KGS","Pokupka 3210.40 KGS, Автовокзал Западный Bishkek. Karta [CARD]. [BALANCE]",True,Other
+Автовокзал Западный,Transport,2,Списание 162 KGS Автовокзал Западный Bishkek. Доступно: 14254.98 KGS,Списание 162 KGS Автовокзал Западный Bishkek. [BALANCE],True,Other
+Автовокзал Западный,Transport,3,Оплата по QR 272.20 KGS. Автовокзал Западный. 15.07.2026 16:39,Оплата по QR 272.20 KGS. Автовокзал Западный. 15.07.2026 16:39,True,Other
+Автовокзал Западный,Transport,4,Purc̲hase : 2459.54 KGS Автовокзал Западный Card : 4169****2878 Available balance: 15511.77 KGS,Purchase : 2459.54 KGS Автовокзал Западный Card : [CARD] [BALANCE],True,Other
+Автовокзал Западный,Transport,5,‎Оплата 355.65 KGS‎ Автовокзал Западный,Оплата 355.65 KGS Автовокзал Западный,True,Other
+Автовокзал Западный,Transport,6,Payment 2659.72 KGS to Автовокзал Западный from account 1180000513748324,Payment 2659.72 KGS to Автовокзал Западный from account [CARD],True,Other
+Автовокзал Западный,Transport,7,"Spisanie: 666 KGS, Автовокзал Западный. Dostupno: 15331.85 KGS","Spisanie: 666 KGS, Автовокзал Западный. [BALANCE]",True,Other
+Автовокзал Западный,Transport,8,Карта 4169 **** **** 4951 Оплата 988.26 KGS Автовокзал Западный 18.11.2026 22:24,[CARD] **** [CARD] Оплата 988.26 KGS Автовокзал Западный 18.11.2026 22:24,True,Other
+Автовокзал Западный,Transport,9,Debit 956.91 KGS at Автовокзал Западный. Avail. bal: 41970.64 KGS,Debit 956.91 KGS at Автовокзал Западный. [BALANCE],True,Other
+Автовокзал Западный,Transport,10,"DemirBank: оплата 219 сом, Автовокзал Западный, карта *3244, баланс 29239.63 сом","DemirBank: оплата 219 сом, Автовокзал Западный, карта [CARD], [BALANCE]",True,Other
+Автовокзал Западный,Transport,11,Oplata 338 KGS Автовокзал Западный Bishkek 03.07.2026. Balans: 4880.61 KGS,Oplata 338 KGS Автовокзал Западный Bishkek 03.07.2026. [BALANCE],True,Other
+Автовокзал Западный,Transport,12,"Сатып алуу, оплата 1653.95 сом, Автовокзал Западный #4. Баланс 31387.84 сом","Сатып алуу, оплата 1653.95 сом, Автовокзал Западный #4. [BALANCE]",True,Other
+Автовокзал Западный,Transport,13,Bakai24. Покупка 345.91 KGS в Автовокзал Западный. Остаток 39938.19 KGS,Bakai24. Покупка 345.91 KGS в Автовокзал Западный. [BALANCE],True,Other
+Автовокзал Западный,Transport,14,Purchase 122 KGS Автовокзал Западный. Ref 819517. Card *4578,Purchase 122 KGS Автовокзал Западный. Ref 819517. Card [CARD],True,Other
+Автовокзал Западный,Transport,15,Оплата услуг 153.47 сом: Автовокзал Западный Bishkek. Тел. +996 555 54 64 70,Оплата услуг 153.47 сом: Автовокзал Западный Bishkek. Тел. [PHONE],True,Other
+Автовокзал Западный,Transport,16,Оплата 822.42 KGS принята. Автовокзал Западный. Плательщик: Өмүр Т.,Оплата 822.42 KGS принята. Автовокзал Западный. Плательщик: [PERSON],True,Other
+Автовокзал Западный,Transport,17,QR payment 84.87 KGS Автовокзал Западный Bishkek 09:06 Balance: 10308.94 KGS,QR payment 84.87 KGS Автовокзал Западный Bishkek 09:06 [BALANCE],True,Other
+Smart Parking,Transport,0,"Оплата 344.81 KGS, Smart Parking Bishkek. Карта *2224. Остаток: 55371.90 KGS","Оплата 344.81 KGS, Smart Parking Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Smart Parking,Transport,1,"Pokupka 1757.60 KGS, Smart Parking. Karta *9206. Ostatok: 57978.26 KGS","Pokupka 1757.60 KGS, Smart Parking. Karta [CARD]. [BALANCE]",True,Other
+Smart Parking,Transport,2,Списание 2434.85 KGS Smart Parking. Доступно: 57248.71 KGS,Списание 2434.85 KGS Smart Parking. [BALANCE],True,Other
+Smart Parking,Transport,3,Оплата по QR 913.96 KGS. Smart Parking. 15.06.2026 10:52,Оплата по QR 913.96 KGS. Smart Parking. 15.06.2026 10:52,True,Other
+Smart Parking,Transport,4,Purc̲hase : 172 KGS Smart Parking #43 Card : 4169****2022 Available balance: 16479.81 KGS,Purchase : 172 KGS Smart Parking #43 Card : [CARD] [BALANCE],True,Other
+Smart Parking,Transport,5,‎Оплата 936 KGS‎ Smart Parking,Оплата 936 KGS Smart Parking,True,Other
+Smart Parking,Transport,6,Payment 462.68 KGS to Smart Parking from account 1180000309478626,Payment 462.68 KGS to Smart Parking from account [CARD],True,Other
+Smart Parking,Transport,7,"Spisanie: 894.74 KGS, Smart Parking. Dostupno: 26568.84 KGS","Spisanie: 894.74 KGS, Smart Parking. [BALANCE]",True,Other
+Smart Parking,Transport,8,Карта 4169 **** **** 1573 Оплата 243 KGS Smart Parking 16.03.2026 08:07,[CARD] **** [CARD] Оплата 243 KGS Smart Parking 16.03.2026 08:07,True,Other
+Smart Parking,Transport,9,Debit 185.77 KGS at Smart Parking. Avail. bal: 57277.87 KGS,Debit 185.77 KGS at Smart Parking. [BALANCE],True,Other
+Smart Parking,Transport,10,"DemirBank: оплата 452.27 сом, Smart Parking, карта *1999, баланс 29404.18 сом","DemirBank: оплата 452.27 сом, Smart Parking, карта [CARD], [BALANCE]",True,Other
+Smart Parking,Transport,11,Oplata 769.80 KGS Smart Parking Bishkek 28.09.2026. Balans: 3903.55 KGS,Oplata 769.80 KGS Smart Parking Bishkek 28.09.2026. [BALANCE],True,Other
+Smart Parking,Transport,12,"Сатып алуу, оплата 779 сом, Smart Parking. Баланс 45235.14 сом","Сатып алуу, оплата 779 сом, Smart Parking. [BALANCE]",True,Other
+Smart Parking,Transport,13,Bakai24. Покупка 687.96 KGS в Smart Parking #9. Остаток 51101.86 KGS,Bakai24. Покупка 687.96 KGS в Smart Parking #9. [BALANCE],True,Other
+Smart Parking,Transport,14,Purchase 1193 KGS Smart Parking Bishkek #34. Ref 735617. Card *2291,Purchase 1193 KGS Smart Parking Bishkek #34. Ref 735617. Card [CARD],True,Other
+Smart Parking,Transport,15,Оплата услуг 248 сом: Smart Parking #3. Тел. +996 777 64 19 80,Оплата услуг 248 сом: Smart Parking #3. Тел. [PHONE],True,Other
+Smart Parking,Transport,16,Оплата 190 KGS принята. Smart Parking Bishkek. Плательщик: Айгуль К.,Оплата 190 KGS принята. Smart Parking Bishkek. Плательщик: [PERSON],True,Other
+Smart Parking,Transport,17,QR payment 786.02 KGS Smart Parking 14:01 Balance: 19049.98 KGS,QR payment 786.02 KGS Smart Parking 14:01 [BALANCE],True,Other
+Северэлектро,Bills & Tax,0,"Оплата 370 KGS, Северэлектро. Карта *4476. Остаток: 8865.15 KGS","Оплата 370 KGS, Северэлектро. Карта [CARD]. [BALANCE]",True,Bills & Tax
+Северэлектро,Bills & Tax,1,"Pokupka 1002.11 KGS, Северэлектро. Karta *5716. Ostatok: 42057.29 KGS","Pokupka 1002.11 KGS, Северэлектро. Karta [CARD]. [BALANCE]",True,Bills & Tax
+Северэлектро,Bills & Tax,2,Списание 2306 KGS Северэлектро. Доступно: 28664.03 KGS,Списание 2306 KGS Северэлектро. [BALANCE],True,Bills & Tax
+Северэлектро,Bills & Tax,3,Оплата по QR 2953.10 KGS. Северэлектро. 14.12.2026 15:11,Оплата по QR 2953.10 KGS. Северэлектро. 14.12.2026 15:11,True,Bills & Tax
+Северэлектро,Bills & Tax,4,Purc̲hase : 1152 KGS Северэлектро Card : 4169****1424 Available balance: 56852.53 KGS,Purchase : 1152 KGS Северэлектро Card : [CARD] [BALANCE],True,Bills & Tax
+Северэлектро,Bills & Tax,5,‎Оплата 582 KGS‎ Северэлектро Bishkek,Оплата 582 KGS Северэлектро Bishkek,True,Bills & Tax
+Северэлектро,Bills & Tax,6,Payment 384.24 KGS to Северэлектро Bishkek from account 1180000824262657,Payment 384.24 KGS to Северэлектро Bishkek from account [CARD],True,Bills & Tax
+Северэлектро,Bills & Tax,7,"Spisanie: 1652.76 KGS, Северэлектро. Dostupno: 58186.73 KGS","Spisanie: 1652.76 KGS, Северэлектро. [BALANCE]",True,Bills & Tax
+Северэлектро,Bills & Tax,8,Карта 4169 **** **** 8446 Оплата 564.44 KGS Северэлектро Bishkek #41 02.08.2026 22:39,[CARD] **** [CARD] Оплата 564.44 KGS Северэлектро Bishkek #41 02.08.2026 22:39,True,Bills & Tax
+Северэлектро,Bills & Tax,9,Debit 1033.04 KGS at Северэлектро Bishkek #23. Avail. bal: 25905.15 KGS,Debit 1033.04 KGS at Северэлектро Bishkek #23. [BALANCE],True,Bills & Tax
+Северэлектро,Bills & Tax,10,"DemirBank: оплата 364 сом, Северэлектро Bishkek, карта *8788, баланс 48711.48 сом","DemirBank: оплата 364 сом, Северэлектро Bishkek, карта [CARD], [BALANCE]",True,Bills & Tax
+Северэлектро,Bills & Tax,11,Oplata 212.59 KGS Северэлектро 02.03.2026. Balans: 44661.05 KGS,Oplata 212.59 KGS Северэлектро 02.03.2026. [BALANCE],True,Bills & Tax
+Северэлектро,Bills & Tax,12,"Сатып алуу, оплата 1014 сом, Северэлектро. Баланс 7971.92 сом","Сатып алуу, оплата 1014 сом, Северэлектро. [BALANCE]",True,Bills & Tax
+Северэлектро,Bills & Tax,13,Bakai24. Покупка 573.13 KGS в Северэлектро. Остаток 29207.16 KGS,Bakai24. Покупка 573.13 KGS в Северэлектро. [BALANCE],True,Bills & Tax
+Северэлектро,Bills & Tax,14,Purchase 56.01 KGS Северэлектро. Ref 759457. Card *1688,Purchase 56.01 KGS Северэлектро. Ref 759457. Card [CARD],True,Bills & Tax
+Северэлектро,Bills & Tax,15,Оплата услуг 282.40 сом: Северэлектро. Тел. +996 777 39 38 53,Оплата услуг 282.40 сом: Северэлектро. Тел. [PHONE],True,Bills & Tax
+Северэлектро,Bills & Tax,16,Оплата 678.10 KGS принята. Северэлектро. Плательщик: NURLAN B.,Оплата 678.10 KGS принята. Северэлектро. Плательщик: [PERSON],True,Bills & Tax
+Северэлектро,Bills & Tax,17,QR payment 207.96 KGS Северэлектро 12:07 Balance: 56904.86 KGS,QR payment 207.96 KGS Северэлектро 12:07 [BALANCE],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,0,"Оплата 1228 KGS, Бишкектеплосеть. Карта *3903. Остаток: 39049.88 KGS","Оплата 1228 KGS, Бишкектеплосеть. Карта [CARD]. [BALANCE]",True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,1,"Pokupka 904.35 KGS, Бишкектеплосеть. Karta *1616. Ostatok: 4585.29 KGS","Pokupka 904.35 KGS, Бишкектеплосеть. Karta [CARD]. [BALANCE]",True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,2,Списание 372 KGS Бишкектеплосеть Bishkek. Доступно: 29020.96 KGS,Списание 372 KGS Бишкектеплосеть Bishkek. [BALANCE],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,3,Оплата по QR 485 KGS. Бишкектеплосеть #45. 25.09.2026 14:35,Оплата по QR 485 KGS. Бишкектеплосеть #45. 25.09.2026 14:35,True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,4,Purc̲hase : 569 KGS Бишкектеплосеть Bishkek Card : 4169****8401 Available balance: 27380.92 KGS,Purchase : 569 KGS Бишкектеплосеть Bishkek Card : [CARD] [BALANCE],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,5,‎Оплата 202 KGS‎ Бишкектеплосеть Bishkek #16,Оплата 202 KGS Бишкектеплосеть Bishkek #16,True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,6,Payment 1102.75 KGS to Бишкектеплосеть from account 1180000984690021,Payment 1102.75 KGS to Бишкектеплосеть from account [CARD],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,7,"Spisanie: 3487.33 KGS, Бишкектеплосеть. Dostupno: 56744.81 KGS","Spisanie: 3487.33 KGS, Бишкектеплосеть. [BALANCE]",True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,8,Карта 4169 **** **** 7109 Оплата 782.46 KGS Бишкектеплосеть 16.02.2026 15:11,[CARD] **** [CARD] Оплата 782.46 KGS Бишкектеплосеть 16.02.2026 15:11,True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,9,Debit 39 KGS at Бишкектеплосеть Bishkek. Avail. bal: 11352.10 KGS,Debit 39 KGS at Бишкектеплосеть Bishkek. [BALANCE],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,10,"DemirBank: оплата 407 сом, Бишкектеплосеть #7, карта *0716, баланс 8017.52 сом","DemirBank: оплата 407 сом, Бишкектеплосеть #7, карта [CARD], [BALANCE]",True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,11,Oplata 995.49 KGS Бишкектеплосеть 23.05.2026. Balans: 3446.94 KGS,Oplata 995.49 KGS Бишкектеплосеть 23.05.2026. [BALANCE],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,12,"Сатып алуу, оплата 136.61 сом, Бишкектеплосеть. Баланс 13630.48 сом","Сатып алуу, оплата 136.61 сом, Бишкектеплосеть. [BALANCE]",True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,13,Bakai24. Покупка 277.75 KGS в Бишкектеплосеть Bishkek. Остаток 53745.63 KGS,Bakai24. Покупка 277.75 KGS в Бишкектеплосеть Bishkek. [BALANCE],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,14,Purchase 646 KGS Бишкектеплосеть. Ref 845859. Card *4441,Purchase 646 KGS Бишкектеплосеть. Ref 845859. Card [CARD],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,15,Оплата услуг 2424.98 сом: Бишкектеплосеть. Тел. +996 555 33 59 55,Оплата услуг 2424.98 сом: Бишкектеплосеть. Тел. [PHONE],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,16,Оплата 630 KGS принята. Бишкектеплосеть. Плательщик: Bermet S.,Оплата 630 KGS принята. Бишкектеплосеть. Плательщик: [PERSON],True,Bills & Tax
+Бишкектеплосеть,Bills & Tax,17,QR payment 4736.40 KGS Бишкектеплосеть 21:01 Balance: 14188.06 KGS,QR payment 4736.40 KGS Бишкектеплосеть 21:01 [BALANCE],True,Bills & Tax
+Бишкекводоканал,Bills & Tax,0,"Оплата 812.31 KGS, Бишкекводоканал. Карта *9035. Остаток: 58311.99 KGS","Оплата 812.31 KGS, Бишкекводоканал. Карта [CARD]. [BALANCE]",True,Other
+Бишкекводоканал,Bills & Tax,1,"Pokupka 834.10 KGS, Бишкекводоканал Bishkek. Karta *1736. Ostatok: 39798.56 KGS","Pokupka 834.10 KGS, Бишкекводоканал Bishkek. Karta [CARD]. [BALANCE]",True,Other
+Бишкекводоканал,Bills & Tax,2,Списание 871.01 KGS Бишкекводоканал Bishkek. Доступно: 44911.62 KGS,Списание 871.01 KGS Бишкекводоканал Bishkek. [BALANCE],True,Other
+Бишкекводоканал,Bills & Tax,3,Оплата по QR 496 KGS. Бишкекводоканал Bishkek #42. 27.05.2026 22:36,Оплата по QR 496 KGS. Бишкекводоканал Bishkek #42. 27.05.2026 22:36,True,Other
+Бишкекводоканал,Bills & Tax,4,Purc̲hase : 153.27 KGS Бишкекводоканал Card : 4169****3009 Available balance: 49368.05 KGS,Purchase : 153.27 KGS Бишкекводоканал Card : [CARD] [BALANCE],True,Other
+Бишкекводоканал,Bills & Tax,5,‎Оплата 165.02 KGS‎ Бишкекводоканал,Оплата 165.02 KGS Бишкекводоканал,True,Other
+Бишкекводоканал,Bills & Tax,6,Payment 875 KGS to Бишкекводоканал Bishkek from account 1180000705310487,Payment 875 KGS to Бишкекводоканал Bishkek from account [CARD],True,Other
+Бишкекводоканал,Bills & Tax,7,"Spisanie: 492.99 KGS, Бишкекводоканал #23. Dostupno: 58433.66 KGS","Spisanie: 492.99 KGS, Бишкекводоканал #23. [BALANCE]",True,Other
+Бишкекводоканал,Bills & Tax,8,Карта 4169 **** **** 2482 Оплата 1213.27 KGS Бишкекводоканал 03.11.2026 09:45,[CARD] **** [CARD] Оплата 1213.27 KGS Бишкекводоканал 03.11.2026 09:45,True,Other
+Бишкекводоканал,Bills & Tax,9,Debit 157.48 KGS at Бишкекводоканал. Avail. bal: 37445.90 KGS,Debit 157.48 KGS at Бишкекводоканал. [BALANCE],True,Other
+Бишкекводоканал,Bills & Tax,10,"DemirBank: оплата 730 сом, Бишкекводоканал Bishkek, карта *2336, баланс 46002.41 сом","DemirBank: оплата 730 сом, Бишкекводоканал Bishkek, карта [CARD], [BALANCE]",True,Other
+Бишкекводоканал,Bills & Tax,11,Oplata 289.10 KGS Бишкекводоканал 15.05.2026. Balans: 42668.24 KGS,Oplata 289.10 KGS Бишкекводоканал 15.05.2026. [BALANCE],True,Other
+Бишкекводоканал,Bills & Tax,12,"Сатып алуу, оплата 170 сом, Бишкекводоканал Bishkek. Баланс 26505.58 сом","Сатып алуу, оплата 170 сом, Бишкекводоканал Bishkek. [BALANCE]",True,Other
+Бишкекводоканал,Bills & Tax,13,Bakai24. Покупка 994.45 KGS в Бишкекводоканал Bishkek. Остаток 17510.57 KGS,Bakai24. Покупка 994.45 KGS в Бишкекводоканал Bishkek. [BALANCE],True,Other
+Бишкекводоканал,Bills & Tax,14,Purchase 1563.09 KGS Бишкекводоканал. Ref 167603. Card *1775,Purchase 1563.09 KGS Бишкекводоканал. Ref 167603. Card [CARD],True,Other
+Бишкекводоканал,Bills & Tax,15,Оплата услуг 181 сом: Бишкекводоканал. Тел. +996 700 70 37 16,Оплата услуг 181 сом: Бишкекводоканал. Тел. [PHONE],True,Other
+Бишкекводоканал,Bills & Tax,16,Оплата 727 KGS принята. Бишкекводоканал. Плательщик: ИВАНОВ И.,Оплата 727 KGS принята. Бишкекводоканал. Плательщик: [PERSON],True,Other
+Бишкекводоканал,Bills & Tax,17,QR payment 1265 KGS Бишкекводоканал Bishkek #58 15:34 Balance: 11996.46 KGS,QR payment 1265 KGS Бишкекводоканал Bishkek #58 15:34 [BALANCE],True,Other
+Газпром Кыргызстан,Bills & Tax,0,"Оплата 1194.33 KGS, Газпром Кыргызстан. Карта *9477. Остаток: 37029.09 KGS","Оплата 1194.33 KGS, Газпром Кыргызстан. Карта [CARD]. [BALANCE]",True,Other
+Газпром Кыргызстан,Bills & Tax,1,"Pokupka 127 KGS, Газпром Кыргызстан. Karta *4305. Ostatok: 31289.43 KGS","Pokupka 127 KGS, Газпром Кыргызстан. Karta [CARD]. [BALANCE]",True,Other
+Газпром Кыргызстан,Bills & Tax,2,Списание 375.58 KGS Газпром Кыргызстан Bishkek. Доступно: 13046.62 KGS,Списание 375.58 KGS Газпром Кыргызстан Bishkek. [BALANCE],True,Other
+Газпром Кыргызстан,Bills & Tax,3,Оплата по QR 751.93 KGS. Газпром Кыргызстан #32. 14.09.2026 20:21,Оплата по QR 751.93 KGS. Газпром Кыргызстан #32. 14.09.2026 20:21,True,Other
+Газпром Кыргызстан,Bills & Tax,4,Purc̲hase : 152 KGS Газпром Кыргызстан Card : 4169****7167 Available balance: 38083.02 KGS,Purchase : 152 KGS Газпром Кыргызстан Card : [CARD] [BALANCE],True,Other
+Газпром Кыргызстан,Bills & Tax,5,‎Оплата 163 KGS‎ Газпром Кыргызстан #48,Оплата 163 KGS Газпром Кыргызстан #48,True,Other
+Газпром Кыргызстан,Bills & Tax,6,Payment 1149 KGS to Газпром Кыргызстан from account 1180000387343124,Payment 1149 KGS to Газпром Кыргызстан from account [CARD],True,Other
+Газпром Кыргызстан,Bills & Tax,7,"Spisanie: 551.78 KGS, Газпром Кыргызстан Bishkek. Dostupno: 57553.72 KGS","Spisanie: 551.78 KGS, Газпром Кыргызстан Bishkek. [BALANCE]",True,Other
+Газпром Кыргызстан,Bills & Tax,8,Карта 4169 **** **** 1631 Оплата 1794.95 KGS Газпром Кыргызстан Bishkek 05.09.2026 09:40,[CARD] **** [CARD] Оплата 1794.95 KGS Газпром Кыргызстан Bishkek 05.09.2026 09:40,True,Other
+Газпром Кыргызстан,Bills & Tax,9,Debit 162 KGS at Газпром Кыргызстан. Avail. bal: 9267.61 KGS,Debit 162 KGS at Газпром Кыргызстан. [BALANCE],True,Other
+Газпром Кыргызстан,Bills & Tax,10,"DemirBank: оплата 250.91 сом, Газпром Кыргызстан, карта *6194, баланс 46246.46 сом","DemirBank: оплата 250.91 сом, Газпром Кыргызстан, карта [CARD], [BALANCE]",True,Other
+Газпром Кыргызстан,Bills & Tax,11,Oplata 212 KGS Газпром Кыргызстан 28.06.2026. Balans: 4735.15 KGS,Oplata 212 KGS Газпром Кыргызстан 28.06.2026. [BALANCE],True,Other
+Газпром Кыргызстан,Bills & Tax,12,"Сатып алуу, оплата 228 сом, Газпром Кыргызстан. Баланс 48532.09 сом","Сатып алуу, оплата 228 сом, Газпром Кыргызстан. [BALANCE]",True,Other
+Газпром Кыргызстан,Bills & Tax,13,Bakai24. Покупка 463 KGS в Газпром Кыргызстан. Остаток 31352.74 KGS,Bakai24. Покупка 463 KGS в Газпром Кыргызстан. [BALANCE],True,Other
+Газпром Кыргызстан,Bills & Tax,14,Purchase 222.79 KGS Газпром Кыргызстан #14. Ref 948310. Card *1506,Purchase 222.79 KGS Газпром Кыргызстан #14. Ref 948310. Card [CARD],True,Other
+Газпром Кыргызстан,Bills & Tax,15,Оплата услуг 3264 сом: Газпром Кыргызстан Bishkek. Тел. +996 777 72 65 67,Оплата услуг 3264 сом: Газпром Кыргызстан Bishkek. Тел. [PHONE],True,Other
+Газпром Кыргызстан,Bills & Tax,16,Оплата 360.12 KGS принята. Газпром Кыргызстан. Плательщик: Өмүр Т.,Оплата 360.12 KGS принята. Газпром Кыргызстан. Плательщик: [PERSON],True,Other
+Газпром Кыргызстан,Bills & Tax,17,QR payment 389.49 KGS Газпром Кыргызстан Bishkek 11:04 Balance: 25820.27 KGS,QR payment 389.49 KGS Газпром Кыргызстан Bishkek 11:04 [BALANCE],True,Other
+Aknet,Bills & Tax,0,"Оплата 755 KGS, Aknet Bishkek. Карта *5268. Остаток: 53934.76 KGS","Оплата 755 KGS, Aknet Bishkek. Карта [CARD]. [BALANCE]",True,Bills & Tax
+Aknet,Bills & Tax,1,"Pokupka 2089 KGS, Aknet. Karta *6909. Ostatok: 40959.70 KGS","Pokupka 2089 KGS, Aknet. Karta [CARD]. [BALANCE]",True,Bills & Tax
+Aknet,Bills & Tax,2,Списание 722.75 KGS Aknet #11. Доступно: 17173.71 KGS,Списание 722.75 KGS Aknet #11. [BALANCE],True,Bills & Tax
+Aknet,Bills & Tax,3,Оплата по QR 2664.39 KGS. Aknet Bishkek. 18.06.2026 15:39,Оплата по QR 2664.39 KGS. Aknet Bishkek. 18.06.2026 15:39,True,Bills & Tax
+Aknet,Bills & Tax,4,Purc̲hase : 3727.55 KGS Aknet #24 Card : 4169****1442 Available balance: 11550.47 KGS,Purchase : 3727.55 KGS Aknet #24 Card : [CARD] [BALANCE],True,Bills & Tax
+Aknet,Bills & Tax,5,‎Оплата 154 KGS‎ Aknet Bishkek,Оплата 154 KGS Aknet Bishkek,True,Bills & Tax
+Aknet,Bills & Tax,6,Payment 228.75 KGS to Aknet #34 from account 1180000383266009,Payment 228.75 KGS to Aknet #34 from account [CARD],True,Bills & Tax
+Aknet,Bills & Tax,7,"Spisanie: 302 KGS, Aknet. Dostupno: 12827.28 KGS","Spisanie: 302 KGS, Aknet. [BALANCE]",True,Bills & Tax
+Aknet,Bills & Tax,8,Карта 4169 **** **** 1731 Оплата 1254 KGS Aknet 08.06.2026 14:28,[CARD] **** [CARD] Оплата 1254 KGS Aknet 08.06.2026 14:28,True,Bills & Tax
+Aknet,Bills & Tax,9,Debit 2562.98 KGS at Aknet. Avail. bal: 52584.15 KGS,Debit 2562.98 KGS at Aknet. [BALANCE],True,Bills & Tax
+Aknet,Bills & Tax,10,"DemirBank: оплата 436 сом, Aknet, карта *8321, баланс 20091.00 сом","DemirBank: оплата 436 сом, Aknet, карта [CARD], [BALANCE]",True,Bills & Tax
+Aknet,Bills & Tax,11,Oplata 539.23 KGS Aknet 04.04.2026. Balans: 38816.06 KGS,Oplata 539.23 KGS Aknet 04.04.2026. [BALANCE],True,Bills & Tax
+Aknet,Bills & Tax,12,"Сатып алуу, оплата 826.61 сом, Aknet Bishkek. Баланс 44062.07 сом","Сатып алуу, оплата 826.61 сом, Aknet Bishkek. [BALANCE]",True,Bills & Tax
+Aknet,Bills & Tax,13,Bakai24. Покупка 140 KGS в Aknet. Остаток 44371.54 KGS,Bakai24. Покупка 140 KGS в Aknet. [BALANCE],True,Bills & Tax
+Aknet,Bills & Tax,14,Purchase 440 KGS Aknet Bishkek #31. Ref 711486. Card *1261,Purchase 440 KGS Aknet Bishkek #31. Ref 711486. Card [CARD],True,Bills & Tax
+Aknet,Bills & Tax,15,Оплата услуг 516.39 сом: Aknet Bishkek #44. Тел. +996 700 79 42 94,Оплата услуг 516.39 сом: Aknet Bishkek #44. Тел. [PHONE],True,Bills & Tax
+Aknet,Bills & Tax,16,Оплата 1016.46 KGS принята. Aknet Bishkek. Плательщик: Өмүр Т.,Оплата 1016.46 KGS принята. Aknet Bishkek. Плательщик: [PERSON],True,Bills & Tax
+Aknet,Bills & Tax,17,QR payment 163.72 KGS Aknet 11:58 Balance: 21629.25 KGS,QR payment 163.72 KGS Aknet 11:58 [BALANCE],True,Bills & Tax
+Megaline,Bills & Tax,0,"Оплата 2198.91 KGS, Megaline. Карта *5715. Остаток: 53290.89 KGS","Оплата 2198.91 KGS, Megaline. Карта [CARD]. [BALANCE]",True,Other
+Megaline,Bills & Tax,1,"Pokupka 56 KGS, Megaline #51. Karta *4725. Ostatok: 6700.42 KGS","Pokupka 56 KGS, Megaline #51. Karta [CARD]. [BALANCE]",True,Other
+Megaline,Bills & Tax,2,Списание 482.15 KGS Megaline. Доступно: 2553.09 KGS,Списание 482.15 KGS Megaline. [BALANCE],True,Other
+Megaline,Bills & Tax,3,Оплата по QR 46 KGS. Megaline Bishkek #57. 03.12.2026 12:09,Оплата по QR 46 KGS. Megaline Bishkek #57. 03.12.2026 12:09,True,Other
+Megaline,Bills & Tax,4,Purc̲hase : 147.42 KGS Megaline Bishkek Card : 4169****6539 Available balance: 58017.72 KGS,Purchase : 147.42 KGS Megaline Bishkek Card : [CARD] [BALANCE],True,Other
+Megaline,Bills & Tax,5,‎Оплата 289 KGS‎ Megaline #50,Оплата 289 KGS Megaline #50,True,Other
+Megaline,Bills & Tax,6,Payment 502.06 KGS to Megaline from account 1180000700124081,Payment 502.06 KGS to Megaline from account [CARD],True,Other
+Megaline,Bills & Tax,7,"Spisanie: 294 KGS, Megaline. Dostupno: 3306.81 KGS","Spisanie: 294 KGS, Megaline. [BALANCE]",True,Other
+Megaline,Bills & Tax,8,Карта 4169 **** **** 4760 Оплата 697.29 KGS Megaline Bishkek 23.06.2026 21:03,[CARD] **** [CARD] Оплата 697.29 KGS Megaline Bishkek 23.06.2026 21:03,True,Other
+Megaline,Bills & Tax,9,Debit 2677.79 KGS at Megaline Bishkek #48. Avail. bal: 43176.61 KGS,Debit 2677.79 KGS at Megaline Bishkek #48. [BALANCE],True,Other
+Megaline,Bills & Tax,10,"DemirBank: оплата 501 сом, Megaline, карта *4913, баланс 24332.98 сом","DemirBank: оплата 501 сом, Megaline, карта [CARD], [BALANCE]",True,Other
+Megaline,Bills & Tax,11,Oplata 661 KGS Megaline Bishkek #2 16.05.2026. Balans: 12101.03 KGS,Oplata 661 KGS Megaline Bishkek #2 16.05.2026. [BALANCE],True,Other
+Megaline,Bills & Tax,12,"Сатып алуу, оплата 365.65 сом, Megaline. Баланс 27479.23 сом","Сатып алуу, оплата 365.65 сом, Megaline. [BALANCE]",True,Other
+Megaline,Bills & Tax,13,Bakai24. Покупка 1888 KGS в Megaline Bishkek. Остаток 646.29 KGS,Bakai24. Покупка 1888 KGS в Megaline Bishkek. [BALANCE],True,Other
+Megaline,Bills & Tax,14,Purchase 855.01 KGS Megaline Bishkek. Ref 171523. Card *2294,Purchase 855.01 KGS Megaline Bishkek. Ref 171523. Card [CARD],True,Other
+Megaline,Bills & Tax,15,Оплата услуг 515.48 сом: Megaline. Тел. +996 777 30 39 22,Оплата услуг 515.48 сом: Megaline. Тел. [PHONE],True,Other
+Megaline,Bills & Tax,16,Оплата 424 KGS принята. Megaline Bishkek. Плательщик: Асан А.,Оплата 424 KGS принята. Megaline Bishkek. Плательщик: [PERSON],True,Other
+Megaline,Bills & Tax,17,QR payment 427 KGS Megaline Bishkek 19:28 Balance: 55420.70 KGS,QR payment 427 KGS Megaline Bishkek 19:28 [BALANCE],True,Other
+Saima Telecom,Bills & Tax,0,"Оплата 325.88 KGS, Saima Telecom Bishkek. Карта *8659. Остаток: 48539.47 KGS","Оплата 325.88 KGS, Saima Telecom Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Saima Telecom,Bills & Tax,1,"Pokupka 532.45 KGS, Saima Telecom. Karta *8653. Ostatok: 29820.91 KGS","Pokupka 532.45 KGS, Saima Telecom. Karta [CARD]. [BALANCE]",True,Other
+Saima Telecom,Bills & Tax,2,Списание 2293 KGS Saima Telecom. Доступно: 46965.00 KGS,Списание 2293 KGS Saima Telecom. [BALANCE],True,Other
+Saima Telecom,Bills & Tax,3,Оплата по QR 1131.34 KGS. Saima Telecom. 03.09.2026 17:15,Оплата по QR 1131.34 KGS. Saima Telecom. 03.09.2026 17:15,True,Other
+Saima Telecom,Bills & Tax,4,Purc̲hase : 3738 KGS Saima Telecom Card : 4169****0491 Available balance: 2033.26 KGS,Purchase : 3738 KGS Saima Telecom Card : [CARD] [BALANCE],True,Other
+Saima Telecom,Bills & Tax,5,‎Оплата 728.51 KGS‎ Saima Telecom #32,Оплата 728.51 KGS Saima Telecom #32,True,Other
+Saima Telecom,Bills & Tax,6,Payment 4627 KGS to Saima Telecom from account 1180000155985344,Payment 4627 KGS to Saima Telecom from account [CARD],True,Other
+Saima Telecom,Bills & Tax,7,"Spisanie: 107 KGS, Saima Telecom #29. Dostupno: 11699.37 KGS","Spisanie: 107 KGS, Saima Telecom #29. [BALANCE]",True,Other
+Saima Telecom,Bills & Tax,8,Карта 4169 **** **** 0928 Оплата 1062.43 KGS Saima Telecom Bishkek 06.05.2026 08:20,[CARD] **** [CARD] Оплата 1062.43 KGS Saima Telecom Bishkek 06.05.2026 08:20,True,Other
+Saima Telecom,Bills & Tax,9,Debit 641 KGS at Saima Telecom. Avail. bal: 29746.26 KGS,Debit 641 KGS at Saima Telecom. [BALANCE],True,Other
+Saima Telecom,Bills & Tax,10,"DemirBank: оплата 1201 сом, Saima Telecom, карта *1710, баланс 3334.45 сом","DemirBank: оплата 1201 сом, Saima Telecom, карта [CARD], [BALANCE]",True,Other
+Saima Telecom,Bills & Tax,11,Oplata 168.51 KGS Saima Telecom 21.08.2026. Balans: 41930.68 KGS,Oplata 168.51 KGS Saima Telecom 21.08.2026. [BALANCE],True,Other
+Saima Telecom,Bills & Tax,12,"Сатып алуу, оплата 410.49 сом, Saima Telecom. Баланс 2760.49 сом","Сатып алуу, оплата 410.49 сом, Saima Telecom. [BALANCE]",True,Other
+Saima Telecom,Bills & Tax,13,Bakai24. Покупка 113.12 KGS в Saima Telecom. Остаток 13070.99 KGS,Bakai24. Покупка 113.12 KGS в Saima Telecom. [BALANCE],True,Other
+Saima Telecom,Bills & Tax,14,Purchase 541 KGS Saima Telecom. Ref 238278. Card *8501,Purchase 541 KGS Saima Telecom. Ref 238278. Card [CARD],True,Other
+Saima Telecom,Bills & Tax,15,Оплата услуг 236.28 сом: Saima Telecom. Тел. +996 777 11 25 49,Оплата услуг 236.28 сом: Saima Telecom. Тел. [PHONE],True,Other
+Saima Telecom,Bills & Tax,16,Оплата 1293.24 KGS принята. Saima Telecom. Плательщик: ИВАНОВ И.,Оплата 1293.24 KGS принята. Saima Telecom. Плательщик: [PERSON],True,Other
+Saima Telecom,Bills & Tax,17,QR payment 1721.16 KGS Saima Telecom 11:40 Balance: 15646.49 KGS,QR payment 1721.16 KGS Saima Telecom 11:40 [BALANCE],True,Other
+Beeline KG,Bills & Tax,0,"Оплата 501.97 KGS, Beeline KG. Карта *9067. Остаток: 43069.73 KGS","Оплата 501.97 KGS, Beeline KG. Карта [CARD]. [BALANCE]",True,Bills & Tax
+Beeline KG,Bills & Tax,1,"Pokupka 171 KGS, Beeline KG #29. Karta *6815. Ostatok: 4376.45 KGS","Pokupka 171 KGS, Beeline KG #29. Karta [CARD]. [BALANCE]",True,Bills & Tax
+Beeline KG,Bills & Tax,2,Списание 616.57 KGS Beeline KG. Доступно: 54721.17 KGS,Списание 616.57 KGS Beeline KG. [BALANCE],True,Bills & Tax
+Beeline KG,Bills & Tax,3,Оплата по QR 656 KGS. Beeline KG. 08.10.2026 16:36,Оплата по QR 656 KGS. Beeline KG. 08.10.2026 16:36,True,Bills & Tax
+Beeline KG,Bills & Tax,4,Purc̲hase : 822.57 KGS Beeline KG Card : 4169****3195 Available balance: 50176.94 KGS,Purchase : 822.57 KGS Beeline KG Card : [CARD] [BALANCE],True,Bills & Tax
+Beeline KG,Bills & Tax,5,‎Оплата 66.49 KGS‎ Beeline KG,Оплата 66.49 KGS Beeline KG,True,Bills & Tax
+Beeline KG,Bills & Tax,6,Payment 141 KGS to Beeline KG from account 1180000954543820,Payment 141 KGS to Beeline KG from account [CARD],True,Bills & Tax
+Beeline KG,Bills & Tax,7,"Spisanie: 679 KGS, Beeline KG. Dostupno: 52596.70 KGS","Spisanie: 679 KGS, Beeline KG. [BALANCE]",True,Bills & Tax
+Beeline KG,Bills & Tax,8,Карта 4169 **** **** 9124 Оплата 1295.63 KGS Beeline KG #11 10.02.2026 13:57,[CARD] **** [CARD] Оплата 1295.63 KGS Beeline KG #11 10.02.2026 13:57,True,Bills & Tax
+Beeline KG,Bills & Tax,9,Debit 328.21 KGS at Beeline KG Bishkek. Avail. bal: 44467.78 KGS,Debit 328.21 KGS at Beeline KG Bishkek. [BALANCE],True,Bills & Tax
+Beeline KG,Bills & Tax,10,"DemirBank: оплата 277.81 сом, Beeline KG Bishkek #38, карта *7185, баланс 10685.66 сом","DemirBank: оплата 277.81 сом, Beeline KG Bishkek #38, карта [CARD], [BALANCE]",True,Bills & Tax
+Beeline KG,Bills & Tax,11,Oplata 587.89 KGS Beeline KG 06.03.2026. Balans: 19182.84 KGS,Oplata 587.89 KGS Beeline KG 06.03.2026. [BALANCE],True,Bills & Tax
+Beeline KG,Bills & Tax,12,"Сатып алуу, оплата 371.49 сом, Beeline KG. Баланс 26391.11 сом","Сатып алуу, оплата 371.49 сом, Beeline KG. [BALANCE]",True,Bills & Tax
+Beeline KG,Bills & Tax,13,Bakai24. Покупка 501 KGS в Beeline KG Bishkek. Остаток 57595.42 KGS,Bakai24. Покупка 501 KGS в Beeline KG Bishkek. [BALANCE],True,Bills & Tax
+Beeline KG,Bills & Tax,14,Purchase 172 KGS Beeline KG. Ref 391979. Card *1965,Purchase 172 KGS Beeline KG. Ref 391979. Card [CARD],True,Bills & Tax
+Beeline KG,Bills & Tax,15,Оплата услуг 310 сом: Beeline KG. Тел. +996 777 50 34 81,Оплата услуг 310 сом: Beeline KG. Тел. [PHONE],True,Bills & Tax
+Beeline KG,Bills & Tax,16,Оплата 191 KGS принята. Beeline KG. Плательщик: Айгуль К.,Оплата 191 KGS принята. Beeline KG. Плательщик: [PERSON],True,Bills & Tax
+Beeline KG,Bills & Tax,17,QR payment 551.50 KGS Beeline KG #34 18:37 Balance: 41310.10 KGS,QR payment 551.50 KGS Beeline KG #34 18:37 [BALANCE],True,Bills & Tax
+MegaCom,Bills & Tax,0,"Оплата 2818.62 KGS, MegaCom. Карта *6425. Остаток: 35910.74 KGS","Оплата 2818.62 KGS, MegaCom. Карта [CARD]. [BALANCE]",True,Bills & Tax
+MegaCom,Bills & Tax,1,"Pokupka 333.29 KGS, MegaCom #30. Karta *7925. Ostatok: 50423.24 KGS","Pokupka 333.29 KGS, MegaCom #30. Karta [CARD]. [BALANCE]",True,Bills & Tax
+MegaCom,Bills & Tax,2,Списание 287.32 KGS MegaCom. Доступно: 25569.44 KGS,Списание 287.32 KGS MegaCom. [BALANCE],True,Bills & Tax
+MegaCom,Bills & Tax,3,Оплата по QR 258 KGS. MegaCom. 18.01.2026 19:01,Оплата по QR 258 KGS. MegaCom. 18.01.2026 19:01,True,Bills & Tax
+MegaCom,Bills & Tax,4,Purc̲hase : 377.80 KGS MegaCom Card : 4169****8776 Available balance: 23792.02 KGS,Purchase : 377.80 KGS MegaCom Card : [CARD] [BALANCE],True,Bills & Tax
+MegaCom,Bills & Tax,5,‎Оплата 177.80 KGS‎ MegaCom Bishkek #55,Оплата 177.80 KGS MegaCom Bishkek #55,True,Bills & Tax
+MegaCom,Bills & Tax,6,Payment 132 KGS to MegaCom from account 1180000263045077,Payment 132 KGS to MegaCom from account [CARD],True,Bills & Tax
+MegaCom,Bills & Tax,7,"Spisanie: 314.03 KGS, MegaCom. Dostupno: 12239.73 KGS","Spisanie: 314.03 KGS, MegaCom. [BALANCE]",True,Bills & Tax
+MegaCom,Bills & Tax,8,Карта 4169 **** **** 8143 Оплата 929.69 KGS MegaCom Bishkek 12.09.2026 19:06,[CARD] **** [CARD] Оплата 929.69 KGS MegaCom Bishkek 12.09.2026 19:06,True,Bills & Tax
+MegaCom,Bills & Tax,9,Debit 686 KGS at MegaCom. Avail. bal: 5813.80 KGS,Debit 686 KGS at MegaCom. [BALANCE],True,Bills & Tax
+MegaCom,Bills & Tax,10,"DemirBank: оплата 755.61 сом, MegaCom, карта *6747, баланс 18756.15 сом","DemirBank: оплата 755.61 сом, MegaCom, карта [CARD], [BALANCE]",True,Bills & Tax
+MegaCom,Bills & Tax,11,Oplata 476 KGS MegaCom Bishkek 23.08.2026. Balans: 19378.09 KGS,Oplata 476 KGS MegaCom Bishkek 23.08.2026. [BALANCE],True,Bills & Tax
+MegaCom,Bills & Tax,12,"Сатып алуу, оплата 62.08 сом, MegaCom. Баланс 52197.98 сом","Сатып алуу, оплата 62.08 сом, MegaCom. [BALANCE]",True,Bills & Tax
+MegaCom,Bills & Tax,13,Bakai24. Покупка 1102.59 KGS в MegaCom. Остаток 33872.24 KGS,Bakai24. Покупка 1102.59 KGS в MegaCom. [BALANCE],True,Bills & Tax
+MegaCom,Bills & Tax,14,Purchase 175 KGS MegaCom. Ref 287931. Card *2217,Purchase 175 KGS MegaCom. Ref 287931. Card [CARD],True,Bills & Tax
+MegaCom,Bills & Tax,15,Оплата услуг 154.74 сом: MegaCom. Тел. +996 777 11 34 45,Оплата услуг 154.74 сом: MegaCom. Тел. [PHONE],True,Bills & Tax
+MegaCom,Bills & Tax,16,Оплата 595 KGS принята. MegaCom. Плательщик: ИВАНОВ И.,Оплата 595 KGS принята. MegaCom. Плательщик: [PERSON],True,Bills & Tax
+MegaCom,Bills & Tax,17,QR payment 148 KGS MegaCom Bishkek 17:17 Balance: 19876.60 KGS,QR payment 148 KGS MegaCom Bishkek 17:17 [BALANCE],True,Bills & Tax
+Nurtelecom,Bills & Tax,0,"Оплата 606.15 KGS, Nurtelecom Bishkek. Карта *0004. Остаток: 19467.94 KGS","Оплата 606.15 KGS, Nurtelecom Bishkek. Карта [CARD]. [BALANCE]",True,Bills & Tax
+Nurtelecom,Bills & Tax,1,"Pokupka 238 KGS, Nurtelecom. Karta *5816. Ostatok: 18774.53 KGS","Pokupka 238 KGS, Nurtelecom. Karta [CARD]. [BALANCE]",True,Bills & Tax
+Nurtelecom,Bills & Tax,2,Списание 366.69 KGS Nurtelecom Bishkek. Доступно: 33518.51 KGS,Списание 366.69 KGS Nurtelecom Bishkek. [BALANCE],True,Bills & Tax
+Nurtelecom,Bills & Tax,3,Оплата по QR 1099.61 KGS. Nurtelecom. 12.09.2026 11:00,Оплата по QR 1099.61 KGS. Nurtelecom. 12.09.2026 11:00,True,Bills & Tax
+Nurtelecom,Bills & Tax,4,Purc̲hase : 182.48 KGS Nurtelecom Card : 4169****0719 Available balance: 59744.70 KGS,Purchase : 182.48 KGS Nurtelecom Card : [CARD] [BALANCE],True,Bills & Tax
+Nurtelecom,Bills & Tax,5,‎Оплата 65 KGS‎ Nurtelecom,Оплата 65 KGS Nurtelecom,True,Bills & Tax
+Nurtelecom,Bills & Tax,6,Payment 590 KGS to Nurtelecom from account 1180000654416338,Payment 590 KGS to Nurtelecom from account [CARD],True,Bills & Tax
+Nurtelecom,Bills & Tax,7,"Spisanie: 790.95 KGS, Nurtelecom Bishkek. Dostupno: 26659.59 KGS","Spisanie: 790.95 KGS, Nurtelecom Bishkek. [BALANCE]",True,Bills & Tax
+Nurtelecom,Bills & Tax,8,Карта 4169 **** **** 7585 Оплата 697 KGS Nurtelecom #30 03.03.2026 19:05,[CARD] **** [CARD] Оплата 697 KGS Nurtelecom #30 03.03.2026 19:05,True,Bills & Tax
+Nurtelecom,Bills & Tax,9,Debit 45 KGS at Nurtelecom Bishkek. Avail. bal: 44869.77 KGS,Debit 45 KGS at Nurtelecom Bishkek. [BALANCE],True,Bills & Tax
+Nurtelecom,Bills & Tax,10,"DemirBank: оплата 243 сом, Nurtelecom, карта *4334, баланс 5635.48 сом","DemirBank: оплата 243 сом, Nurtelecom, карта [CARD], [BALANCE]",True,Bills & Tax
+Nurtelecom,Bills & Tax,11,Oplata 336.30 KGS Nurtelecom Bishkek 26.11.2026. Balans: 20880.60 KGS,Oplata 336.30 KGS Nurtelecom Bishkek 26.11.2026. [BALANCE],True,Bills & Tax
+Nurtelecom,Bills & Tax,12,"Сатып алуу, оплата 274 сом, Nurtelecom. Баланс 39534.10 сом","Сатып алуу, оплата 274 сом, Nurtelecom. [BALANCE]",True,Bills & Tax
+Nurtelecom,Bills & Tax,13,Bakai24. Покупка 191 KGS в Nurtelecom. Остаток 25342.32 KGS,Bakai24. Покупка 191 KGS в Nurtelecom. [BALANCE],True,Bills & Tax
+Nurtelecom,Bills & Tax,14,Purchase 768 KGS Nurtelecom Bishkek #52. Ref 454291. Card *6542,Purchase 768 KGS Nurtelecom Bishkek #52. Ref 454291. Card [CARD],True,Bills & Tax
+Nurtelecom,Bills & Tax,15,Оплата услуг 502 сом: Nurtelecom. Тел. +996 777 77 35 82,Оплата услуг 502 сом: Nurtelecom. Тел. [PHONE],True,Bills & Tax
+Nurtelecom,Bills & Tax,16,Оплата 141 KGS принята. Nurtelecom Bishkek. Плательщик: Айгуль К.,Оплата 141 KGS принята. Nurtelecom Bishkek. Плательщик: [PERSON],True,Bills & Tax
+Nurtelecom,Bills & Tax,17,QR payment 742 KGS Nurtelecom 09:30 Balance: 396.19 KGS,QR payment 742 KGS Nurtelecom 09:30 [BALANCE],True,Bills & Tax
+Тазалык,Bills & Tax,0,"Оплата 382 KGS, Тазалык. Карта *6551. Остаток: 46418.30 KGS","Оплата 382 KGS, Тазалык. Карта [CARD]. [BALANCE]",True,Other
+Тазалык,Bills & Tax,1,"Pokupka 257.32 KGS, Тазалык. Karta *8215. Ostatok: 49411.96 KGS","Pokupka 257.32 KGS, Тазалык. Karta [CARD]. [BALANCE]",True,Other
+Тазалык,Bills & Tax,2,Списание 240.83 KGS Тазалык Bishkek. Доступно: 18734.42 KGS,Списание 240.83 KGS Тазалык Bishkek. [BALANCE],True,Other
+Тазалык,Bills & Tax,3,Оплата по QR 1399.54 KGS. Тазалык #44. 05.10.2026 16:24,Оплата по QR 1399.54 KGS. Тазалык #44. 05.10.2026 16:24,True,Other
+Тазалык,Bills & Tax,4,Purc̲hase : 178 KGS Тазалык #28 Card : 4169****7377 Available balance: 30173.49 KGS,Purchase : 178 KGS Тазалык #28 Card : [CARD] [BALANCE],True,Other
+Тазалык,Bills & Tax,5,‎Оплата 587 KGS‎ Тазалык #1,Оплата 587 KGS Тазалык #1,True,Other
+Тазалык,Bills & Tax,6,Payment 87 KGS to Тазалык Bishkek from account 1180000419635063,Payment 87 KGS to Тазалык Bishkek from account [CARD],True,Other
+Тазалык,Bills & Tax,7,"Spisanie: 322.55 KGS, Тазалык Bishkek. Dostupno: 38011.91 KGS","Spisanie: 322.55 KGS, Тазалык Bishkek. [BALANCE]",True,Other
+Тазалык,Bills & Tax,8,Карта 4169 **** **** 1290 Оплата 2992.31 KGS Тазалык Bishkek 21.12.2026 12:27,[CARD] **** [CARD] Оплата 2992.31 KGS Тазалык Bishkek 21.12.2026 12:27,True,Other
+Тазалык,Bills & Tax,9,Debit 726 KGS at Тазалык. Avail. bal: 22516.76 KGS,Debit 726 KGS at Тазалык. [BALANCE],True,Other
+Тазалык,Bills & Tax,10,"DemirBank: оплата 272.58 сом, Тазалык, карта *6788, баланс 39467.05 сом","DemirBank: оплата 272.58 сом, Тазалык, карта [CARD], [BALANCE]",True,Other
+Тазалык,Bills & Tax,11,Oplata 928 KGS Тазалык 21.10.2026. Balans: 35316.06 KGS,Oplata 928 KGS Тазалык 21.10.2026. [BALANCE],True,Other
+Тазалык,Bills & Tax,12,"Сатып алуу, оплата 392.20 сом, Тазалык. Баланс 40411.86 сом","Сатып алуу, оплата 392.20 сом, Тазалык. [BALANCE]",True,Other
+Тазалык,Bills & Tax,13,Bakai24. Покупка 370.48 KGS в Тазалык Bishkek. Остаток 1870.92 KGS,Bakai24. Покупка 370.48 KGS в Тазалык Bishkek. [BALANCE],True,Other
+Тазалык,Bills & Tax,14,Purchase 324.92 KGS Тазалык. Ref 287299. Card *2023,Purchase 324.92 KGS Тазалык. Ref 287299. Card [CARD],True,Other
+Тазалык,Bills & Tax,15,Оплата услуг 617.17 сом: Тазалык. Тел. +996 777 78 60 38,Оплата услуг 617.17 сом: Тазалык. Тел. [PHONE],True,Other
+Тазалык,Bills & Tax,16,Оплата 1230 KGS принята. Тазалык. Плательщик: Өмүр Т.,Оплата 1230 KGS принята. Тазалык. Плательщик: [PERSON],True,Other
+Тазалык,Bills & Tax,17,QR payment 421.76 KGS Тазалык 09:38 Balance: 8400.47 KGS,QR payment 421.76 KGS Тазалык 09:38 [BALANCE],True,Other
+Кыргызтелеком,Bills & Tax,0,"Оплата 1026 KGS, Кыргызтелеком Bishkek. Карта *3162. Остаток: 51033.51 KGS","Оплата 1026 KGS, Кыргызтелеком Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Кыргызтелеком,Bills & Tax,1,"Pokupka 456 KGS, Кыргызтелеком Bishkek #37. Karta *3963. Ostatok: 47825.54 KGS","Pokupka 456 KGS, Кыргызтелеком Bishkek #37. Karta [CARD]. [BALANCE]",True,Other
+Кыргызтелеком,Bills & Tax,2,Списание 792 KGS Кыргызтелеком #3. Доступно: 51743.92 KGS,Списание 792 KGS Кыргызтелеком #3. [BALANCE],True,Other
+Кыргызтелеком,Bills & Tax,3,Оплата по QR 807.22 KGS. Кыргызтелеком Bishkek. 23.09.2026 18:41,Оплата по QR 807.22 KGS. Кыргызтелеком Bishkek. 23.09.2026 18:41,True,Other
+Кыргызтелеком,Bills & Tax,4,Purc̲hase : 270.35 KGS Кыргызтелеком #11 Card : 4169****3982 Available balance: 47753.63 KGS,Purchase : 270.35 KGS Кыргызтелеком #11 Card : [CARD] [BALANCE],True,Other
+Кыргызтелеком,Bills & Tax,5,‎Оплата 306.22 KGS‎ Кыргызтелеком,Оплата 306.22 KGS Кыргызтелеком,True,Other
+Кыргызтелеком,Bills & Tax,6,Payment 116.62 KGS to Кыргызтелеком Bishkek from account 1180000238032824,Payment 116.62 KGS to Кыргызтелеком Bishkek from account [CARD],True,Other
+Кыргызтелеком,Bills & Tax,7,"Spisanie: 573.00 KGS, Кыргызтелеком Bishkek. Dostupno: 43296.25 KGS","Spisanie: 573.00 KGS, Кыргызтелеком Bishkek. [BALANCE]",True,Other
+Кыргызтелеком,Bills & Tax,8,Карта 4169 **** **** 8605 Оплата 1474.42 KGS Кыргызтелеком 16.07.2026 08:42,[CARD] **** [CARD] Оплата 1474.42 KGS Кыргызтелеком 16.07.2026 08:42,True,Other
+Кыргызтелеком,Bills & Tax,9,Debit 1765.31 KGS at Кыргызтелеком Bishkek. Avail. bal: 34207.54 KGS,Debit 1765.31 KGS at Кыргызтелеком Bishkek. [BALANCE],True,Other
+Кыргызтелеком,Bills & Tax,10,"DemirBank: оплата 2032.16 сом, Кыргызтелеком Bishkek, карта *8761, баланс 50811.68 сом","DemirBank: оплата 2032.16 сом, Кыргызтелеком Bishkek, карта [CARD], [BALANCE]",True,Other
+Кыргызтелеком,Bills & Tax,11,Oplata 1008 KGS Кыргызтелеком Bishkek 20.05.2026. Balans: 2509.94 KGS,Oplata 1008 KGS Кыргызтелеком Bishkek 20.05.2026. [BALANCE],True,Other
+Кыргызтелеком,Bills & Tax,12,"Сатып алуу, оплата 675.81 сом, Кыргызтелеком Bishkek. Баланс 52910.28 сом","Сатып алуу, оплата 675.81 сом, Кыргызтелеком Bishkek. [BALANCE]",True,Other
+Кыргызтелеком,Bills & Tax,13,Bakai24. Покупка 209 KGS в Кыргызтелеком Bishkek. Остаток 25842.36 KGS,Bakai24. Покупка 209 KGS в Кыргызтелеком Bishkek. [BALANCE],True,Other
+Кыргызтелеком,Bills & Tax,14,Purchase 405 KGS Кыргызтелеком. Ref 658041. Card *5384,Purchase 405 KGS Кыргызтелеком. Ref 658041. Card [CARD],True,Other
+Кыргызтелеком,Bills & Tax,15,Оплата услуг 1699.94 сом: Кыргызтелеком. Тел. +996 777 97 78 33,Оплата услуг 1699.94 сом: Кыргызтелеком. Тел. [PHONE],True,Other
+Кыргызтелеком,Bills & Tax,16,Оплата 202.61 KGS принята. Кыргызтелеком. Плательщик: Айгуль К.,Оплата 202.61 KGS принята. Кыргызтелеком. Плательщик: [PERSON],True,Other
+Кыргызтелеком,Bills & Tax,17,QR payment 1989.01 KGS Кыргызтелеком 20:26 Balance: 58871.15 KGS,QR payment 1989.01 KGS Кыргызтелеком 20:26 [BALANCE],True,Other
+Homeline,Bills & Tax,0,"Оплата 3826.69 KGS, Homeline. Карта *5046. Остаток: 25575.34 KGS","Оплата 3826.69 KGS, Homeline. Карта [CARD]. [BALANCE]",True,Other
+Homeline,Bills & Tax,1,"Pokupka 126.41 KGS, Homeline #46. Karta *6119. Ostatok: 1518.37 KGS","Pokupka 126.41 KGS, Homeline #46. Karta [CARD]. [BALANCE]",True,Other
+Homeline,Bills & Tax,2,Списание 75 KGS Homeline #16. Доступно: 28245.32 KGS,Списание 75 KGS Homeline #16. [BALANCE],True,Other
+Homeline,Bills & Tax,3,Оплата по QR 285 KGS. Homeline Bishkek #22. 24.02.2026 13:49,Оплата по QR 285 KGS. Homeline Bishkek #22. 24.02.2026 13:49,True,Other
+Homeline,Bills & Tax,4,Purc̲hase : 275 KGS Homeline Bishkek #16 Card : 4169****9120 Available balance: 31908.55 KGS,Purchase : 275 KGS Homeline Bishkek #16 Card : [CARD] [BALANCE],True,Other
+Homeline,Bills & Tax,5,‎Оплата 344.70 KGS‎ Homeline,Оплата 344.70 KGS Homeline,True,Other
+Homeline,Bills & Tax,6,Payment 113 KGS to Homeline from account 1180000957144737,Payment 113 KGS to Homeline from account [CARD],True,Other
+Homeline,Bills & Tax,7,"Spisanie: 1243 KGS, Homeline. Dostupno: 34478.12 KGS","Spisanie: 1243 KGS, Homeline. [BALANCE]",True,Other
+Homeline,Bills & Tax,8,Карта 4169 **** **** 9424 Оплата 220.97 KGS Homeline 17.12.2026 19:52,[CARD] **** [CARD] Оплата 220.97 KGS Homeline 17.12.2026 19:52,True,Other
+Homeline,Bills & Tax,9,Debit 357 KGS at Homeline #15. Avail. bal: 40504.84 KGS,Debit 357 KGS at Homeline #15. [BALANCE],True,Other
+Homeline,Bills & Tax,10,"DemirBank: оплата 1358 сом, Homeline, карта *8848, баланс 20976.32 сом","DemirBank: оплата 1358 сом, Homeline, карта [CARD], [BALANCE]",True,Other
+Homeline,Bills & Tax,11,Oplata 438 KGS Homeline 03.03.2026. Balans: 48888.52 KGS,Oplata 438 KGS Homeline 03.03.2026. [BALANCE],True,Other
+Homeline,Bills & Tax,12,"Сатып алуу, оплата 417.41 сом, Homeline. Баланс 21655.52 сом","Сатып алуу, оплата 417.41 сом, Homeline. [BALANCE]",True,Other
+Homeline,Bills & Tax,13,Bakai24. Покупка 669 KGS в Homeline. Остаток 52568.91 KGS,Bakai24. Покупка 669 KGS в Homeline. [BALANCE],True,Other
+Homeline,Bills & Tax,14,Purchase 1749.37 KGS Homeline Bishkek. Ref 963240. Card *3437,Purchase 1749.37 KGS Homeline Bishkek. Ref 963240. Card [CARD],True,Other
+Homeline,Bills & Tax,15,Оплата услуг 885 сом: Homeline. Тел. +996 700 43 89 51,Оплата услуг 885 сом: Homeline. Тел. [PHONE],True,Other
+Homeline,Bills & Tax,16,Оплата 161 KGS принята. Homeline. Плательщик: Өмүр Т.,Оплата 161 KGS принята. Homeline. Плательщик: [PERSON],True,Other
+Homeline,Bills & Tax,17,QR payment 527 KGS Homeline 10:20 Balance: 18754.71 KGS,QR payment 527 KGS Homeline 10:20 [BALANCE],True,Other
+Налоговая служба,Bills & Tax,0,"Оплата 559 KGS, Налоговая служба. Карта *2336. Остаток: 13610.56 KGS","Оплата 559 KGS, Налоговая служба. Карта [CARD]. [BALANCE]",True,Bills & Tax
+Налоговая служба,Bills & Tax,1,"Pokupka 847 KGS, Налоговая служба Bishkek. Karta *4370. Ostatok: 45617.63 KGS","Pokupka 847 KGS, Налоговая служба Bishkek. Karta [CARD]. [BALANCE]",True,Bills & Tax
+Налоговая служба,Bills & Tax,2,Списание 972.04 KGS Налоговая служба. Доступно: 34368.00 KGS,Списание 972.04 KGS Налоговая служба. [BALANCE],True,Bills & Tax
+Налоговая служба,Bills & Tax,3,Оплата по QR 1477 KGS. Налоговая служба Bishkek. 06.05.2026 13:51,Оплата по QR 1477 KGS. Налоговая служба Bishkek. 06.05.2026 13:51,True,Bills & Tax
+Налоговая служба,Bills & Tax,4,Purc̲hase : 91.91 KGS Налоговая служба Card : 4169****0416 Available balance: 57888.74 KGS,Purchase : 91.91 KGS Налоговая служба Card : [CARD] [BALANCE],True,Bills & Tax
+Налоговая служба,Bills & Tax,5,‎Оплата 1546.86 KGS‎ Налоговая служба,Оплата 1546.86 KGS Налоговая служба,True,Bills & Tax
+Налоговая служба,Bills & Tax,6,Payment 111 KGS to Налоговая служба from account 1180000781726567,Payment 111 KGS to Налоговая служба from account [CARD],True,Bills & Tax
+Налоговая служба,Bills & Tax,7,"Spisanie: 384 KGS, Налоговая служба. Dostupno: 53635.30 KGS","Spisanie: 384 KGS, Налоговая служба. [BALANCE]",True,Bills & Tax
+Налоговая служба,Bills & Tax,8,Карта 4169 **** **** 2298 Оплата 576 KGS Налоговая служба Bishkek 27.03.2026 20:51,[CARD] **** [CARD] Оплата 576 KGS Налоговая служба Bishkek 27.03.2026 20:51,True,Bills & Tax
+Налоговая служба,Bills & Tax,9,Debit 378 KGS at Налоговая служба Bishkek. Avail. bal: 38241.72 KGS,Debit 378 KGS at Налоговая служба Bishkek. [BALANCE],True,Bills & Tax
+Налоговая служба,Bills & Tax,10,"DemirBank: оплата 603 сом, Налоговая служба Bishkek #48, карта *5593, баланс 52526.61 сом","DemirBank: оплата 603 сом, Налоговая служба Bishkek #48, карта [CARD], [BALANCE]",True,Bills & Tax
+Налоговая служба,Bills & Tax,11,Oplata 3236.41 KGS Налоговая служба 24.10.2026. Balans: 5405.52 KGS,Oplata 3236.41 KGS Налоговая служба 24.10.2026. [BALANCE],True,Bills & Tax
+Налоговая служба,Bills & Tax,12,"Сатып алуу, оплата 144.06 сом, Налоговая служба Bishkek #50. Баланс 38451.90 сом","Сатып алуу, оплата 144.06 сом, Налоговая служба Bishkek #50. [BALANCE]",True,Bills & Tax
+Налоговая служба,Bills & Tax,13,Bakai24. Покупка 429 KGS в Налоговая служба. Остаток 33684.18 KGS,Bakai24. Покупка 429 KGS в Налоговая служба. [BALANCE],True,Bills & Tax
+Налоговая служба,Bills & Tax,14,Purchase 755 KGS Налоговая служба. Ref 993631. Card *6451,Purchase 755 KGS Налоговая служба. Ref 993631. Card [CARD],True,Bills & Tax
+Налоговая служба,Bills & Tax,15,Оплата услуг 1799.56 сом: Налоговая служба. Тел. +996 555 68 42 55,Оплата услуг 1799.56 сом: Налоговая служба. Тел. [PHONE],True,Bills & Tax
+Налоговая служба,Bills & Tax,16,Оплата 244.60 KGS принята. Налоговая служба. Плательщик: NURLAN B.,Оплата 244.60 KGS принята. Налоговая служба. Плательщик: [PERSON],True,Bills & Tax
+Налоговая служба,Bills & Tax,17,QR payment 1127 KGS Налоговая служба 22:46 Balance: 19060.40 KGS,QR payment 1127 KGS Налоговая служба 22:46 [BALANCE],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,0,"Оплата 142.35 KGS, Безопасный город штраф Bishkek. Карта *7172. Остаток: 53757.24 KGS","Оплата 142.35 KGS, Безопасный город штраф Bishkek. Карта [CARD]. [BALANCE]",True,Bills & Tax
+Безопасный город штраф,Bills & Tax,1,"Pokupka 552 KGS, Безопасный город штраф. Karta *1244. Ostatok: 11997.31 KGS","Pokupka 552 KGS, Безопасный город штраф. Karta [CARD]. [BALANCE]",True,Bills & Tax
+Безопасный город штраф,Bills & Tax,2,Списание 235.06 KGS Безопасный город штраф. Доступно: 26607.91 KGS,Списание 235.06 KGS Безопасный город штраф. [BALANCE],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,3,Оплата по QR 659.34 KGS. Безопасный город штраф Bishkek. 28.10.2026 15:53,Оплата по QR 659.34 KGS. Безопасный город штраф Bishkek. 28.10.2026 15:53,True,Bills & Tax
+Безопасный город штраф,Bills & Tax,4,Purc̲hase : 343 KGS Безопасный город штраф Bishkek Card : 4169****6342 Available balance: 44832.89 KGS,Purchase : 343 KGS Безопасный город штраф Bishkek Card : [CARD] [BALANCE],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,5,‎Оплата 528 KGS‎ Безопасный город штраф,Оплата 528 KGS Безопасный город штраф,True,Bills & Tax
+Безопасный город штраф,Bills & Tax,6,Payment 55.61 KGS to Безопасный город штраф from account 1180000701251106,Payment 55.61 KGS to Безопасный город штраф from account [CARD],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,7,"Spisanie: 311 KGS, Безопасный город штраф #44. Dostupno: 42845.37 KGS","Spisanie: 311 KGS, Безопасный город штраф #44. [BALANCE]",True,Bills & Tax
+Безопасный город штраф,Bills & Tax,8,Карта 4169 **** **** 6670 Оплата 64 KGS Безопасный город штраф 18.11.2026 17:20,[CARD] **** [CARD] Оплата 64 KGS Безопасный город штраф 18.11.2026 17:20,True,Bills & Tax
+Безопасный город штраф,Bills & Tax,9,Debit 1863.12 KGS at Безопасный город штраф. Avail. bal: 46446.68 KGS,Debit 1863.12 KGS at Безопасный город штраф. [BALANCE],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,10,"DemirBank: оплата 368 сом, Безопасный город штраф, карта *2269, баланс 50851.21 сом","DemirBank: оплата 368 сом, Безопасный город штраф, карта [CARD], [BALANCE]",True,Bills & Tax
+Безопасный город штраф,Bills & Tax,11,Oplata 256.92 KGS Безопасный город штраф Bishkek 17.05.2026. Balans: 45133.74 KGS,Oplata 256.92 KGS Безопасный город штраф Bishkek 17.05.2026. [BALANCE],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,12,"Сатып алуу, оплата 515.52 сом, Безопасный город штраф Bishkek. Баланс 48022.29 сом","Сатып алуу, оплата 515.52 сом, Безопасный город штраф Bishkek. [BALANCE]",True,Bills & Tax
+Безопасный город штраф,Bills & Tax,13,Bakai24. Покупка 210.20 KGS в Безопасный город штраф. Остаток 42411.42 KGS,Bakai24. Покупка 210.20 KGS в Безопасный город штраф. [BALANCE],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,14,Purchase 981.85 KGS Безопасный город штраф. Ref 576752. Card *1633,Purchase 981.85 KGS Безопасный город штраф. Ref 576752. Card [CARD],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,15,Оплата услуг 376 сом: Безопасный город штраф #16. Тел. +996 777 85 22 76,Оплата услуг 376 сом: Безопасный город штраф #16. Тел. [PHONE],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,16,Оплата 545 KGS принята. Безопасный город штраф. Плательщик: Өмүр Т.,Оплата 545 KGS принята. Безопасный город штраф. Плательщик: [PERSON],True,Bills & Tax
+Безопасный город штраф,Bills & Tax,17,QR payment 483.02 KGS Безопасный город штраф #2 20:43 Balance: 18423.27 KGS,QR payment 483.02 KGS Безопасный город штраф #2 20:43 [BALANCE],True,Bills & Tax
+Ala TV,Bills & Tax,0,"Оплата 562.91 KGS, Ala TV. Карта *0785. Остаток: 32104.10 KGS","Оплата 562.91 KGS, Ala TV. Карта [CARD]. [BALANCE]",True,Other
+Ala TV,Bills & Tax,1,"Pokupka 660.34 KGS, Ala TV. Karta *7491. Ostatok: 57002.86 KGS","Pokupka 660.34 KGS, Ala TV. Karta [CARD]. [BALANCE]",True,Other
+Ala TV,Bills & Tax,2,Списание 115 KGS Ala TV Bishkek. Доступно: 54273.31 KGS,Списание 115 KGS Ala TV Bishkek. [BALANCE],True,Other
+Ala TV,Bills & Tax,3,Оплата по QR 1289 KGS. Ala TV. 21.12.2026 22:17,Оплата по QR 1289 KGS. Ala TV. 21.12.2026 22:17,True,Other
+Ala TV,Bills & Tax,4,Purc̲hase : 877.84 KGS Ala TV Card : 4169****6479 Available balance: 2603.78 KGS,Purchase : 877.84 KGS Ala TV Card : [CARD] [BALANCE],True,Other
+Ala TV,Bills & Tax,5,‎Оплата 239 KGS‎ Ala TV,Оплата 239 KGS Ala TV,True,Other
+Ala TV,Bills & Tax,6,Payment 298 KGS to Ala TV from account 1180000219621956,Payment 298 KGS to Ala TV from account [CARD],True,Other
+Ala TV,Bills & Tax,7,"Spisanie: 676.46 KGS, Ala TV. Dostupno: 46170.68 KGS","Spisanie: 676.46 KGS, Ala TV. [BALANCE]",True,Other
+Ala TV,Bills & Tax,8,Карта 4169 **** **** 6411 Оплата 369 KGS Ala TV 10.09.2026 09:14,[CARD] **** [CARD] Оплата 369 KGS Ala TV 10.09.2026 09:14,True,Other
+Ala TV,Bills & Tax,9,Debit 614.24 KGS at Ala TV #16. Avail. bal: 57854.17 KGS,Debit 614.24 KGS at Ala TV #16. [BALANCE],True,Other
+Ala TV,Bills & Tax,10,"DemirBank: оплата 254 сом, Ala TV, карта *6349, баланс 46144.86 сом","DemirBank: оплата 254 сом, Ala TV, карта [CARD], [BALANCE]",True,Other
+Ala TV,Bills & Tax,11,Oplata 205.46 KGS Ala TV 20.05.2026. Balans: 41004.58 KGS,Oplata 205.46 KGS Ala TV 20.05.2026. [BALANCE],True,Other
+Ala TV,Bills & Tax,12,"Сатып алуу, оплата 401 сом, Ala TV Bishkek. Баланс 2649.04 сом","Сатып алуу, оплата 401 сом, Ala TV Bishkek. [BALANCE]",True,Other
+Ala TV,Bills & Tax,13,Bakai24. Покупка 942.13 KGS в Ala TV. Остаток 20334.30 KGS,Bakai24. Покупка 942.13 KGS в Ala TV. [BALANCE],True,Other
+Ala TV,Bills & Tax,14,Purchase 981.54 KGS Ala TV. Ref 213927. Card *6688,Purchase 981.54 KGS Ala TV. Ref 213927. Card [CARD],True,Other
+Ala TV,Bills & Tax,15,Оплата услуг 51 сом: Ala TV. Тел. +996 777 32 44 97,Оплата услуг 51 сом: Ala TV. Тел. [PHONE],True,Other
+Ala TV,Bills & Tax,16,Оплата 881.79 KGS принята. Ala TV. Плательщик: Асан А.,Оплата 881.79 KGS принята. Ala TV. Плательщик: [PERSON],True,Other
+Ala TV,Bills & Tax,17,QR payment 1089 KGS Ala TV 21:04 Balance: 44640.70 KGS,QR payment 1089 KGS Ala TV 21:04 [BALANCE],True,Other
+Wildberries,Other,0,"Оплата 121 KGS, Wildberries. Карта *2490. Остаток: 9879.08 KGS","Оплата 121 KGS, Wildberries. Карта [CARD]. [BALANCE]",True,Other
+Wildberries,Other,1,"Pokupka 662.81 KGS, Wildberries. Karta *0645. Ostatok: 8222.36 KGS","Pokupka 662.81 KGS, Wildberries. Karta [CARD]. [BALANCE]",True,Other
+Wildberries,Other,2,Списание 2421 KGS Wildberries. Доступно: 53200.79 KGS,Списание 2421 KGS Wildberries. [BALANCE],True,Other
+Wildberries,Other,3,Оплата по QR 98 KGS. Wildberries. 19.07.2026 10:23,Оплата по QR 98 KGS. Wildberries. 19.07.2026 10:23,True,Other
+Wildberries,Other,4,Purc̲hase : 1064.49 KGS Wildberries Card : 4169****7093 Available balance: 20317.32 KGS,Purchase : 1064.49 KGS Wildberries Card : [CARD] [BALANCE],True,Other
+Wildberries,Other,5,‎Оплата 336.77 KGS‎ Wildberries,Оплата 336.77 KGS Wildberries,True,Other
+Wildberries,Other,6,Payment 577.22 KGS to Wildberries from account 1180000646310475,Payment 577.22 KGS to Wildberries from account [CARD],True,Other
+Wildberries,Other,7,"Spisanie: 4044 KGS, Wildberries Bishkek #37. Dostupno: 43414.12 KGS","Spisanie: 4044 KGS, Wildberries Bishkek #37. [BALANCE]",True,Other
+Wildberries,Other,8,Карта 4169 **** **** 1329 Оплата 731 KGS Wildberries 23.02.2026 08:27,[CARD] **** [CARD] Оплата 731 KGS Wildberries 23.02.2026 08:27,True,Other
+Wildberries,Other,9,Debit 471 KGS at Wildberries. Avail. bal: 42405.81 KGS,Debit 471 KGS at Wildberries. [BALANCE],True,Other
+Wildberries,Other,10,"DemirBank: оплата 149 сом, Wildberries Bishkek, карта *2031, баланс 42201.80 сом","DemirBank: оплата 149 сом, Wildberries Bishkek, карта [CARD], [BALANCE]",True,Other
+Wildberries,Other,11,Oplata 650.46 KGS Wildberries Bishkek 17.01.2026. Balans: 44153.04 KGS,Oplata 650.46 KGS Wildberries Bishkek 17.01.2026. [BALANCE],True,Other
+Wildberries,Other,12,"Сатып алуу, оплата 354 сом, Wildberries. Баланс 818.74 сом","Сатып алуу, оплата 354 сом, Wildberries. [BALANCE]",True,Other
+Wildberries,Other,13,Bakai24. Покупка 824.72 KGS в Wildberries. Остаток 22289.56 KGS,Bakai24. Покупка 824.72 KGS в Wildberries. [BALANCE],True,Other
+Wildberries,Other,14,Purchase 228 KGS Wildberries. Ref 887010. Card *6606,Purchase 228 KGS Wildberries. Ref 887010. Card [CARD],True,Other
+Wildberries,Other,15,Оплата услуг 209.88 сом: Wildberries. Тел. +996 555 44 53 35,Оплата услуг 209.88 сом: Wildberries. Тел. [PHONE],True,Other
+Wildberries,Other,16,Оплата 323 KGS принята. Wildberries. Плательщик: Bermet S.,Оплата 323 KGS принята. Wildberries. Плательщик: [PERSON],True,Other
+Wildberries,Other,17,QR payment 432.31 KGS Wildberries Bishkek 17:27 Balance: 20380.97 KGS,QR payment 432.31 KGS Wildberries Bishkek 17:27 [BALANCE],True,Other
+Ozon,Other,0,"Оплата 1202 KGS, Ozon. Карта *1034. Остаток: 1160.82 KGS","Оплата 1202 KGS, Ozon. Карта [CARD]. [BALANCE]",True,Other
+Ozon,Other,1,"Pokupka 356.46 KGS, Ozon. Karta *5272. Ostatok: 46917.55 KGS","Pokupka 356.46 KGS, Ozon. Karta [CARD]. [BALANCE]",True,Other
+Ozon,Other,2,Списание 399.40 KGS Ozon. Доступно: 29507.33 KGS,Списание 399.40 KGS Ozon. [BALANCE],True,Other
+Ozon,Other,3,Оплата по QR 150 KGS. Ozon. 09.06.2026 15:20,Оплата по QR 150 KGS. Ozon. 09.06.2026 15:20,True,Other
+Ozon,Other,4,Purc̲hase : 775 KGS Ozon Bishkek Card : 4169****4627 Available balance: 14968.77 KGS,Purchase : 775 KGS Ozon Bishkek Card : [CARD] [BALANCE],True,Other
+Ozon,Other,5,‎Оплата 407 KGS‎ Ozon Bishkek,Оплата 407 KGS Ozon Bishkek,True,Other
+Ozon,Other,6,Payment 220.60 KGS to Ozon Bishkek from account 1180000496019605,Payment 220.60 KGS to Ozon Bishkek from account [CARD],True,Other
+Ozon,Other,7,"Spisanie: 137 KGS, Ozon. Dostupno: 19508.45 KGS","Spisanie: 137 KGS, Ozon. [BALANCE]",True,Other
+Ozon,Other,8,Карта 4169 **** **** 5850 Оплата 1198 KGS Ozon Bishkek #11 14.06.2026 20:04,[CARD] **** [CARD] Оплата 1198 KGS Ozon Bishkek #11 14.06.2026 20:04,True,Other
+Ozon,Other,9,Debit 534.62 KGS at Ozon. Avail. bal: 7003.42 KGS,Debit 534.62 KGS at Ozon. [BALANCE],True,Other
+Ozon,Other,10,"DemirBank: оплата 303 сом, Ozon, карта *8201, баланс 19235.60 сом","DemirBank: оплата 303 сом, Ozon, карта [CARD], [BALANCE]",True,Other
+Ozon,Other,11,Oplata 167.77 KGS Ozon 12.09.2026. Balans: 34936.83 KGS,Oplata 167.77 KGS Ozon 12.09.2026. [BALANCE],True,Other
+Ozon,Other,12,"Сатып алуу, оплата 588.51 сом, Ozon. Баланс 45274.87 сом","Сатып алуу, оплата 588.51 сом, Ozon. [BALANCE]",True,Other
+Ozon,Other,13,Bakai24. Покупка 1561.93 KGS в Ozon. Остаток 2595.44 KGS,Bakai24. Покупка 1561.93 KGS в Ozon. [BALANCE],True,Other
+Ozon,Other,14,Purchase 393 KGS Ozon. Ref 424955. Card *9287,Purchase 393 KGS Ozon. Ref 424955. Card [CARD],True,Other
+Ozon,Other,15,Оплата услуг 921.94 сом: Ozon. Тел. +996 555 19 88 23,Оплата услуг 921.94 сом: Ozon. Тел. [PHONE],True,Other
+Ozon,Other,16,Оплата 1278.56 KGS принята. Ozon. Плательщик: Өмүр Т.,Оплата 1278.56 KGS принята. Ozon. Плательщик: [PERSON],True,Other
+Ozon,Other,17,QR payment 178 KGS Ozon 18:50 Balance: 7307.47 KGS,QR payment 178 KGS Ozon 18:50 [BALANCE],True,Other
+AliExpress,Other,0,"Оплата 650.88 KGS, AliExpress Bishkek. Карта *9227. Остаток: 28835.53 KGS","Оплата 650.88 KGS, AliExpress Bishkek. Карта [CARD]. [BALANCE]",True,Other
+AliExpress,Other,1,"Pokupka 2943 KGS, AliExpress. Karta *4601. Ostatok: 42623.11 KGS","Pokupka 2943 KGS, AliExpress. Karta [CARD]. [BALANCE]",True,Other
+AliExpress,Other,2,Списание 99 KGS AliExpress #42. Доступно: 57133.57 KGS,Списание 99 KGS AliExpress #42. [BALANCE],True,Other
+AliExpress,Other,3,Оплата по QR 107.77 KGS. AliExpress. 11.12.2026 18:22,Оплата по QR 107.77 KGS. AliExpress. 11.12.2026 18:22,True,Other
+AliExpress,Other,4,Purc̲hase : 1063 KGS AliExpress #44 Card : 4169****5903 Available balance: 57687.05 KGS,Purchase : 1063 KGS AliExpress #44 Card : [CARD] [BALANCE],True,Other
+AliExpress,Other,5,‎Оплата 118 KGS‎ AliExpress,Оплата 118 KGS AliExpress,True,Other
+AliExpress,Other,6,Payment 148.14 KGS to AliExpress Bishkek from account 1180000894258921,Payment 148.14 KGS to AliExpress Bishkek from account [CARD],True,Other
+AliExpress,Other,7,"Spisanie: 558 KGS, AliExpress. Dostupno: 13222.38 KGS","Spisanie: 558 KGS, AliExpress. [BALANCE]",True,Other
+AliExpress,Other,8,Карта 4169 **** **** 2365 Оплата 1230.11 KGS AliExpress 23.05.2026 11:48,[CARD] **** [CARD] Оплата 1230.11 KGS AliExpress 23.05.2026 11:48,True,Other
+AliExpress,Other,9,Debit 664.26 KGS at AliExpress Bishkek #8. Avail. bal: 25372.86 KGS,Debit 664.26 KGS at AliExpress Bishkek #8. [BALANCE],True,Other
+AliExpress,Other,10,"DemirBank: оплата 2910 сом, AliExpress, карта *8050, баланс 58623.11 сом","DemirBank: оплата 2910 сом, AliExpress, карта [CARD], [BALANCE]",True,Other
+AliExpress,Other,11,Oplata 485.23 KGS AliExpress 03.08.2026. Balans: 45567.06 KGS,Oplata 485.23 KGS AliExpress 03.08.2026. [BALANCE],True,Other
+AliExpress,Other,12,"Сатып алуу, оплата 132 сом, AliExpress. Баланс 36861.66 сом","Сатып алуу, оплата 132 сом, AliExpress. [BALANCE]",True,Other
+AliExpress,Other,13,Bakai24. Покупка 817 KGS в AliExpress Bishkek. Остаток 15266.94 KGS,Bakai24. Покупка 817 KGS в AliExpress Bishkek. [BALANCE],True,Other
+AliExpress,Other,14,Purchase 474.99 KGS AliExpress #10. Ref 816212. Card *2893,Purchase 474.99 KGS AliExpress #10. Ref 816212. Card [CARD],True,Other
+AliExpress,Other,15,Оплата услуг 2385.88 сом: AliExpress #11. Тел. +996 777 79 23 63,Оплата услуг 2385.88 сом: AliExpress #11. Тел. [PHONE],True,Other
+AliExpress,Other,16,Оплата 688.38 KGS принята. AliExpress Bishkek. Плательщик: Айгуль К.,Оплата 688.38 KGS принята. AliExpress Bishkek. Плательщик: [PERSON],True,Other
+AliExpress,Other,17,QR payment 1674.53 KGS AliExpress 17:26 Balance: 58254.84 KGS,QR payment 1674.53 KGS AliExpress 17:26 [BALANCE],True,Other
+Lamoda,Other,0,"Оплата 814 KGS, Lamoda Bishkek. Карта *9594. Остаток: 31878.11 KGS","Оплата 814 KGS, Lamoda Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Lamoda,Other,1,"Pokupka 614 KGS, Lamoda #25. Karta *1161. Ostatok: 8852.13 KGS","Pokupka 614 KGS, Lamoda #25. Karta [CARD]. [BALANCE]",True,Other
+Lamoda,Other,2,Списание 1120.91 KGS Lamoda Bishkek. Доступно: 24442.85 KGS,Списание 1120.91 KGS Lamoda Bishkek. [BALANCE],True,Other
+Lamoda,Other,3,Оплата по QR 1695 KGS. Lamoda. 26.09.2026 22:26,Оплата по QR 1695 KGS. Lamoda. 26.09.2026 22:26,True,Other
+Lamoda,Other,4,Purc̲hase : 442.68 KGS Lamoda Bishkek Card : 4169****1390 Available balance: 42298.01 KGS,Purchase : 442.68 KGS Lamoda Bishkek Card : [CARD] [BALANCE],True,Other
+Lamoda,Other,5,‎Оплата 256.50 KGS‎ Lamoda,Оплата 256.50 KGS Lamoda,True,Other
+Lamoda,Other,6,Payment 611.10 KGS to Lamoda from account 1180000167575267,Payment 611.10 KGS to Lamoda from account [CARD],True,Other
+Lamoda,Other,7,"Spisanie: 576.20 KGS, Lamoda. Dostupno: 31108.54 KGS","Spisanie: 576.20 KGS, Lamoda. [BALANCE]",True,Other
+Lamoda,Other,8,Карта 4169 **** **** 7580 Оплата 308.67 KGS Lamoda Bishkek 06.02.2026 19:46,[CARD] **** [CARD] Оплата 308.67 KGS Lamoda Bishkek 06.02.2026 19:46,True,Other
+Lamoda,Other,9,Debit 489.69 KGS at Lamoda Bishkek. Avail. bal: 55955.79 KGS,Debit 489.69 KGS at Lamoda Bishkek. [BALANCE],True,Other
+Lamoda,Other,10,"DemirBank: оплата 940.51 сом, Lamoda #13, карта *9021, баланс 35056.66 сом","DemirBank: оплата 940.51 сом, Lamoda #13, карта [CARD], [BALANCE]",True,Other
+Lamoda,Other,11,Oplata 352.35 KGS Lamoda Bishkek 03.05.2026. Balans: 2557.97 KGS,Oplata 352.35 KGS Lamoda Bishkek 03.05.2026. [BALANCE],True,Other
+Lamoda,Other,12,"Сатып алуу, оплата 317.72 сом, Lamoda Bishkek. Баланс 34279.96 сом","Сатып алуу, оплата 317.72 сом, Lamoda Bishkek. [BALANCE]",True,Other
+Lamoda,Other,13,Bakai24. Покупка 332.53 KGS в Lamoda Bishkek. Остаток 5561.55 KGS,Bakai24. Покупка 332.53 KGS в Lamoda Bishkek. [BALANCE],True,Other
+Lamoda,Other,14,Purchase 258.14 KGS Lamoda. Ref 567838. Card *3912,Purchase 258.14 KGS Lamoda. Ref 567838. Card [CARD],True,Other
+Lamoda,Other,15,Оплата услуг 898 сом: Lamoda. Тел. +996 700 77 53 51,Оплата услуг 898 сом: Lamoda. Тел. [PHONE],True,Other
+Lamoda,Other,16,Оплата 1857.99 KGS принята. Lamoda. Плательщик: Өмүр Т.,Оплата 1857.99 KGS принята. Lamoda. Плательщик: [PERSON],True,Other
+Lamoda,Other,17,QR payment 1328 KGS Lamoda Bishkek 18:44 Balance: 41220.88 KGS,QR payment 1328 KGS Lamoda Bishkek 18:44 [BALANCE],True,Other
+Lalafo,Other,0,"Оплата 210.45 KGS, Lalafo #28. Карта *6006. Остаток: 54704.76 KGS","Оплата 210.45 KGS, Lalafo #28. Карта [CARD]. [BALANCE]",True,Other
+Lalafo,Other,1,"Pokupka 1579 KGS, Lalafo. Karta *1474. Ostatok: 42455.56 KGS","Pokupka 1579 KGS, Lalafo. Karta [CARD]. [BALANCE]",True,Other
+Lalafo,Other,2,Списание 269 KGS Lalafo Bishkek #28. Доступно: 52321.43 KGS,Списание 269 KGS Lalafo Bishkek #28. [BALANCE],True,Other
+Lalafo,Other,3,Оплата по QR 59.26 KGS. Lalafo. 04.05.2026 21:50,Оплата по QR 59.26 KGS. Lalafo. 04.05.2026 21:50,True,Other
+Lalafo,Other,4,Purc̲hase : 355.90 KGS Lalafo Bishkek Card : 4169****0339 Available balance: 30104.69 KGS,Purchase : 355.90 KGS Lalafo Bishkek Card : [CARD] [BALANCE],True,Other
+Lalafo,Other,5,‎Оплата 306.18 KGS‎ Lalafo,Оплата 306.18 KGS Lalafo,True,Other
+Lalafo,Other,6,Payment 426 KGS to Lalafo from account 1180000369970706,Payment 426 KGS to Lalafo from account [CARD],True,Other
+Lalafo,Other,7,"Spisanie: 628.68 KGS, Lalafo. Dostupno: 54259.50 KGS","Spisanie: 628.68 KGS, Lalafo. [BALANCE]",True,Other
+Lalafo,Other,8,Карта 4169 **** **** 2291 Оплата 409 KGS Lalafo 10.07.2026 11:09,[CARD] **** [CARD] Оплата 409 KGS Lalafo 10.07.2026 11:09,True,Other
+Lalafo,Other,9,Debit 292 KGS at Lalafo. Avail. bal: 56868.75 KGS,Debit 292 KGS at Lalafo. [BALANCE],True,Other
+Lalafo,Other,10,"DemirBank: оплата 512 сом, Lalafo, карта *7855, баланс 4158.56 сом","DemirBank: оплата 512 сом, Lalafo, карта [CARD], [BALANCE]",True,Other
+Lalafo,Other,11,Oplata 679.19 KGS Lalafo Bishkek 15.06.2026. Balans: 47930.82 KGS,Oplata 679.19 KGS Lalafo Bishkek 15.06.2026. [BALANCE],True,Other
+Lalafo,Other,12,"Сатып алуу, оплата 526 сом, Lalafo. Баланс 30406.27 сом","Сатып алуу, оплата 526 сом, Lalafo. [BALANCE]",True,Other
+Lalafo,Other,13,Bakai24. Покупка 632.17 KGS в Lalafo. Остаток 18244.33 KGS,Bakai24. Покупка 632.17 KGS в Lalafo. [BALANCE],True,Other
+Lalafo,Other,14,Purchase 870 KGS Lalafo. Ref 951118. Card *2713,Purchase 870 KGS Lalafo. Ref 951118. Card [CARD],True,Other
+Lalafo,Other,15,Оплата услуг 666.16 сом: Lalafo. Тел. +996 555 65 71 44,Оплата услуг 666.16 сом: Lalafo. Тел. [PHONE],True,Other
+Lalafo,Other,16,Оплата 91 KGS принята. Lalafo. Плательщик: NURLAN B.,Оплата 91 KGS принята. Lalafo. Плательщик: [PERSON],True,Other
+Lalafo,Other,17,QR payment 939.00 KGS Lalafo 22:42 Balance: 14625.40 KGS,QR payment 939.00 KGS Lalafo 22:42 [BALANCE],True,Other
+Аптека Неман,Other,0,"Оплата 228 KGS, Аптека Неман Bishkek. Карта *8058. Остаток: 55677.35 KGS","Оплата 228 KGS, Аптека Неман Bishkek. Карта [CARD]. [BALANCE]",True,Other
+Аптека Неман,Other,1,"Pokupka 1316.61 KGS, Аптека Неман. Karta *1348. Ostatok: 47792.04 KGS","Pokupka 1316.61 KGS, Аптека Неман. Karta [CARD]. [BALANCE]",True,Other
+Аптека Неман,Other,2,Списание 1603 KGS Аптека Неман #19. Доступно: 39996.89 KGS,Списание 1603 KGS Аптека Неман #19. [BALANCE],True,Other
+Аптека Неман,Other,3,Оплата по QR 277.98 KGS. Аптека Неман. 19.05.2026 17:53,Оплата по QR 277.98 KGS. Аптека Неман. 19.05.2026 17:53,True,Other
+Аптека Неман,Other,4,Purc̲hase : 1030.92 KGS Аптека Неман Card : 4169****9936 Available balance: 13505.14 KGS,Purchase : 1030.92 KGS Аптека Неман Card : [CARD] [BALANCE],True,Other
+Аптека Неман,Other,5,‎Оплата 1769.57 KGS‎ Аптека Неман,Оплата 1769.57 KGS Аптека Неман,True,Other
+Аптека Неман,Other,6,Payment 297.88 KGS to Аптека Неман Bishkek from account 1180000791823689,Payment 297.88 KGS to Аптека Неман Bishkek from account [CARD],True,Other
+Аптека Неман,Other,7,"Spisanie: 307.85 KGS, Аптека Неман Bishkek. Dostupno: 47045.11 KGS","Spisanie: 307.85 KGS, Аптека Неман Bishkek. [BALANCE]",True,Other
+Аптека Неман,Other,8,Карта 4169 **** **** 1527 Оплата 974.53 KGS Аптека Неман 11.03.2026 08:56,[CARD] **** [CARD] Оплата 974.53 KGS Аптека Неман 11.03.2026 08:56,True,Other
+Аптека Неман,Other,9,Debit 1534 KGS at Аптека Неман. Avail. bal: 20297.07 KGS,Debit 1534 KGS at Аптека Неман. [BALANCE],True,Other
+Аптека Неман,Other,10,"DemirBank: оплата 278 сом, Аптека Неман, карта *9674, баланс 36786.58 сом","DemirBank: оплата 278 сом, Аптека Неман, карта [CARD], [BALANCE]",True,Other
+Аптека Неман,Other,11,Oplata 171.79 KGS Аптека Неман 14.08.2026. Balans: 28523.60 KGS,Oplata 171.79 KGS Аптека Неман 14.08.2026. [BALANCE],True,Other
+Аптека Неман,Other,12,"Сатып алуу, оплата 914.65 сом, Аптека Неман Bishkek. Баланс 31891.49 сом","Сатып алуу, оплата 914.65 сом, Аптека Неман Bishkek. [BALANCE]",True,Other
+Аптека Неман,Other,13,Bakai24. Покупка 3439 KGS в Аптека Неман. Остаток 29848.47 KGS,Bakai24. Покупка 3439 KGS в Аптека Неман. [BALANCE],True,Other
+Аптека Неман,Other,14,Purchase 113.34 KGS Аптека Неман. Ref 866526. Card *4023,Purchase 113.34 KGS Аптека Неман. Ref 866526. Card [CARD],True,Other
+Аптека Неман,Other,15,Оплата услуг 323.99 сом: Аптека Неман Bishkek. Тел. +996 555 25 10 40,Оплата услуг 323.99 сом: Аптека Неман Bishkek. Тел. [PHONE],True,Other
+Аптека Неман,Other,16,Оплата 166.02 KGS принята. Аптека Неман. Плательщик: Айгуль К.,Оплата 166.02 KGS принята. Аптека Неман. Плательщик: [PERSON],True,Other
+Аптека Неман,Other,17,QR payment 2621 KGS Аптека Неман 13:10 Balance: 59528.17 KGS,QR payment 2621 KGS Аптека Неман 13:10 [BALANCE],True,Other
+Фармамир,Other,0,"Оплата 244.01 KGS, Фармамир. Карта *8395. Остаток: 46574.14 KGS","Оплата 244.01 KGS, Фармамир. Карта [CARD]. [BALANCE]",True,Other
+Фармамир,Other,1,"Pokupka 1739 KGS, Фармамир Bishkek. Karta *6345. Ostatok: 19400.62 KGS","Pokupka 1739 KGS, Фармамир Bishkek. Karta [CARD]. [BALANCE]",True,Other
+Фармамир,Other,2,Списание 730 KGS Фармамир. Доступно: 51734.21 KGS,Списание 730 KGS Фармамир. [BALANCE],True,Other
+Фармамир,Other,3,Оплата по QR 837 KGS. Фармамир. 21.06.2026 11:19,Оплата по QR 837 KGS. Фармамир. 21.06.2026 11:19,True,Other
+Фармамир,Other,4,Purc̲hase : 52 KGS Фармамир Card : 4169****8699 Available balance: 21890.74 KGS,Purchase : 52 KGS Фармамир Card : [CARD] [BALANCE],True,Other
+Фармамир,Other,5,‎Оплата 1437.18 KGS‎ Фармамир Bishkek #34,Оплата 1437.18 KGS Фармамир Bishkek #34,True,Other
+Фармамир,Other,6,Payment 2544 KGS to Фармамир Bishkek from account 1180000686332424,Payment 2544 KGS to Фармамир Bishkek from account [CARD],True,Other
+Фармамир,Other,7,"Spisanie: 182.31 KGS, Фармамир #59. Dostupno: 56944.13 KGS","Spisanie: 182.31 KGS, Фармамир #59. [BALANCE]",True,Other
+Фармамир,Other,8,Карта 4169 **** **** 2758 Оплата 779.66 KGS Фармамир Bishkek 19.12.2026 21:06,[CARD] **** [CARD] Оплата 779.66 KGS Фармамир Bishkek 19.12.2026 21:06,True,Other
+Фармамир,Other,9,Debit 713.34 KGS at Фармамир. Avail. bal: 52516.86 KGS,Debit 713.34 KGS at Фармамир. [BALANCE],True,Other
+Фармамир,Other,10,"DemirBank: оплата 1001.75 сом, Фармамир, карта *9679, баланс 24751.43 сом","DemirBank: оплата 1001.75 сом, Фармамир, карта [CARD], [BALANCE]",True,Other
+Фармамир,Other,11,Oplata 411.45 KGS Фармамир 27.11.2026. Balans: 34639.30 KGS,Oplata 411.45 KGS Фармамир 27.11.2026. [BALANCE],True,Other
+Фармамир,Other,12,"Сатып алуу, оплата 239 сом, Фармамир Bishkek #26. Баланс 268.78 сом","Сатып алуу, оплата 239 сом, Фармамир Bishkek #26. [BALANCE]",True,Other
+Фармамир,Other,13,Bakai24. Покупка 312 KGS в Фармамир Bishkek. Остаток 26660.37 KGS,Bakai24. Покупка 312 KGS в Фармамир Bishkek. [BALANCE],True,Other
+Фармамир,Other,14,Purchase 465 KGS Фармамир. Ref 401161. Card *0976,Purchase 465 KGS Фармамир. Ref 401161. Card [CARD],True,Other
+Фармамир,Other,15,Оплата услуг 760.39 сом: Фармамир. Тел. +996 700 59 44 30,Оплата услуг 760.39 сом: Фармамир. Тел. [PHONE],True,Other
+Фармамир,Other,16,Оплата 480 KGS принята. Фармамир Bishkek. Плательщик: NURLAN B.,Оплата 480 KGS принята. Фармамир Bishkek. Плательщик: [PERSON],True,Other
+Фармамир,Other,17,QR payment 421 KGS Фармамир 20:15 Balance: 14549.42 KGS,QR payment 421 KGS Фармамир 20:15 [BALANCE],True,Other
+Sulpak,Other,0,"Оплата 209 KGS, Sulpak. Карта *9305. Остаток: 20543.65 KGS","Оплата 209 KGS, Sulpak. Карта [CARD]. [BALANCE]",True,Other
+Sulpak,Other,1,"Pokupka 576.27 KGS, Sulpak. Karta *3215. Ostatok: 53426.40 KGS","Pokupka 576.27 KGS, Sulpak. Karta [CARD]. [BALANCE]",True,Other
+Sulpak,Other,2,Списание 684 KGS Sulpak. Доступно: 24703.04 KGS,Списание 684 KGS Sulpak. [BALANCE],True,Other
+Sulpak,Other,3,Оплата по QR 244.55 KGS. Sulpak. 14.02.2026 12:41,Оплата по QR 244.55 KGS. Sulpak. 14.02.2026 12:41,True,Other
+Sulpak,Other,4,Purc̲hase : 1301 KGS Sulpak Bishkek Card : 4169****3951 Available balance: 2745.82 KGS,Purchase : 1301 KGS Sulpak Bishkek Card : [CARD] [BALANCE],True,Other
+Sulpak,Other,5,‎Оплата 2702.39 KGS‎ Sulpak #33,Оплата 2702.39 KGS Sulpak #33,True,Other
+Sulpak,Other,6,Payment 943.74 KGS to Sulpak from account 1180000594839420,Payment 943.74 KGS to Sulpak from account [CARD],True,Other
+Sulpak,Other,7,"Spisanie: 851 KGS, Sulpak Bishkek. Dostupno: 50101.31 KGS","Spisanie: 851 KGS, Sulpak Bishkek. [BALANCE]",True,Other
+Sulpak,Other,8,Карта 4169 **** **** 2581 Оплата 1228.31 KGS Sulpak Bishkek 05.07.2026 09:27,[CARD] **** [CARD] Оплата 1228.31 KGS Sulpak Bishkek 05.07.2026 09:27,True,Other
+Sulpak,Other,9,Debit 600.24 KGS at Sulpak. Avail. bal: 32017.58 KGS,Debit 600.24 KGS at Sulpak. [BALANCE],True,Other
+Sulpak,Other,10,"DemirBank: оплата 391 сом, Sulpak Bishkek, карта *1491, баланс 52496.01 сом","DemirBank: оплата 391 сом, Sulpak Bishkek, карта [CARD], [BALANCE]",True,Other
+Sulpak,Other,11,Oplata 792.07 KGS Sulpak 08.03.2026. Balans: 10869.58 KGS,Oplata 792.07 KGS Sulpak 08.03.2026. [BALANCE],True,Other
+Sulpak,Other,12,"Сатып алуу, оплата 532.91 сом, Sulpak. Баланс 49703.80 сом","Сатып алуу, оплата 532.91 сом, Sulpak. [BALANCE]",True,Other
+Sulpak,Other,13,Bakai24. Покупка 648.78 KGS в Sulpak. Остаток 40912.20 KGS,Bakai24. Покупка 648.78 KGS в Sulpak. [BALANCE],True,Other
+Sulpak,Other,14,Purchase 3909 KGS Sulpak Bishkek. Ref 779002. Card *1353,Purchase 3909 KGS Sulpak Bishkek. Ref 779002. Card [CARD],True,Other
+Sulpak,Other,15,Оплата услуг 205 сом: Sulpak. Тел. +996 555 86 95 83,Оплата услуг 205 сом: Sulpak. Тел. [PHONE],True,Other
+Sulpak,Other,16,Оплата 60 KGS принята. Sulpak. Плательщик: NURLAN B.,Оплата 60 KGS принята. Sulpak. Плательщик: [PERSON],True,Other
+Sulpak,Other,17,QR payment 342.89 KGS Sulpak Bishkek 14:36 Balance: 16577.25 KGS,QR payment 342.89 KGS Sulpak Bishkek 14:36 [BALANCE],True,Other
+Технодом,Other,0,"Оплата 179.58 KGS, Технодом. Карта *9450. Остаток: 22582.00 KGS","Оплата 179.58 KGS, Технодом. Карта [CARD]. [BALANCE]",True,Other
+Технодом,Other,1,"Pokupka 448 KGS, Технодом. Karta *8615. Ostatok: 11167.51 KGS","Pokupka 448 KGS, Технодом. Karta [CARD]. [BALANCE]",True,Other
+Технодом,Other,2,Списание 124 KGS Технодом. Доступно: 32893.91 KGS,Списание 124 KGS Технодом. [BALANCE],True,Other
+Технодом,Other,3,Оплата по QR 1093.40 KGS. Технодом Bishkek. 21.11.2026 18:46,Оплата по QR 1093.40 KGS. Технодом Bishkek. 21.11.2026 18:46,True,Other
+Технодом,Other,4,Purc̲hase : 1029.94 KGS Технодом #47 Card : 4169****5072 Available balance: 57650.34 KGS,Purchase : 1029.94 KGS Технодом #47 Card : [CARD] [BALANCE],True,Other
+Технодом,Other,5,‎Оплата 150.77 KGS‎ Технодом,Оплата 150.77 KGS Технодом,True,Other
+Технодом,Other,6,Payment 230 KGS to Технодом from account 1180000495536203,Payment 230 KGS to Технодом from account [CARD],True,Other
+Технодом,Other,7,"Spisanie: 737 KGS, Технодом. Dostupno: 40453.30 KGS","Spisanie: 737 KGS, Технодом. [BALANCE]",True,Other
+Технодом,Other,8,Карта 4169 **** **** 2001 Оплата 182 KGS Технодом 08.03.2026 20:06,[CARD] **** [CARD] Оплата 182 KGS Технодом 08.03.2026 20:06,True,Other
+Технодом,Other,9,Debit 586.46 KGS at Технодом. Avail. bal: 5575.98 KGS,Debit 586.46 KGS at Технодом. [BALANCE],True,Other
+Технодом,Other,10,"DemirBank: оплата 699 сом, Технодом, карта *5364, баланс 59486.18 сом","DemirBank: оплата 699 сом, Технодом, карта [CARD], [BALANCE]",True,Other
+Технодом,Other,11,Oplata 799.89 KGS Технодом Bishkek #52 01.04.2026. Balans: 31479.80 KGS,Oplata 799.89 KGS Технодом Bishkek #52 01.04.2026. [BALANCE],True,Other
+Технодом,Other,12,"Сатып алуу, оплата 624.97 сом, Технодом Bishkek. Баланс 8122.19 сом","Сатып алуу, оплата 624.97 сом, Технодом Bishkek. [BALANCE]",True,Other
+Технодом,Other,13,Bakai24. Покупка 203.91 KGS в Технодом Bishkek. Остаток 35234.77 KGS,Bakai24. Покупка 203.91 KGS в Технодом Bishkek. [BALANCE],True,Other
+Технодом,Other,14,Purchase 291.64 KGS Технодом Bishkek. Ref 236369. Card *4180,Purchase 291.64 KGS Технодом Bishkek. Ref 236369. Card [CARD],True,Other
+Технодом,Other,15,Оплата услуг 300.58 сом: Технодом. Тел. +996 777 26 64 12,Оплата услуг 300.58 сом: Технодом. Тел. [PHONE],True,Other
+Технодом,Other,16,Оплата 346 KGS принята. Технодом. Плательщик: ИВАНОВ И.,Оплата 346 KGS принята. Технодом. Плательщик: [PERSON],True,Other
+Технодом,Other,17,QR payment 502 KGS Технодом 20:35 Balance: 37620.06 KGS,QR payment 502 KGS Технодом 20:35 [BALANCE],True,Other
+LC Waikiki,Other,0,"Оплата 250 KGS, LC Waikiki #16. Карта *7330. Остаток: 46836.57 KGS","Оплата 250 KGS, LC Waikiki #16. Карта [CARD]. [BALANCE]",True,Other
+LC Waikiki,Other,1,"Pokupka 602.96 KGS, LC Waikiki Bishkek. Karta *6071. Ostatok: 27146.88 KGS","Pokupka 602.96 KGS, LC Waikiki Bishkek. Karta [CARD]. [BALANCE]",True,Other
+LC Waikiki,Other,2,Списание 60 KGS LC Waikiki Bishkek. Доступно: 46021.05 KGS,Списание 60 KGS LC Waikiki Bishkek. [BALANCE],True,Other
+LC Waikiki,Other,3,Оплата по QR 1933 KGS. LC Waikiki. 26.06.2026 17:24,Оплата по QR 1933 KGS. LC Waikiki. 26.06.2026 17:24,True,Other
+LC Waikiki,Other,4,Purc̲hase : 1977 KGS LC Waikiki Bishkek Card : 4169****3185 Available balance: 57201.98 KGS,Purchase : 1977 KGS LC Waikiki Bishkek Card : [CARD] [BALANCE],True,Other
+LC Waikiki,Other,5,‎Оплата 112.10 KGS‎ LC Waikiki,Оплата 112.10 KGS LC Waikiki,True,Other
+LC Waikiki,Other,6,Payment 631.27 KGS to LC Waikiki Bishkek from account 1180000405695824,Payment 631.27 KGS to LC Waikiki Bishkek from account [CARD],True,Other
+LC Waikiki,Other,7,"Spisanie: 590.41 KGS, LC Waikiki. Dostupno: 24433.23 KGS","Spisanie: 590.41 KGS, LC Waikiki. [BALANCE]",True,Other
+LC Waikiki,Other,8,Карта 4169 **** **** 9204 Оплата 6833.17 KGS LC Waikiki 14.02.2026 18:53,[CARD] **** [CARD] Оплата 6833.17 KGS LC Waikiki 14.02.2026 18:53,True,Other
+LC Waikiki,Other,9,Debit 306.72 KGS at LC Waikiki. Avail. bal: 9022.23 KGS,Debit 306.72 KGS at LC Waikiki. [BALANCE],True,Other
+LC Waikiki,Other,10,"DemirBank: оплата 520 сом, LC Waikiki Bishkek, карта *6378, баланс 3850.04 сом","DemirBank: оплата 520 сом, LC Waikiki Bishkek, карта [CARD], [BALANCE]",True,Other
+LC Waikiki,Other,11,Oplata 550.43 KGS LC Waikiki 03.12.2026. Balans: 37828.74 KGS,Oplata 550.43 KGS LC Waikiki 03.12.2026. [BALANCE],True,Other
+LC Waikiki,Other,12,"Сатып алуу, оплата 605.73 сом, LC Waikiki. Баланс 16280.28 сом","Сатып алуу, оплата 605.73 сом, LC Waikiki. [BALANCE]",True,Other
+LC Waikiki,Other,13,Bakai24. Покупка 949.11 KGS в LC Waikiki. Остаток 47940.15 KGS,Bakai24. Покупка 949.11 KGS в LC Waikiki. [BALANCE],True,Other
+LC Waikiki,Other,14,Purchase 269 KGS LC Waikiki #50. Ref 193519. Card *8741,Purchase 269 KGS LC Waikiki #50. Ref 193519. Card [CARD],True,Other
+LC Waikiki,Other,15,Оплата услуг 130.73 сом: LC Waikiki. Тел. +996 555 58 24 38,Оплата услуг 130.73 сом: LC Waikiki. Тел. [PHONE],True,Other
+LC Waikiki,Other,16,Оплата 666.38 KGS принята. LC Waikiki Bishkek. Плательщик: ИВАНОВ И.,Оплата 666.38 KGS принята. LC Waikiki Bishkek. Плательщик: [PERSON],True,Other
+LC Waikiki,Other,17,QR payment 146.28 KGS LC Waikiki 14:17 Balance: 17711.59 KGS,QR payment 146.28 KGS LC Waikiki 14:17 [BALANCE],True,Other
+DeFacto,Other,0,"Оплата 1023 KGS, DeFacto. Карта *8186. Остаток: 40069.85 KGS","Оплата 1023 KGS, DeFacto. Карта [CARD]. [BALANCE]",True,Other
+DeFacto,Other,1,"Pokupka 368.92 KGS, DeFacto #13. Karta *8049. Ostatok: 47085.23 KGS","Pokupka 368.92 KGS, DeFacto #13. Karta [CARD]. [BALANCE]",True,Other
+DeFacto,Other,2,Списание 369.17 KGS DeFacto Bishkek. Доступно: 57590.07 KGS,Списание 369.17 KGS DeFacto Bishkek. [BALANCE],True,Other
+DeFacto,Other,3,Оплата по QR 827 KGS. DeFacto #31. 17.03.2026 21:50,Оплата по QR 827 KGS. DeFacto #31. 17.03.2026 21:50,True,Other
+DeFacto,Other,4,Purc̲hase : 256 KGS DeFacto Card : 4169****1412 Available balance: 59529.83 KGS,Purchase : 256 KGS DeFacto Card : [CARD] [BALANCE],True,Other
+DeFacto,Other,5,‎Оплата 579.46 KGS‎ DeFacto,Оплата 579.46 KGS DeFacto,True,Other
+DeFacto,Other,6,Payment 342 KGS to DeFacto from account 1180000750255511,Payment 342 KGS to DeFacto from account [CARD],True,Other
+DeFacto,Other,7,"Spisanie: 418.39 KGS, DeFacto Bishkek #23. Dostupno: 41747.29 KGS","Spisanie: 418.39 KGS, DeFacto Bishkek #23. [BALANCE]",True,Other
+DeFacto,Other,8,Карта 4169 **** **** 4503 Оплата 632 KGS DeFacto Bishkek 03.10.2026 09:46,[CARD] **** [CARD] Оплата 632 KGS DeFacto Bishkek 03.10.2026 09:46,True,Other
+DeFacto,Other,9,Debit 604.48 KGS at DeFacto #40. Avail. bal: 50239.00 KGS,Debit 604.48 KGS at DeFacto #40. [BALANCE],True,Other
+DeFacto,Other,10,"DemirBank: оплата 135.30 сом, DeFacto #42, карта *0849, баланс 41760.55 сом","DemirBank: оплата 135.30 сом, DeFacto #42, карта [CARD], [BALANCE]",True,Other
+DeFacto,Other,11,Oplata 221 KGS DeFacto #44 09.05.2026. Balans: 51163.65 KGS,Oplata 221 KGS DeFacto #44 09.05.2026. [BALANCE],True,Other
+DeFacto,Other,12,"Сатып алуу, оплата 205 сом, DeFacto. Баланс 41043.18 сом","Сатып алуу, оплата 205 сом, DeFacto. [BALANCE]",True,Other
+DeFacto,Other,13,Bakai24. Покупка 278.91 KGS в DeFacto. Остаток 10756.12 KGS,Bakai24. Покупка 278.91 KGS в DeFacto. [BALANCE],True,Other
+DeFacto,Other,14,Purchase 381 KGS DeFacto. Ref 777192. Card *8265,Purchase 381 KGS DeFacto. Ref 777192. Card [CARD],True,Other
+DeFacto,Other,15,Оплата услуг 2810.63 сом: DeFacto. Тел. +996 777 83 19 24,Оплата услуг 2810.63 сом: DeFacto. Тел. [PHONE],True,Other
+DeFacto,Other,16,Оплата 353 KGS принята. DeFacto. Плательщик: Айгуль К.,Оплата 353 KGS принята. DeFacto. Плательщик: [PERSON],True,Other
+DeFacto,Other,17,QR payment 81 KGS DeFacto Bishkek 11:51 Balance: 43697.72 KGS,QR payment 81 KGS DeFacto Bishkek 11:51 [BALANCE],True,Other
+Cosmopark Cinema,Other,0,"Оплата 632 KGS, Cosmopark Cinema #56. Карта *1427. Остаток: 2208.01 KGS","Оплата 632 KGS, Cosmopark Cinema #56. Карта [CARD]. [BALANCE]",True,Other
+Cosmopark Cinema,Other,1,"Pokupka 4165.89 KGS, Cosmopark Cinema. Karta *5914. Ostatok: 7873.58 KGS","Pokupka 4165.89 KGS, Cosmopark Cinema. Karta [CARD]. [BALANCE]",True,Other
+Cosmopark Cinema,Other,2,Списание 437.99 KGS Cosmopark Cinema. Доступно: 30435.72 KGS,Списание 437.99 KGS Cosmopark Cinema. [BALANCE],True,Other
+Cosmopark Cinema,Other,3,Оплата по QR 871.29 KGS. Cosmopark Cinema. 12.06.2026 20:45,Оплата по QR 871.29 KGS. Cosmopark Cinema. 12.06.2026 20:45,True,Other
+Cosmopark Cinema,Other,4,Purc̲hase : 1145.34 KGS Cosmopark Cinema Card : 4169****2230 Available balance: 55961.21 KGS,Purchase : 1145.34 KGS Cosmopark Cinema Card : [CARD] [BALANCE],True,Other
+Cosmopark Cinema,Other,5,‎Оплата 381.54 KGS‎ Cosmopark Cinema #16,Оплата 381.54 KGS Cosmopark Cinema #16,True,Other
+Cosmopark Cinema,Other,6,Payment 479 KGS to Cosmopark Cinema from account 1180000790572323,Payment 479 KGS to Cosmopark Cinema from account [CARD],True,Other
+Cosmopark Cinema,Other,7,"Spisanie: 1223 KGS, Cosmopark Cinema. Dostupno: 31597.08 KGS","Spisanie: 1223 KGS, Cosmopark Cinema. [BALANCE]",True,Other
+Cosmopark Cinema,Other,8,Карта 4169 **** **** 0966 Оплата 899 KGS Cosmopark Cinema Bishkek #54 01.02.2026 16:15,[CARD] **** [CARD] Оплата 899 KGS Cosmopark Cinema Bishkek #54 01.02.2026 16:15,True,Other
+Cosmopark Cinema,Other,9,Debit 984 KGS at Cosmopark Cinema. Avail. bal: 10698.78 KGS,Debit 984 KGS at Cosmopark Cinema. [BALANCE],True,Other
+Cosmopark Cinema,Other,10,"DemirBank: оплата 244 сом, Cosmopark Cinema, карта *7431, баланс 23006.53 сом","DemirBank: оплата 244 сом, Cosmopark Cinema, карта [CARD], [BALANCE]",True,Other
+Cosmopark Cinema,Other,11,Oplata 452.93 KGS Cosmopark Cinema 21.10.2026. Balans: 55555.12 KGS,Oplata 452.93 KGS Cosmopark Cinema 21.10.2026. [BALANCE],True,Other
+Cosmopark Cinema,Other,12,"Сатып алуу, оплата 418.20 сом, Cosmopark Cinema. Баланс 47984.24 сом","Сатып алуу, оплата 418.20 сом, Cosmopark Cinema. [BALANCE]",True,Other
+Cosmopark Cinema,Other,13,Bakai24. Покупка 1626.71 KGS в Cosmopark Cinema. Остаток 16080.02 KGS,Bakai24. Покупка 1626.71 KGS в Cosmopark Cinema. [BALANCE],True,Other
+Cosmopark Cinema,Other,14,Purchase 571.60 KGS Cosmopark Cinema Bishkek. Ref 732928. Card *8161,Purchase 571.60 KGS Cosmopark Cinema Bishkek. Ref 732928. Card [CARD],True,Other
+Cosmopark Cinema,Other,15,Оплата услуг 226 сом: Cosmopark Cinema Bishkek #4. Тел. +996 700 27 84 81,Оплата услуг 226 сом: Cosmopark Cinema Bishkek #4. Тел. [PHONE],True,Other
+Cosmopark Cinema,Other,16,Оплата 203 KGS принята. Cosmopark Cinema Bishkek #52. Плательщик: Өмүр Т.,Оплата 203 KGS принята. Cosmopark Cinema Bishkek #52. Плательщик: [PERSON],True,Other
+Cosmopark Cinema,Other,17,QR payment 580.30 KGS Cosmopark Cinema 11:40 Balance: 40074.14 KGS,QR payment 580.30 KGS Cosmopark Cinema 11:40 [BALANCE],True,Other
+Раритет,Other,0,"Оплата 409 KGS, Раритет. Карта *9401. Остаток: 19311.97 KGS","Оплата 409 KGS, Раритет. Карта [CARD]. [BALANCE]",True,Other
+Раритет,Other,1,"Pokupka 1549.21 KGS, Раритет. Karta *3257. Ostatok: 28730.33 KGS","Pokupka 1549.21 KGS, Раритет. Karta [CARD]. [BALANCE]",True,Other
+Раритет,Other,2,Списание 492.49 KGS Раритет Bishkek. Доступно: 3000.15 KGS,Списание 492.49 KGS Раритет Bishkek. [BALANCE],True,Other
+Раритет,Other,3,Оплата по QR 747.75 KGS. Раритет. 06.01.2026 09:39,Оплата по QR 747.75 KGS. Раритет. 06.01.2026 09:39,True,Other
+Раритет,Other,4,Purc̲hase : 1133 KGS Раритет Card : 4169****3507 Available balance: 2317.68 KGS,Purchase : 1133 KGS Раритет Card : [CARD] [BALANCE],True,Other
+Раритет,Other,5,‎Оплата 259.84 KGS‎ Раритет,Оплата 259.84 KGS Раритет,True,Other
+Раритет,Other,6,Payment 362 KGS to Раритет from account 1180000493770320,Payment 362 KGS to Раритет from account [CARD],True,Other
+Раритет,Other,7,"Spisanie: 932.96 KGS, Раритет. Dostupno: 29843.83 KGS","Spisanie: 932.96 KGS, Раритет. [BALANCE]",True,Other
+Раритет,Other,8,Карта 4169 **** **** 3781 Оплата 408.46 KGS Раритет 09.01.2026 10:38,[CARD] **** [CARD] Оплата 408.46 KGS Раритет 09.01.2026 10:38,True,Other
+Раритет,Other,9,Debit 221 KGS at Раритет Bishkek. Avail. bal: 20609.18 KGS,Debit 221 KGS at Раритет Bishkek. [BALANCE],True,Other
+Раритет,Other,10,"DemirBank: оплата 109 сом, Раритет #4, карта *6644, баланс 57399.69 сом","DemirBank: оплата 109 сом, Раритет #4, карта [CARD], [BALANCE]",True,Other
+Раритет,Other,11,Oplata 355 KGS Раритет 27.02.2026. Balans: 15151.75 KGS,Oplata 355 KGS Раритет 27.02.2026. [BALANCE],True,Other
+Раритет,Other,12,"Сатып алуу, оплата 1267.40 сом, Раритет. Баланс 48385.20 сом","Сатып алуу, оплата 1267.40 сом, Раритет. [BALANCE]",True,Other
+Раритет,Other,13,Bakai24. Покупка 567 KGS в Раритет #1. Остаток 6533.39 KGS,Bakai24. Покупка 567 KGS в Раритет #1. [BALANCE],True,Other
+Раритет,Other,14,Purchase 806 KGS Раритет. Ref 939937. Card *4714,Purchase 806 KGS Раритет. Ref 939937. Card [CARD],True,Other
+Раритет,Other,15,Оплата услуг 94 сом: Раритет Bishkek. Тел. +996 555 81 10 52,Оплата услуг 94 сом: Раритет Bishkek. Тел. [PHONE],True,Other
+Раритет,Other,16,Оплата 1462.88 KGS принята. Раритет. Плательщик: Асан А.,Оплата 1462.88 KGS принята. Раритет. Плательщик: [PERSON],True,Other
+Раритет,Other,17,QR payment 885.94 KGS Раритет 12:21 Balance: 24238.76 KGS,QR payment 885.94 KGS Раритет 12:21 [BALANCE],True,Other
+Steam,Other,0,"Оплата 226.84 KGS, Steam. Карта *4303. Остаток: 35175.32 KGS","Оплата 226.84 KGS, Steam. Карта [CARD]. [BALANCE]",True,Other
+Steam,Other,1,"Pokupka 695 KGS, Steam Bishkek. Karta *4876. Ostatok: 38830.39 KGS","Pokupka 695 KGS, Steam Bishkek. Karta [CARD]. [BALANCE]",True,Other
+Steam,Other,2,Списание 768 KGS Steam. Доступно: 36218.92 KGS,Списание 768 KGS Steam. [BALANCE],True,Other
+Steam,Other,3,Оплата по QR 50 KGS. Steam. 24.12.2026 16:42,Оплата по QR 50 KGS. Steam. 24.12.2026 16:42,True,Other
+Steam,Other,4,Purc̲hase : 970 KGS Steam #46 Card : 4169****2286 Available balance: 1675.79 KGS,Purchase : 970 KGS Steam #46 Card : [CARD] [BALANCE],True,Other
+Steam,Other,5,‎Оплата 960 KGS‎ Steam,Оплата 960 KGS Steam,True,Other
+Steam,Other,6,Payment 448.98 KGS to Steam from account 1180000730981589,Payment 448.98 KGS to Steam from account [CARD],True,Other
+Steam,Other,7,"Spisanie: 347 KGS, Steam. Dostupno: 56813.51 KGS","Spisanie: 347 KGS, Steam. [BALANCE]",True,Other
+Steam,Other,8,Карта 4169 **** **** 7754 Оплата 333.76 KGS Steam #2 27.03.2026 21:12,[CARD] **** [CARD] Оплата 333.76 KGS Steam #2 27.03.2026 21:12,True,Other
+Steam,Other,9,Debit 1940.11 KGS at Steam. Avail. bal: 16297.93 KGS,Debit 1940.11 KGS at Steam. [BALANCE],True,Other
+Steam,Other,10,"DemirBank: оплата 656 сом, Steam, карта *3757, баланс 42831.58 сом","DemirBank: оплата 656 сом, Steam, карта [CARD], [BALANCE]",True,Other
+Steam,Other,11,Oplata 960.29 KGS Steam 25.08.2026. Balans: 21307.15 KGS,Oplata 960.29 KGS Steam 25.08.2026. [BALANCE],True,Other
+Steam,Other,12,"Сатып алуу, оплата 208.82 сом, Steam. Баланс 43249.26 сом","Сатып алуу, оплата 208.82 сом, Steam. [BALANCE]",True,Other
+Steam,Other,13,Bakai24. Покупка 400 KGS в Steam Bishkek. Остаток 45626.95 KGS,Bakai24. Покупка 400 KGS в Steam Bishkek. [BALANCE],True,Other
+Steam,Other,14,Purchase 730.22 KGS Steam Bishkek. Ref 652819. Card *7141,Purchase 730.22 KGS Steam Bishkek. Ref 652819. Card [CARD],True,Other
+Steam,Other,15,Оплата услуг 157 сом: Steam Bishkek. Тел. +996 555 70 62 10,Оплата услуг 157 сом: Steam Bishkek. Тел. [PHONE],True,Other
+Steam,Other,16,Оплата 1277 KGS принята. Steam Bishkek. Плательщик: ИВАНОВ И.,Оплата 1277 KGS принята. Steam Bishkek. Плательщик: [PERSON],True,Other
+Steam,Other,17,QR payment 3065 KGS Steam Bishkek #21 14:54 Balance: 1792.47 KGS,QR payment 3065 KGS Steam Bishkek #21 14:54 [BALANCE],True,Other
+World Class Fitness,Other,0,"Оплата 632.32 KGS, World Class Fitness. Карта *8864. Остаток: 57389.92 KGS","Оплата 632.32 KGS, World Class Fitness. Карта [CARD]. [BALANCE]",True,Other
+World Class Fitness,Other,1,"Pokupka 263.22 KGS, World Class Fitness. Karta *6463. Ostatok: 37632.75 KGS","Pokupka 263.22 KGS, World Class Fitness. Karta [CARD]. [BALANCE]",True,Other
+World Class Fitness,Other,2,Списание 274 KGS World Class Fitness. Доступно: 19706.86 KGS,Списание 274 KGS World Class Fitness. [BALANCE],True,Other
+World Class Fitness,Other,3,Оплата по QR 461 KGS. World Class Fitness. 18.09.2026 20:25,Оплата по QR 461 KGS. World Class Fitness. 18.09.2026 20:25,True,Other
+World Class Fitness,Other,4,Purc̲hase : 253.56 KGS World Class Fitness Bishkek Card : 4169****0125 Available balance: 3044.19 KGS,Purchase : 253.56 KGS World Class Fitness Bishkek Card : [CARD] [BALANCE],True,Other
+World Class Fitness,Other,5,‎Оплата 364 KGS‎ World Class Fitness Bishkek,Оплата 364 KGS World Class Fitness Bishkek,True,Other
+World Class Fitness,Other,6,Payment 480 KGS to World Class Fitness from account 1180000337009909,Payment 480 KGS to World Class Fitness from account [CARD],True,Other
+World Class Fitness,Other,7,"Spisanie: 263.18 KGS, World Class Fitness Bishkek. Dostupno: 51271.86 KGS","Spisanie: 263.18 KGS, World Class Fitness Bishkek. [BALANCE]",True,Other
+World Class Fitness,Other,8,Карта 4169 **** **** 2865 Оплата 680.11 KGS World Class Fitness 06.08.2026 14:56,[CARD] **** [CARD] Оплата 680.11 KGS World Class Fitness 06.08.2026 14:56,True,Other
+World Class Fitness,Other,9,Debit 407.80 KGS at World Class Fitness. Avail. bal: 5628.78 KGS,Debit 407.80 KGS at World Class Fitness. [BALANCE],True,Other
+World Class Fitness,Other,10,"DemirBank: оплата 119 сом, World Class Fitness, карта *6489, баланс 28923.90 сом","DemirBank: оплата 119 сом, World Class Fitness, карта [CARD], [BALANCE]",True,Other
+World Class Fitness,Other,11,Oplata 67 KGS World Class Fitness 14.02.2026. Balans: 38351.78 KGS,Oplata 67 KGS World Class Fitness 14.02.2026. [BALANCE],True,Other
+World Class Fitness,Other,12,"Сатып алуу, оплата 322 сом, World Class Fitness. Баланс 51997.26 сом","Сатып алуу, оплата 322 сом, World Class Fitness. [BALANCE]",True,Other
+World Class Fitness,Other,13,Bakai24. Покупка 704 KGS в World Class Fitness Bishkek #43. Остаток 21785.55 KGS,Bakai24. Покупка 704 KGS в World Class Fitness Bishkek #43. [BALANCE],True,Other
+World Class Fitness,Other,14,Purchase 250 KGS World Class Fitness. Ref 399332. Card *1825,Purchase 250 KGS World Class Fitness. Ref 399332. Card [CARD],True,Other
+World Class Fitness,Other,15,Оплата услуг 228.28 сом: World Class Fitness. Тел. +996 700 31 13 34,Оплата услуг 228.28 сом: World Class Fitness. Тел. [PHONE],True,Other
+World Class Fitness,Other,16,Оплата 687.59 KGS принята. World Class Fitness. Плательщик: Айгуль К.,Оплата 687.59 KGS принята. World Class Fitness. Плательщик: [PERSON],True,Other
+World Class Fitness,Other,17,QR payment 987 KGS World Class Fitness 08:54 Balance: 50881.45 KGS,QR payment 987 KGS World Class Fitness 08:54 [BALANCE],True,Other
+Клиника Бимед,Other,0,"Оплата 500.89 KGS, Клиника Бимед. Карта *6962. Остаток: 20785.89 KGS","Оплата 500.89 KGS, Клиника Бимед. Карта [CARD]. [BALANCE]",True,Other
+Клиника Бимед,Other,1,"Pokupka 393 KGS, Клиника Бимед Bishkek. Karta *3562. Ostatok: 27075.15 KGS","Pokupka 393 KGS, Клиника Бимед Bishkek. Karta [CARD]. [BALANCE]",True,Other
+Клиника Бимед,Other,2,Списание 2117.41 KGS Клиника Бимед #30. Доступно: 44146.93 KGS,Списание 2117.41 KGS Клиника Бимед #30. [BALANCE],True,Other
+Клиника Бимед,Other,3,Оплата по QR 249.65 KGS. Клиника Бимед Bishkek. 27.08.2026 18:08,Оплата по QR 249.65 KGS. Клиника Бимед Bishkek. 27.08.2026 18:08,True,Other
+Клиника Бимед,Other,4,Purc̲hase : 293 KGS Клиника Бимед Card : 4169****9121 Available balance: 38956.98 KGS,Purchase : 293 KGS Клиника Бимед Card : [CARD] [BALANCE],True,Other
+Клиника Бимед,Other,5,‎Оплата 199 KGS‎ Клиника Бимед,Оплата 199 KGS Клиника Бимед,True,Other
+Клиника Бимед,Other,6,Payment 797.85 KGS to Клиника Бимед Bishkek from account 1180000740880521,Payment 797.85 KGS to Клиника Бимед Bishkek from account [CARD],True,Other
+Клиника Бимед,Other,7,"Spisanie: 226.27 KGS, Клиника Бимед Bishkek #19. Dostupno: 55044.42 KGS","Spisanie: 226.27 KGS, Клиника Бимед Bishkek #19. [BALANCE]",True,Other
+Клиника Бимед,Other,8,Карта 4169 **** **** 9016 Оплата 101 KGS Клиника Бимед 07.06.2026 12:26,[CARD] **** [CARD] Оплата 101 KGS Клиника Бимед 07.06.2026 12:26,True,Other
+Клиника Бимед,Other,9,Debit 378 KGS at Клиника Бимед. Avail. bal: 22266.49 KGS,Debit 378 KGS at Клиника Бимед. [BALANCE],True,Other
+Клиника Бимед,Other,10,"DemirBank: оплата 1345.41 сом, Клиника Бимед Bishkek, карта *1209, баланс 881.21 сом","DemirBank: оплата 1345.41 сом, Клиника Бимед Bishkek, карта [CARD], [BALANCE]",True,Other
+Клиника Бимед,Other,11,Oplata 100 KGS Клиника Бимед 20.08.2026. Balans: 16204.99 KGS,Oplata 100 KGS Клиника Бимед 20.08.2026. [BALANCE],True,Other
+Клиника Бимед,Other,12,"Сатып алуу, оплата 150 сом, Клиника Бимед. Баланс 9642.41 сом","Сатып алуу, оплата 150 сом, Клиника Бимед. [BALANCE]",True,Other
+Клиника Бимед,Other,13,Bakai24. Покупка 798 KGS в Клиника Бимед. Остаток 1935.03 KGS,Bakai24. Покупка 798 KGS в Клиника Бимед. [BALANCE],True,Other
+Клиника Бимед,Other,14,Purchase 346 KGS Клиника Бимед. Ref 295844. Card *7447,Purchase 346 KGS Клиника Бимед. Ref 295844. Card [CARD],True,Other
+Клиника Бимед,Other,15,Оплата услуг 979 сом: Клиника Бимед. Тел. +996 555 72 47 59,Оплата услуг 979 сом: Клиника Бимед. Тел. [PHONE],True,Other
+Клиника Бимед,Other,16,Оплата 2482 KGS принята. Клиника Бимед Bishkek #35. Плательщик: Өмүр Т.,Оплата 2482 KGS принята. Клиника Бимед Bishkek #35. Плательщик: [PERSON],True,Other
+Клиника Бимед,Other,17,QR payment 326 KGS Клиника Бимед 22:08 Balance: 43288.26 KGS,QR payment 326 KGS Клиника Бимед 22:08 [BALANCE],True,Other

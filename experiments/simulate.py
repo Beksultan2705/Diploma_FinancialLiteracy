@@ -60,7 +60,7 @@ def one(job):
 
 
 def main():
-    appcode.OUT.mkdir(exist_ok=True)
+    appcode.OUT.mkdir(parents=True, exist_ok=True)
     appcode.java("lru", appcode.OUT / "lru.json")
     with ThreadPoolExecutor(7) as ex:
         done = list(ex.map(one, [(s, c) for s in COND for c in COND[s]]))

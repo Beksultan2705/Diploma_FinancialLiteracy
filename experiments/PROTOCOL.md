@@ -61,4 +61,17 @@ used may remain.
 
 ## Changes after the first run
 
-None.
+The protocol above was committed (766f301) before any result existed. The first run showed:
+
+1. **Two defects and one flaw in the app.** (a) `P2P_NAME_PATTERN` treated "KGS." or "SPAR." as a
+   surname with an initial. The currency was erased, so the amount was stored as 0, and
+   upper-case merchant names were erased. (b) "karta" was missing from the stop words, so an
+   alert whose merchant had been erased taught a rule for the word "karta", which then matched
+   other merchants. (c) After a reset the app offered the reset again. All three were fixed, and
+   every experiment is now run on both the published code (`results/published`, commit cf853d5)
+   and the fixed code (`results/patched`). The design and the corpus did not change.
+2. **Pooled scores.** GroupKFold gives test folds with unequal class sizes, which lowers the mean
+   of per-fold Macro F1 even for S1, which is not trained. Macro F1 on pooled out-of-fold
+   predictions is therefore reported as well; the bootstrap already used pooled predictions.
+3. **Exploratory check** with StratifiedGroupKFold, which balances classes across folds.
+4. The number of alerts whose amount could not be read is counted.

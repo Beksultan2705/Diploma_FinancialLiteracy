@@ -20,7 +20,7 @@ public class Harness {
         try (PrintWriter w = new PrintWriter(out, "UTF-8")) {
             for (String s : Files.readAllLines(Paths.get(in))) {
                 String clean = PiiSanitizer.sanitize(s);
-                w.print(PiiSanitizer.isFinancialTransaction(s) + "\t" + clean + "\t" + StaticRules.classifyQuickCategory(clean) + "\n");
+                w.print(PiiSanitizer.isFinancialTransaction(s) + "\t" + clean + "\t" + StaticRules.classifyQuickCategory(clean) + "\t" + StaticRules.extractAmount(clean) + "\n");
             }
         }
     }
