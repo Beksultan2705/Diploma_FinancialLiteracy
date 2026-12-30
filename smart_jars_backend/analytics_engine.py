@@ -1,17 +1,11 @@
-from datetime import datetime
 from typing import Dict, List
 import joblib
 import numpy as np
-import pandas as pd
 
 
 class SmartJarsAnalyticsEngine:
-    def __init__(self, classifier_path: str = "models/tx_classifier.joblib",
-                 inflation_path: str = "models/inflation_model.joblib"):
+    def __init__(self, classifier_path: str = "models/tx_classifier.joblib"):
         self.classifier = joblib.load(classifier_path)
-        inflation_bundle = joblib.load(inflation_path)
-        self.inflation_model = inflation_bundle["model"]
-        self.latest_lags = inflation_bundle["latest_lags"]
 
     def classify_transaction(self, sanitized_text: str) -> Dict:
         probs = self.classifier.predict_proba([sanitized_text])[0]
@@ -25,43 +19,12 @@ class SmartJarsAnalyticsEngine:
             }
         }
 
-    def predict_regional_inflation(self, region: str = "Bishkek", target_month: int = None) -> Dict:
-        if target_month is None:
-            target_month = datetime.now().month
-
-        region_key = region if region in self.latest_lags else "Bishkek"
-        lags = self.latest_lags[region_key]
-
-        row = pd.DataFrame([{
-            "region": region_key,
-            "month": target_month,
-            "lag_1": lags["lag_1"],
-            "lag_2": lags["lag_2"],
-            "rolling_3m": lags["rolling_3m"],
-        }])
-
-        predicted_annual_rate = float(self.inflation_model.predict(row)[0])
-        monthly_impact_pct = round(predicted_annual_rate / 12.0, 2)
-        adjustment_multiplier = round(1.0 + (predicted_annual_rate / 1200.0), 4)
-
-        return {
-            "region": region_key,
-            "predicted_annual_inflation_pct": round(predicted_annual_rate, 2),
-            "monthly_price_pressure_pct": monthly_impact_pct,
-            "recommended_budget_multiplier": adjustment_multiplier,
-            "advice": (
-                f"In {region_key}, projected annual inflation is {predicted_annual_rate:.1f}%. "
-                f"Consider indexing essential jars (Food, Bills) by +{monthly_impact_pct}% this month."
-            )
-        }
-
     def analyze_budget_and_habits(
         self,
         monthly_salary: float,
         jar_limits: Dict[str, float],
         transactions: List[Dict],
-        day_of_month: int = 10,
-        region: str = "Bishkek"
+        day_of_month: int = 10
     ) -> Dict:
         day = max(1, min(30, day_of_month))
 
@@ -162,8 +125,6 @@ class SmartJarsAnalyticsEngine:
             health_score -= 10
         health_score = max(15, min(100, health_score))
 
-        inflation_info = self.predict_regional_inflation(region=region)
-
         return {
             "financial_health_score": health_score,
             "savings_velocity": {
@@ -171,7 +132,6 @@ class SmartJarsAnalyticsEngine:
                 "projected_savings_rate_pct": savings_rate_pct,
                 "pace_status": "STRONG" if savings_rate_pct >= 20 else "MODERATE"
             },
-            "regional_inflation": inflation_info,
             "jar_forecasts": jar_forecasts,
             "behavioral_alerts": alerts
         }

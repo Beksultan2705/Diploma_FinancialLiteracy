@@ -52,7 +52,6 @@ public class MainActivity extends AppCompatActivity {
     private static final String PREFS_NAME = "smart_jars_prefs";
     private static final String KEY_TRANSACTIONS = "transactions_json";
     private static final int MAX_JARS = 8;
-    private static final double ANNUAL_CPI_RATE = 0.065;
 
     private static final String KEY_GOAL_NAME = "goal_name";
     private static final String KEY_GOAL_TARGET = "goal_target";
@@ -512,8 +511,10 @@ public class MainActivity extends AppCompatActivity {
                 prefs.getFloat(KEY_GOAL_MONTHLY, 4000f));
 
         new AlertDialog.Builder(this)
-                .setTitle("Savings Goal & AI Forecast")
-                .setMessage("Set your target item and monthly savings plan. AI adjusts the timeline for regional inflation.")
+                .setTitle("Savings Goal")
+                .setMessage(String.format(Locale.US,
+                        "Set your target item and monthly savings plan. The timeline assumes prices keep rising at Kyrgyzstan's 2025 rate (%.1f%% per year, World Bank).",
+                        SavingsGoalCalculator.ANNUAL_CPI_RATE * 100.0))
                 .setView(container)
                 .setPositiveButton("Save", (dialog, which) -> {
                     String name = etName.getText().toString().trim();
@@ -708,7 +709,7 @@ public class MainActivity extends AppCompatActivity {
                     goalProj.currentSaved,
                     goalProj.baseTarget,
                     goalProj.effectiveMonthlySave,
-                    ANNUAL_CPI_RATE
+                    SavingsGoalCalculator.ANNUAL_CPI_RATE
             );
         }
 
@@ -955,24 +956,17 @@ public class MainActivity extends AppCompatActivity {
         double plannedMonthly = Math.max(100.0, prefs.getFloat(KEY_GOAL_MONTHLY, 4000f));
         p.currentSaved = Math.max(0.0, currentSaved);
 
-        double monthlyInflation = ANNUAL_CPI_RATE / 12.0;
         p.effectiveMonthlySave = Math.max(500.0, Math.min(plannedMonthly,
                 freeMonthlyCashflow > 0
                         ? (plannedMonthly * 0.7 + freeMonthlyCashflow * 0.3)
                         : plannedMonthly * 0.8));
 
-        double simulatedSaved = p.currentSaved;
-        double adjustedTarget = p.baseTarget;
-        int months = 0;
-
-        while (simulatedSaved < adjustedTarget && months < 60) {
-            months++;
-            adjustedTarget *= (1.0 + monthlyInflation);
-            simulatedSaved += p.effectiveMonthlySave;
-        }
+        SavingsGoalCalculator.Projection projection = SavingsGoalCalculator.project(
+                p.currentSaved, p.baseTarget, p.effectiveMonthlySave, SavingsGoalCalculator.ANNUAL_CPI_RATE);
+        double adjustedTarget = projection.finalTarget();
 
         p.adjustedTarget = adjustedTarget;
-        p.months = months;
+        p.months = projection.months;
         p.percent = (int) Math.min(100, Math.round((p.currentSaved / Math.max(1.0, adjustedTarget)) * 100.0));
         return p;
     }

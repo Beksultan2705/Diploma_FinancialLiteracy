@@ -1,15 +1,11 @@
 import os
 import joblib
-import numpy as np
 import pandas as pd
-from sklearn.compose import ColumnTransformer
-from sklearn.ensemble import GradientBoostingRegressor
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score, classification_report, f1_score, mean_absolute_error, r2_score
+from sklearn.metrics import accuracy_score, classification_report, f1_score
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import FeatureUnion, Pipeline
-from sklearn.preprocessing import OneHotEncoder
 
 os.makedirs("models", exist_ok=True)
 
@@ -129,7 +125,7 @@ def train_transaction_classifier():
     f1 = f1_score(y_test, preds, average="macro")
 
     print("=" * 60)
-    print("1. NLP TRANSACTION CLASSIFIER METRICS")
+    print("NLP TRANSACTION CLASSIFIER METRICS")
     print(f"Accuracy: {acc:.4f} | Macro F1-Score: {f1:.4f}")
     print(classification_report(y_test, preds))
 
@@ -137,91 +133,5 @@ def train_transaction_classifier():
     print("Saved -> models/tx_classifier.joblib\n")
 
 
-def build_regional_inflation_dataset() -> pd.DataFrame:
-    np.random.seed(42)
-    regions = {
-        "Bishkek": 8.6,
-        "Osh": 9.1,
-        "Chuy": 8.4,
-        "Issyk-Kul": 8.1,
-        "Jalal-Abad": 8.9,
-        "Naryn": 7.8,
-        "Talas": 7.9,
-        "Batken": 9.4,
-        "Osh_Region": 8.8,
-    }
-
-    rows = []
-    dates = pd.date_range("2022-01-01", "2026-11-01", freq="MS")
-
-    for region, base_rate in regions.items():
-        series = []
-        for idx, dt in enumerate(dates):
-            macro_wave = 2.2 * np.sin(idx / 7.5) - 0.03 * idx
-            seasonal = 0.65 * np.cos((dt.month - 1) * 2 * np.pi / 12)
-            noise = np.random.normal(0, 0.25)
-            val = max(3.5, base_rate + macro_wave + seasonal + noise)
-            series.append((dt, val))
-
-        for i in range(3, len(series)):
-            dt, target_inf = series[i]
-            lag_1 = series[i - 1][1]
-            lag_2 = series[i - 2][1]
-            rolling_3m = np.mean([series[i - 1][1], series[i - 2][1], series[i - 3][1]])
-            rows.append({
-                "region": region,
-                "month": dt.month,
-                "lag_1": round(lag_1, 3),
-                "lag_2": round(lag_2, 3),
-                "rolling_3m": round(rolling_3m, 3),
-                "target_inflation": round(target_inf, 3),
-            })
-
-    return pd.DataFrame(rows)
-
-
-def train_inflation_model():
-    df = build_regional_inflation_dataset()
-    features = ["region", "month", "lag_1", "lag_2", "rolling_3m"]
-    X = df[features]
-    y = df["target_inflation"]
-
-    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
-
-    preprocessor = ColumnTransformer([
-        ("reg", OneHotEncoder(handle_unknown="ignore"), ["region"]),
-        ("num", "passthrough", ["month", "lag_1", "lag_2", "rolling_3m"]),
-    ])
-
-    reg_pipeline = Pipeline([
-        ("prep", preprocessor),
-        ("regressor", GradientBoostingRegressor(n_estimators=150, max_depth=3, learning_rate=0.08, random_state=42)),
-    ])
-
-    reg_pipeline.fit(X_train, y_train)
-    preds = reg_pipeline.predict(X_test)
-
-    mae = mean_absolute_error(y_test, preds)
-    r2 = r2_score(y_test, preds)
-
-    print("=" * 60)
-    print("2. REGIONAL INFLATION FORECAST MODEL METRICS (KYRGYZSTAN)")
-    print(f"MAE (Mean Absolute Error): {mae:.4f}% | R² Score: {r2:.4f}")
-
-    latest_lags = {}
-    for region, group in df.groupby("region"):
-        last_row = group.iloc[-1]
-        latest_lags[region] = {
-            "lag_1": float(last_row["target_inflation"]),
-            "lag_2": float(last_row["lag_1"]),
-            "rolling_3m": float(np.mean([last_row["target_inflation"], last_row["lag_1"], last_row["lag_2"]])),
-        }
-
-    joblib.dump({"model": reg_pipeline, "latest_lags": latest_lags}, "models/inflation_model.joblib")
-    print("Saved -> models/inflation_model.joblib")
-    print("=" * 60)
-
-
 if __name__ == "__main__":
     train_transaction_classifier()
-    train_inflation_model()

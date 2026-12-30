@@ -5,7 +5,7 @@ from analytics_engine import SmartJarsAnalyticsEngine
 
 app = FastAPI(
     title="Smart Virtual Jars AI Backend",
-    description="NLP Transaction Classifier, Regional Inflation Forecaster & Behavioral Habit Engine",
+    description="NLP Transaction Classifier & Behavioral Habit Engine",
     version="1.0.0"
 )
 
@@ -28,7 +28,6 @@ class TransactionRecord(BaseModel):
 class BudgetPredictionRequest(BaseModel):
     monthly_salary: float = Field(default=60000.0, gt=0)
     day_of_month: int = Field(default=12, ge=1, le=31)
-    region: str = Field(default="Bishkek", example="Bishkek")
     jar_limits: Dict[str, float] = Field(
         default={
             "Food": 20000.0,
@@ -58,11 +57,6 @@ def classify_transaction(req: ClassifyRequest):
     }
 
 
-@app.get("/api/v1/inflation/{region}")
-def get_regional_inflation(region: str = "Bishkek", month: Optional[int] = None):
-    return engine.predict_regional_inflation(region=region, target_month=month)
-
-
 @app.post("/api/v1/predict/budget")
 def predict_budget_and_habits(req: BudgetPredictionRequest):
     tx_dicts = [t.model_dump() for t in req.transactions]
@@ -70,6 +64,5 @@ def predict_budget_and_habits(req: BudgetPredictionRequest):
         monthly_salary=req.monthly_salary,
         jar_limits=req.jar_limits,
         transactions=tx_dicts,
-        day_of_month=req.day_of_month,
-        region=req.region
+        day_of_month=req.day_of_month
     )

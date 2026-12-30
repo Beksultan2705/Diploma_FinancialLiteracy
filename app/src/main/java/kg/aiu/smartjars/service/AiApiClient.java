@@ -43,7 +43,6 @@ public class AiApiClient {
                 JSONObject payload = new JSONObject();
                 payload.put("monthly_salary", monthlySalary);
                 payload.put("day_of_month", Calendar.getInstance().get(Calendar.DAY_OF_MONTH));
-                payload.put("region", "Bishkek");
 
                 JSONObject limits = new JSONObject();
                 limits.put("Food", allocFood);
@@ -91,16 +90,13 @@ public class AiApiClient {
                 JSONObject res = new JSONObject(sb.toString());
                 int score = res.getInt("financial_health_score");
 
-                JSONObject inflation = res.getJSONObject("regional_inflation");
-                double infRate = inflation.getDouble("predicted_annual_inflation_pct");
-
                 JSONObject savings = res.getJSONObject("savings_velocity");
                 double savRate = savings.getDouble("projected_savings_rate_pct");
 
                 StringBuilder summary = new StringBuilder();
                 summary.append(String.format(Locale.US,
-                        "• Bishkek Inflation Forecast: %.1f%%/yr | Savings Pace: %.1f%%\n",
-                        infRate, savRate));
+                        "• Savings Pace: %.1f%%\n",
+                        savRate));
 
                 JSONArray alerts = res.getJSONArray("behavioral_alerts");
                 if (alerts.length() == 0) {

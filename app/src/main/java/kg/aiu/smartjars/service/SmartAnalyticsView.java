@@ -85,7 +85,7 @@ public class SmartAnalyticsView extends View {
     private double goalSaved = 0.0;
     private double goalBaseTarget = 15000.0;
     private double goalEffectiveMonthly = 4000.0;
-    private double annualCpiRate = 0.065;
+    private double annualCpiRate = SavingsGoalCalculator.ANNUAL_CPI_RATE;
 
     // Состояние анимации и выбора
     private ValueAnimator animator;
@@ -737,24 +737,14 @@ public class SmartAnalyticsView extends View {
         float innerL = left + dp(14f);
         float innerR = right - dp(14f);
 
-        // Симуляция накоплений и инфляции (те же формулы, что и в MainActivity)
-        double monthlyCpi = annualCpiRate / 12.0;
-        double simSaved = goalSaved;
-        double simTarget = goalBaseTarget;
-        int months = 0;
-
-        List<Double> savedSeries = new ArrayList<>();
-        List<Double> targetSeries = new ArrayList<>();
-        savedSeries.add(simSaved);
-        targetSeries.add(simTarget);
-
-        while (simSaved < simTarget && months < 60) {
-            months++;
-            simTarget *= (1.0 + monthlyCpi);
-            simSaved += goalEffectiveMonthly;
-            savedSeries.add(simSaved);
-            targetSeries.add(simTarget);
-        }
+        // Симуляция накоплений и инфляции (общий расчёт с MainActivity)
+        SavingsGoalCalculator.Projection projection = SavingsGoalCalculator.project(
+                goalSaved, goalBaseTarget, goalEffectiveMonthly, annualCpiRate);
+        List<Double> savedSeries = projection.saved;
+        List<Double> targetSeries = projection.target;
+        double simSaved = projection.finalSaved();
+        double simTarget = projection.finalTarget();
+        int months = projection.months;
 
         boolean reached = goalSaved >= goalBaseTarget;
 
