@@ -75,3 +75,7 @@ The protocol above was committed (766f301) before any result existed. The first 
    predictions is therefore reported as well; the bootstrap already used pooled predictions.
 3. **Exploratory check** with StratifiedGroupKFold, which balances classes across folds.
 4. The number of alerts whose amount could not be read is counted.
+5. **Longer bootstrap (exploratory, 31 December 2026).** For S5-S1 the planned B = 2,000 bootstrap
+   gave a 95% CI that just excludes 0 but p = 0.051: exactly 50 of 2,000 resamples were at or
+   above 0, and the p-value adds 1 to that count. `bootstrap_check.py` repeats this comparison
+   with B = 20,000 and five seeds (p = 0.042-0.045). The planned result stays the main one.
