@@ -53,7 +53,8 @@ public class MerchantRuleManager {
             "gbp", "cny", "aed", "thb", "krw", "jpy",
             "card", "person", "phone", "balance", "available", "остаток",
             "баланс", "доступно", "счет", "счёт", "карта", "получатель",
-            "отправитель", "тел", "bank", "mbank", "simbank", "optima", "optima24",
+            "отправитель", "тел", "karta", "schet", "ostatok", "balans", "dostupno",
+            "poluchatel", "otpravitel", "snyatie", "sredstv", "bank", "mbank", "simbank", "optima", "optima24",
             "demir", "demirbank", "bakai", "bakai24", "nurtelecom", "megapay",
             "elsom", "maybank", "cimb", "bishkek", "бишкек", "osh", "ош",
             "kyrgyzstan", "кыргызстан"
@@ -264,7 +265,7 @@ public class MerchantRuleManager {
                 .remove(KEY_RULES_JSON)
                 .putInt(KEY_FOREIGN_STREAK, 0)
                 .putString(KEY_LAST_FOREIGN_CURR, "")
-                .putBoolean(KEY_RESET_PROMPTED, false)
+                // KEY_RESET_PROMPTED stays set until the next domestic payment, so the offer is not repeated.
                 .apply();
     }
 

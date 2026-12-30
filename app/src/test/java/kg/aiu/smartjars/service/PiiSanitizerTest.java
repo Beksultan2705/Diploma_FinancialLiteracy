@@ -65,4 +65,18 @@ public class PiiSanitizerTest {
         assertTrue(PiiSanitizer.isFinancialTransaction("Оплата ELQR 350 KGS, Globus"));
         assertTrue(PiiSanitizer.isFinancialTransaction("Перевод 1500 KGS. Получатель: Асан А."));
     }
+
+    @Test
+    public void testCurrencyAndUppercaseMerchantBeforePeriodAreKept() {
+        assertEquals("Oplata 352 KGS. Globus", PiiSanitizer.sanitize("Oplata 352 KGS. Globus"));
+        assertEquals("Oplata 23.50 MYR. KFC", PiiSanitizer.sanitize("Oplata 23.50 MYR. KFC."));
+        assertEquals("Pokupka 450 KGS, SPAR. Karta [CARD]", PiiSanitizer.sanitize("Pokupka 450 KGS, SPAR. Karta *4821"));
+    }
+
+    @Test
+    public void testInitialFormatsRedacted() {
+        assertEquals("ot [PERSON]", PiiSanitizer.sanitize("ot Иванов А.А."));
+        assertEquals("ot [PERSON]", PiiSanitizer.sanitize("ot ИВАНОВ А. А."));
+        assertEquals("ot [PERSON]", PiiSanitizer.sanitize("ot ИвановА."));
+    }
 }

@@ -23,8 +23,9 @@ public class PiiSanitizer {
             Pattern.UNICODE_CASE
     );
 
+    // The first initial needs a space, or a lowercase letter, before it: otherwise "KGS." or "SPAR." looks like a name.
     private static final Pattern P2P_NAME_PATTERN = Pattern.compile(
-            "(?:(?iu:(?<![\\p{L}])(dlya|для|ot|от|poluchatel|получатель|to|from)[:\\s]+))?([A-ZА-ЯЁҢӨҮ][A-Za-zА-Яа-яЁёҢңӨөҮү]{1,}(?:\\s*[A-ZА-ЯЁҢӨҮ]\\.)+)"
+            "(?:(?iu:(?<![\\p{L}])(dlya|для|ot|от|poluchatel|получатель|to|from)[:\\s]+))?([A-ZА-ЯЁҢӨҮ][A-Za-zА-Яа-яЁёҢңӨөҮү]{1,}(?:\\s+|(?<=[a-zа-яёңөү]))[A-ZА-ЯЁҢӨҮ]\\.(?:\\s*[A-ZА-ЯЁҢӨҮ]\\.)*)"
     );
 
     private static final Pattern PHONE_PATTERN = Pattern.compile(
