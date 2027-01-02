@@ -153,7 +153,7 @@ public class BankNotificationListener extends NotificationListenerService {
         // Маскируем PII ДО извлечения суммы, чтобы никогда не захватить баланс
         String sanitizedText = PiiSanitizer.sanitize(rawText);
         double amount = extractAmount(sanitizedText);
-        String bankName = resolveBankName(packageName);
+        String bankName = BankNames.fromPackage(packageName);
 
         MerchantRuleManager.trackCurrencyContext(getApplicationContext(), sanitizedText);
 
@@ -312,17 +312,6 @@ public class BankNotificationListener extends NotificationListenerService {
             return "💰 Savings";
         }
         return "💸 Transfers & QR";
-    }
-
-    private String resolveBankName(String pkg) {
-        String lower = pkg.toLowerCase(Locale.ROOT);
-        if (lower.contains("mb_kyrgyzstan") || lower.contains("mbank")) return "MBank";
-        if (lower.contains("simbank") || lower.contains("simba") || lower.contains("doscredo") || lower.contains("dcb")) return "Simbank";
-        if (lower.contains("optimabank")) return "Optima24";
-        if (lower.contains("demirbank")) return "DemirBank";
-        if (lower.contains("bakai")) return "Bakai24";
-        if (lower.contains("nurtelecom")) return "Мой О!";
-        return "Bank";
     }
 
     @Override

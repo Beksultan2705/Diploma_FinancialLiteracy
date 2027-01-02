@@ -30,7 +30,7 @@ public class TransactionItem {
 
     public static TransactionItem fromJson(JSONObject obj) {
         return new TransactionItem(
-                obj.optString("bankName", "Bank"),
+                BankNames.correct(obj.optString("bankName", "Bank"), obj.optString("sbn_key", "")),
                 obj.optString("category", "💸 Transfers & QR"),
                 obj.optDouble("amount", 0.0),
                 obj.optString("sanitizedText", ""),

@@ -79,4 +79,11 @@ public class PiiSanitizerTest {
         assertEquals("ot [PERSON]", PiiSanitizer.sanitize("ot ИВАНОВ А. А."));
         assertEquals("ot [PERSON]", PiiSanitizer.sanitize("ot ИвановА."));
     }
+
+    @Test
+    public void testPhoneGroupingsRedacted() {
+        for (String phone : new String[]{"0555123456", "0555 123 456", "0555 12 34 56", "+996 555 123 456", "+996 (555) 12-34-56"}) {
+            assertEquals("Oplata 100 KGS [PHONE]", PiiSanitizer.sanitize("Oplata 100 KGS " + phone));
+        }
+    }
 }

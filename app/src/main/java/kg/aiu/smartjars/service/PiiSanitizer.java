@@ -29,7 +29,7 @@ public class PiiSanitizer {
     );
 
     private static final Pattern PHONE_PATTERN = Pattern.compile(
-            "(?<!\\d)(?:\\+?996|0)\\s*\\(?\\d{3}\\)?[\\s-]*\\d{2}[\\s-]*\\d{2}[\\s-]*\\d{2}(?!\\d)"
+            "(?<!\\d)(?:\\+?996|0)\\s*\\(?\\d{3}\\)?(?:[\\s-]*\\d){6}(?!\\d)"
     );
 
     private static final Pattern CURRENCY_PATTERN = Pattern.compile(
